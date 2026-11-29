@@ -1,20 +1,6 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-11-29",
   "events": [
-    {
-      "title": "CHAI RAVE: Friendsgiving Bollywood Party, Orlando Edition",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "startTime": "6:00 PM",
-      "endTime": "10:00 PM",
-      "venue": "Cosmo Downtown",
-      "city": "Orlando",
-      "category": "Music",
-      "description": "AV Entertainment is hosting a Bollywood party with chai at Cosmo Downtown. A Sulekha listing shows regular admission at $20 and $25 at the gate; confirm the current price on Eventbrite.",
-      "price": "Regular admission listed at $20; $25 at the gate",
-      "sourceUrl": "https://www.eventbrite.com/e/chai-rave-friendsgiving-bollywood-party-orlando-edition-tickets-1993616168627",
-      "lastVerified": "2026-11-26"
-    },
     {
       "title": "Sunday Love Feast",
       "date": "2026-11-29",
@@ -55,7 +41,7 @@
       "description": "The Gujarati Society of Central Florida lists its 38th group dance competition at Olympia High School. Khaas Baat lists admission as free for members and $25 for non-members.",
       "price": "Free for GSCFL members; $25 for non-members",
       "sourceUrl": "https://www.gujaratisocietycfl.com/Events_details.aspx?id=21295",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Pradosham and Venkateswara / Andal Kalyanam",
@@ -84,6 +70,20 @@
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "title": "Ustad Hamid Ali Khan Live in Orlando – Classical Ghazal Night",
+      "date": "2026-12-05",
+      "endDate": "2026-12-06",
+      "startTime": "7:30 PM",
+      "endTime": "12:00 AM",
+      "venue": "Rosen JCC",
+      "city": "Orlando",
+      "category": "Music",
+      "description": "Punjabi Starlive Productions lists a classical ghazal concert by Ustad Hamid Ali Khan at Rosen JCC. Sulekha shows doors at 6:30 PM, the program at 7:30 PM, and individual seats from $80, with food included.",
+      "price": "Individual seats listed from $80; table and couch packages are priced separately",
+      "sourceUrl": "https://events.sulekha.com/ustad-hamid-ali-khan-live-in-orlando-classical-ghazal-night_event-in_orlando-fl_402774",
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Sunday Love Feast",
@@ -265,7 +265,7 @@
       "description": "Chinmaya Mission Orlando's 2026–2027 calendar lists Gita Jayanti and Swami Tapovan Maharaj Jayanti on this Sunday. It does not publish a start time. The mission's address is 1221 Chinmaya Way, Casselberry.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Radha Krishna Bhajan",
@@ -335,7 +335,7 @@
       "description": "Chinmaya Mission Orlando lists a visit by Swami Ishwarananda from Thursday, December 24 through Sunday, December 27. The calendar does not publish daily start times.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Durga Ma Puja (Chowki)",
@@ -447,7 +447,7 @@
       "description": "Chinmaya Mission Orlando lists Gita Parayanam on Friday, January 1. The calendar does not publish a start time.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Sanyukta Sabha",
@@ -839,7 +839,7 @@
       "description": "Chinmaya Mission Orlando lists a Devi Retreat from Friday, February 12 through Monday, February 15. The calendar does not publish daily start times.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-29"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
