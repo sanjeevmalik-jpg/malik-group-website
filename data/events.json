@@ -1,90 +1,6 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "events": [
-    {
-      "title": "Sunday Love Feast",
-      "date": "2026-11-29",
-      "endDate": "2026-11-29",
-      "startTime": "4:00 PM",
-      "endTime": "8:00 PM",
-      "venue": "Bhakti House ISKCON Orlando",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
-      "price": null,
-      "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Friday Rahraas and Raagi Kirtan",
-      "date": "2026-12-04",
-      "endDate": "2026-12-04",
-      "startTime": "7:00 PM",
-      "endTime": "8:30 PM",
-      "venue": "Sikh Society of Central Florida Gurdwara",
-      "city": "Oviedo",
-      "category": "Gurdwara",
-      "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
-      "price": null,
-      "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "GSCFL 38th Group Dance Competition",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "startTime": "10:00 AM",
-      "endTime": "10:00 PM",
-      "venue": "Olympia High School",
-      "city": "Orlando",
-      "category": "Dance",
-      "description": "The Gujarati Society of Central Florida lists its 38th group dance competition at Olympia High School. Khaas Baat lists admission as free for members and $25 for non-members.",
-      "price": "Free for GSCFL members; $25 for non-members",
-      "sourceUrl": "https://www.gujaratisocietycfl.com/Events_details.aspx?id=21295",
-      "lastVerified": "2026-11-29"
-    },
-    {
-      "title": "Pradosham and Venkateswara / Andal Kalyanam",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "startTime": "4:00 PM",
-      "endTime": "8:00 PM",
-      "venue": "Hindu Society of Central Florida",
-      "city": "Casselberry",
-      "category": "Temple",
-      "description": "The Hindu Society of Central Florida religious calendar lists Pradosham and a Venkateswara / Andal Kalyanam from 4:00 PM to 7:00 PM, then Shiva Abhishekam from 7:00 PM to 8:00 PM.",
-      "price": null,
-      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Sanyukta Sabha",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "startTime": "5:00 PM",
-      "endTime": "7:00 PM",
-      "venue": "BAPS Shri Swaminarayan Mandir",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
-      "price": null,
-      "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Ustad Hamid Ali Khan Live in Orlando – Classical Ghazal Night",
-      "date": "2026-12-05",
-      "endDate": "2026-12-06",
-      "startTime": "7:30 PM",
-      "endTime": "12:00 AM",
-      "venue": "Rosen JCC",
-      "city": "Orlando",
-      "category": "Music",
-      "description": "Punjabi Starlive Productions lists a classical ghazal concert by Ustad Hamid Ali Khan at Rosen JCC. Sulekha shows doors at 6:30 PM, the program at 7:30 PM, and individual seats from $80, with food included.",
-      "price": "Individual seats listed from $80; table and couch packages are priced separately",
-      "sourceUrl": "https://events.sulekha.com/ustad-hamid-ali-khan-live-in-orlando-classical-ghazal-night_event-in_orlando-fl_402774",
-      "lastVerified": "2026-11-29"
-    },
     {
       "title": "Sunday Love Feast",
       "date": "2026-12-06",
@@ -112,6 +28,20 @@
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "title": "IABA Ugly Sweater Appreciation Dinner",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "startTime": "6:00 PM",
+      "endTime": "10:00 PM",
+      "venue": "Renaissance Orlando Airport Hotel",
+      "city": "Orlando",
+      "category": "Community",
+      "description": "The Indian American Business Association lists an appreciation dinner for volunteers, sponsors, and partners, with food, music, and dance. The listing does not publish a ticket price.",
+      "price": null,
+      "sourceUrl": "https://www.iabausa.com/upcoming-events",
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -198,6 +128,20 @@
       "lastVerified": "2026-11-26"
     },
     {
+      "title": "Bollywood Boiler Room Orlando at Debonair",
+      "date": "2026-12-18",
+      "endDate": "2026-12-18",
+      "startTime": "10:00 PM",
+      "endTime": null,
+      "venue": "Debonair Supper Club",
+      "city": "Orlando",
+      "category": "Music",
+      "description": "ROUX lists an 18+ Bollywood and Punjabi dance party at Debonair Supper Club. Eventbrite says it starts at 10:00 PM and that ticket prices may rise as tiers sell out. The listing does not show an end time.",
+      "price": null,
+      "sourceUrl": "https://www.eventbrite.com/e/bollywood-boiler-room-orlando-debonair-fri-dec-18-18-tickets-2005739798731",
+      "lastVerified": "2026-12-06"
+    },
+    {
       "title": "Friday Rahraas and Raagi Kirtan",
       "date": "2026-12-18",
       "endDate": "2026-12-18",
@@ -223,7 +167,7 @@
       "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
       "price": null,
       "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Sanyukta Sabha",
@@ -562,6 +506,20 @@
       "lastVerified": "2026-11-26"
     },
     {
+      "title": "Makar Sankranti",
+      "date": "2027-01-14",
+      "endDate": "2027-01-14",
+      "startTime": "10:00 AM",
+      "endTime": null,
+      "venue": "Hindu Center Florida",
+      "city": "Kissimmee",
+      "category": "Temple",
+      "description": "Hindu Center Florida lists a Makar Sankranti program at 10:00 AM at 500 E Carroll Street in Kissimmee. The page does not list a fee.",
+      "price": null,
+      "sourceUrl": "https://hinducenterflorida.org/",
+      "lastVerified": "2026-12-06"
+    },
+    {
       "title": "Friday Rahraas and Raagi Kirtan",
       "date": "2027-01-15",
       "endDate": "2027-01-15",
@@ -587,7 +545,7 @@
       "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
       "price": null,
       "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Sanyukta Sabha",
@@ -630,6 +588,20 @@
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "title": "Satyanarayan Katha",
+      "date": "2027-01-21",
+      "endDate": "2027-01-21",
+      "startTime": "7:00 PM",
+      "endTime": null,
+      "venue": "Hindu Center Florida",
+      "city": "Kissimmee",
+      "category": "Temple",
+      "description": "Hindu Center Florida lists a Satyanarayan Katha at 7:00 PM at its Kissimmee temple and says all are welcome. The page does not list a fee.",
+      "price": null,
+      "sourceUrl": "https://hinducenterflorida.org/",
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -686,6 +658,20 @@
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "title": "IABA India Fair and Republic Day Celebration",
+      "date": "2027-01-24",
+      "endDate": "2027-01-24",
+      "startTime": "10:00 AM",
+      "endTime": "2:00 PM",
+      "venue": "Barnett Park Pavilion 3 and 4",
+      "city": "Orlando",
+      "category": "Community",
+      "description": "The Indian American Business Association lists India's 78th Republic Day celebration and its 6th annual India Fair, with a noon flag raising, cultural performances, food, and a DJ. The page says entry is free with an RSVP.",
+      "price": "Free with RSVP",
+      "sourceUrl": "https://www.iabausa.com/upcoming-events",
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Sunday Love Feast",
@@ -828,6 +814,20 @@
       "lastVerified": "2026-11-26"
     },
     {
+      "title": "Saraswati Puja and Holika Planting",
+      "date": "2027-02-10",
+      "endDate": "2027-02-10",
+      "startTime": "7:00 PM",
+      "endTime": null,
+      "venue": "Hindu Center Florida",
+      "city": "Kissimmee",
+      "category": "Temple",
+      "description": "Hindu Center Florida lists a Saraswati puja and Holika planting at 7:00 PM at its Kissimmee temple. The page does not list a fee.",
+      "price": null,
+      "sourceUrl": "https://hinducenterflorida.org/",
+      "lastVerified": "2026-12-06"
+    },
+    {
       "title": "Devi Retreat",
       "date": "2027-02-12",
       "endDate": "2027-02-15",
@@ -854,6 +854,20 @@
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "title": "Goddess Rising 2027: A Shakti Kirtan Celebration",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "startTime": "1:00 PM",
+      "endTime": "10:00 PM",
+      "venue": "Private home (address after registration)",
+      "city": "Longwood",
+      "category": "Satsang",
+      "description": "Yoga You Smile lists a kirtan gathering from 1:00 to 10:00 PM at a private home in Longwood, with doors at 12:30 PM and the address sent after registration. The same listing mentions a Sunday, February 14 workshop from 10:00 AM to noon. Eventbrite does not show a ticket price.",
+      "price": null,
+      "sourceUrl": "https://www.eventbrite.com/e/goddess-rising-2027-a-shakti-kirtan-celebration-tickets-1999784357847",
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Sanyukta Sabha",
@@ -937,7 +951,7 @@
       "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
       "price": null,
       "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-06"
     },
     {
       "title": "Sanyukta Sabha",
