@@ -1,0 +1,51 @@
+{
+  "fetched": "2026-12-10",
+  "sourceName": "Zillow",
+  "sourceUrl": "https://www.zillow.com/profile/SanjeevMalikTeam/",
+  "mirrorUrl": "https://www.trustindex.io/reviews/sanjeevmalik.com-1",
+  "rating": 4.9,
+  "reviewCount": 150,
+  "note": "The 4.9 rating and 150 team reviews were read on the Zillow profile on 2026-12-10. Review text is unedited. Four reviews are the full text of Trustindex cards marked source-Zillow, matched to the same names and dates on the Zillow profile. Pradosh Samantaray's review is the full sentence already published from Zillow; the live profile shows the same opening and the transaction line.",
+  "reviews": [
+    {
+      "name": "KhondakerRahman",
+      "date": "2026-11-02",
+      "rating": 5,
+      "context": "Found a tenant for a Single Family home in Orlando, FL.",
+      "text": "Sanjeev did an amazing job getting me through the rental process as a landlord! He is professional and friendly which is a great combination. I was guided through the proper process to prepare my rental for my next tenant in the best way possible by Sanjeev. Following his guidance, when we put the house for rent we were able to procure a tenant within a week of Sanjeev putting up his For Rent sign! Thanks to Sanjeev, we found a great tenant. He was able to help both of us through the process of forming a landlord and tennant agreement. We truly appreciate everything he has done for us and will definitely work with him in the future. Thank you so much Sanjeev!",
+      "sourceId": "299626648"
+    },
+    {
+      "name": "gkirti158",
+      "date": "2026-09-17",
+      "rating": 5,
+      "context": "Bought a home in 2026.",
+      "text": "We greatly appreciate Sanjeev’s guidance and support throughout our home-buying process. He was consistently professional, highly knowledgeable, and prompt in handling all of our inquiries and phone calls. By taking a personable approach, he tried his best to understand our specific requirements, lifestyle, and prior home buying experience, to appropriately guide us. His profound passion for his work is evident in his unwavering commitment to go above and beyond for his clients, and we highly recommend his services to anyone navigating the real estate market in Central Florida.",
+      "sourceId": "295226481"
+    },
+    {
+      "name": "Mayuri Singh",
+      "date": "2026-06-16",
+      "rating": 5,
+      "context": "Sold a Single Family home in 2026 in Lake nona south, Orlando, FL.",
+      "text": "Sanjeev did an excellent job communicating with us and always making sure that the flow of the process was never stopped, ready to move on to the next step. He is incredibly responsive and is always willing to talk in person or on the phone as soon as possible, making the selling process smoother for us.",
+      "sourceId": "259462579"
+    },
+    {
+      "name": "Ajay Singh",
+      "date": "2026-03-30",
+      "rating": 5,
+      "context": "Bought a Single Family home in 2026 in Debary, FL.",
+      "text": "Sanjeev was our realtor when we bought our house recently. He was super proactive throughout the whole buying process and really looked out for our interests. He's also got great connections with local contractors if anything needs fixing. I'd totally recommend him.",
+      "sourceId": "246465375"
+    },
+    {
+      "name": "pradosh samantaray",
+      "date": "2025-08-24",
+      "rating": 5,
+      "context": "Bought a Single Family home in 2025 in Sanford, FL.",
+      "text": "We had a great experience working with Sanjeev in our house hunt. He was patient, provided the right information and was very responsive. He made our house hunt experience a very comfortable one. We highly recommend him",
+      "sourceId": "zillow-pradosh-2025-08-24"
+    }
+  ]
+}
