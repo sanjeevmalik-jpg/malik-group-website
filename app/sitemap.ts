@@ -13,6 +13,7 @@ const paths = [
   "/indian-realtor-orlando",
   "/reviews",
   "/contact",
+  "/photo-credits",
   ...communities.map((community) => `/communities/${community.slug}`),
 ];
 

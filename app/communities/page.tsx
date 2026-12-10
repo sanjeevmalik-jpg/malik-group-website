@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { CommunityImage } from "@/components/CommunityImage";
 import { RelatedPages } from "@/components/RelatedPages";
 import { Container, CtaLinks, PageHero } from "@/components/ui";
 import { communities } from "@/lib/communities";
@@ -30,7 +31,7 @@ export default function CommunitiesPage() {
           {communities.map((community) => (
             <li key={community.slug}>
               <Link href={`/communities/${community.slug}`} className="flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white">
-                <div className={`h-32 bg-gradient-to-br ${community.gradient}`} aria-hidden="true" />
+                <CommunityImage community={community} />
                 <div className="flex flex-1 flex-col p-5">
                   <h2 className="text-2xl text-navy">{community.name}</h2>
                   <p className="mt-1 text-sm text-muted">{community.county}</p>

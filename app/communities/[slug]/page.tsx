@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { CommunityImage } from "@/components/CommunityImage";
 import { FaqSection } from "@/components/FaqSection";
 import { NearbyCommunities, RelatedPages } from "@/components/RelatedPages";
-import { Container, CtaLinks, PhotoSlot } from "@/components/ui";
+import { Container, CtaLinks } from "@/components/ui";
 import { communities, getCommunity } from "@/lib/communities";
 import { areaDescription, areaFaqs, areaTitle, pageMeta } from "@/lib/seo";
 
@@ -54,13 +55,21 @@ export default async function CommunityPage({ params }: { params: Promise<{ slug
         </Container>
       </header>
       <Container className="grid gap-10 py-12 lg:grid-cols-[0.9fr_1.1fr] lg:py-16">
-        <PhotoSlot label={`a photograph of ${community.name}`} className={`bg-gradient-to-br ${community.gradient}`}>
-          <svg viewBox="0 0 360 260" className="h-full w-full" aria-hidden="true">
-            <path d="M20 200 110 110l30 28V80h50v70l70 60H20z" fill="#1a365d" opacity="0.85" />
-            <path d="M120 130 170 84l16 14V70h28v30l36 34h-18l-30-28-16 16-20-18z" fill="#e07834" />
-            <path d="M0 210h360" stroke="#1a365d" strokeOpacity="0.25" strokeWidth="8" />
-          </svg>
-        </PhotoSlot>
+        <figure>
+          <div className="overflow-hidden rounded-3xl border border-line">
+            <CommunityImage community={community} sizes="(min-width: 1024px) 40vw, 100vw" />
+          </div>
+          <figcaption className="mt-2 text-sm leading-relaxed text-muted">
+            Photo by {community.photo.author},{" "}
+            <a href={community.photo.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              {community.photo.license}
+            </a>
+            . Resized for this site.{" "}
+            <Link href="/photo-credits" className="underline">
+              Photo credits
+            </Link>
+          </figcaption>
+        </figure>
         <div className="space-y-8">
           {sections.map(([title, text]) => (
             <section key={title}>
