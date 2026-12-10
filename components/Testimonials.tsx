@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GoogleReviewCarousel } from "@/components/GoogleReviewCarousel";
 import { testimonials } from "@/lib/testimonials";
 import { site } from "@/lib/site";
 
@@ -9,9 +10,11 @@ export function Testimonials() {
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Reviews</p>
         <h2 className="mt-3 max-w-3xl text-3xl text-navy sm:text-4xl">What clients wrote, in their words</h2>
         <p className="mt-4 max-w-3xl text-lg text-slate">
-          The team is rated 4.9 stars from 150 reviews on Zillow. Sanjeev has 160+ Google reviews. The comments below are public Zillow reviews, quoted without edits.
+          Sanjeev has 160+ Google reviews. The slider quotes public Google reviews without edits. Below that, the team’s Zillow comments stay attributed to Zillow. The team is rated 4.9 stars from 150 reviews on Zillow.
         </p>
-        <div className="mt-8 grid gap-5 lg:grid-cols-2">
+        <GoogleReviewCarousel />
+        <h3 className="mt-12 text-2xl text-navy">Zillow</h3>
+        <div className="mt-5 grid gap-5 lg:grid-cols-2">
           {testimonials.map((item) => (
             <article key={item.name} className="flex flex-col rounded-3xl border border-line bg-cream p-6 sm:p-7">
               <p className="text-sm font-semibold uppercase tracking-[0.14em] text-orange-deep">{item.source}</p>
