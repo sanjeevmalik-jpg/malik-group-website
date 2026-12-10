@@ -44,6 +44,11 @@ export function Footer() {
                 Indian realtor in Orlando
               </Link>
             </li>
+            <li>
+              <Link href="/photo-credits" className="text-white/90 hover:text-white">
+                Photo credits
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

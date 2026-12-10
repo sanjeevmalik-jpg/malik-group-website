@@ -1,3 +1,11 @@
+export type CommunityPhoto = {
+  alt: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+};
+
 export type Community = {
   slug: string;
   name: string;
@@ -9,6 +17,7 @@ export type Community = {
   aroundTown: string;
   homes: string;
   gradient: string;
+  photo: CommunityPhoto;
 };
 
 export const communities: Community[] = [
@@ -29,6 +38,13 @@ export const communities: Community[] = [
     homes:
       "Listings commonly include single-family houses, townhomes, and condominiums, in both established neighborhoods and newer construction. Availability changes with the market.",
     gradient: "from-[#d7e6f2] via-[#f4efe6] to-[#f7d7bf]",
+    photo: {
+      alt: "City of Lake Mary city hall sign and building",
+      author: "Wikisteveb4",
+      license: "CC0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Mary,_FL_City_Hall_2025.jpg",
+    },
   },
   {
     slug: "sanford",
@@ -47,6 +63,13 @@ export const communities: Community[] = [
     homes:
       "Buyers will see older houses near downtown and newer construction in outlying subdivisions, along with townhomes in some communities.",
     gradient: "from-[#c9d7ea] via-[#efe6d8] to-[#f3cbb0]",
+    photo: {
+      alt: "Street clock on a downtown Sanford block in the Sanford Commercial District",
+      author: "Ebyabe",
+      license: "CC BY 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sanford_Downtown_Clock1.jpg",
+    },
   },
   {
     slug: "longwood",
@@ -65,6 +88,13 @@ export const communities: Community[] = [
     homes:
       "Most housing is established single-family neighborhoods, with some townhomes and a smaller number of newer homes.",
     gradient: "from-[#d5e4d8] via-[#f6f1e6] to-[#f6d3b8]",
+    photo: {
+      alt: "Clock tower and gardens in the Longwood Historic District",
+      author: "Ebyabe",
+      license: "CC BY 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Longwood_Hist_Dist_Florida01.jpg",
+    },
   },
   {
     slug: "winter-springs",
@@ -83,6 +113,13 @@ export const communities: Community[] = [
     homes:
       "The housing is mostly single-family subdivisions, with some townhomes. Both older neighborhoods and later phases of construction show up in the listings.",
     gradient: "from-[#d9e7dc] via-[#f3eee4] to-[#efd0b4]",
+    photo: {
+      alt: "A pond and fountain in Winter Springs, Florida",
+      author: "Delyan Kovachev (Делян Ковачев)",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Winter_Springs,_FL,_USA_-_panoramio_(10).jpg",
+    },
   },
   {
     slug: "oviedo",
@@ -101,6 +138,13 @@ export const communities: Community[] = [
     homes:
       "Housing is mostly single-family neighborhoods, including both established subdivisions and newer communities. Townhomes appear in some parts of the city.",
     gradient: "from-[#d4e3ef] via-[#f7f0e4] to-[#f6c9a6]",
+    photo: {
+      alt: "The Calvin Whitney-Wyatt House in Oviedo, Florida",
+      author: "Ebyabe",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Oviedo_FL_Calvin_Whitney-Wyatt_House01.jpg",
+    },
   },
   {
     slug: "deltona",
@@ -119,6 +163,13 @@ export const communities: Community[] = [
     homes:
       "Much of the housing is single-family, including homes on larger lots than are typical closer to Orlando. Some newer construction is mixed in with earlier subdivisions.",
     gradient: "from-[#e7dcc8] via-[#f6f1e7] to-[#f3c7a4]",
+    photo: {
+      alt: "Deltona City Hall",
+      author: "Artystyk386",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:DeltonaCityHall09Apr2015.jpg",
+    },
   },
   {
     slug: "debary",
@@ -137,6 +188,13 @@ export const communities: Community[] = [
     homes:
       "Homes are mostly single-family neighborhoods, from earlier subdivisions to more recent construction.",
     gradient: "from-[#cfe0ea] via-[#f4efe6] to-[#f6d2b6]",
+    photo: {
+      alt: "A spring framed by palms at Gemini Springs Park in DeBary",
+      author: "MrX",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gemini_Springs_Park_2013.07.23.09.07.20.jpg",
+    },
   },
   {
     slug: "deland",
@@ -155,6 +213,13 @@ export const communities: Community[] = [
     homes:
       "The mix includes historic houses near downtown and subdivisions farther out, along with some newer homes.",
     gradient: "from-[#e6dcc8] via-[#f7f2e8] to-[#efc9a8]",
+    photo: {
+      alt: "The Athens Theatre in downtown DeLand",
+      author: "Ebyabe",
+      license: "CC BY 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Downtown_DeLand_Hist_Dist_-_Athens_Theatre.jpg",
+    },
   },
   {
     slug: "orlando",
@@ -173,6 +238,13 @@ export const communities: Community[] = [
     homes:
       "Housing covers condominiums, houses in established neighborhoods, and newer communities toward the edges of the city. The range is wide, so a search is more useful than a single description.",
     gradient: "from-[#d5deef] via-[#f6f1e8] to-[#f6cbb0]",
+    photo: {
+      alt: "Lake Eola fountain and the downtown Orlando skyline",
+      author: "JER3L1337",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+    },
   },
 ];
 

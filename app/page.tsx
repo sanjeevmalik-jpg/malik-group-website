@@ -6,6 +6,7 @@ import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
 import { Container, CtaLinks, EmailAddress, PhoneWithText, Tagline } from "@/components/ui";
+import { CommunityImage } from "@/components/CommunityImage";
 import { communities } from "@/lib/communities";
 import { entitySummary, homeFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
@@ -113,7 +114,7 @@ export default function HomePage() {
             {communities.map((community) => (
               <li key={community.slug}>
                 <Link href={`/communities/${community.slug}`} className="block overflow-hidden rounded-3xl border border-line bg-white">
-                  <div className={`h-28 bg-gradient-to-br ${community.gradient}`} aria-hidden="true" />
+                  <CommunityImage community={community} />
                   <div className="p-5">
                     <h3 className="text-2xl text-navy">{community.name}</h3>
                     <p className="mt-1 text-sm text-muted">{community.county}</p>
