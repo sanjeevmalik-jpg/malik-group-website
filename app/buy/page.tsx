@@ -64,6 +64,15 @@ export default function BuyPage() {
             </li>
           ))}
         </ol>
+        <section className="mt-10 rounded-3xl border border-line bg-white p-6 sm:p-7">
+          <h2 className="text-2xl text-navy">Estimate a monthly payment</h2>
+          <p className="mt-3 max-w-2xl leading-relaxed text-slate">
+            Try a home price, down payment, and an example rate. Taxes, insurance, and HOA dues are estimates you can change. It is not a loan quote.
+          </p>
+          <Link href="/mortgage-calculator" className="mt-5 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4">
+            Open the mortgage calculator
+          </Link>
+        </section>
         <p className="mt-10 max-w-2xl leading-relaxed text-slate">
           Moving from another city? The <Link href="/relocation" className="font-semibold text-navy underline">relocation realtor guide</Link> covers how to compare communities before a visit. You can also call <PhoneWithText />.
         </p>

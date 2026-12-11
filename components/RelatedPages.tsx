@@ -4,6 +4,7 @@ import { communities } from "@/lib/communities";
 
 const pages = [
   { href: "/buy", label: "Buy a home in Central Florida" },
+  { href: "/mortgage-calculator", label: "Mortgage payment calculator" },
   { href: "/sell", label: "Sell my home in Seminole County" },
   { href: "/relocation", label: "Relocation realtor in Orlando" },
   { href: "/communities", label: "Central Florida communities" },
