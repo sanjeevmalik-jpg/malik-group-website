@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { RelatedPages } from "@/components/RelatedPages";
+import { WelcomePhoto } from "@/components/WelcomePhoto";
 import { Container, CtaLinks, JsonLd, PageHero, PhoneWithText } from "@/components/ui";
 import { buyFaqs, pageMeta } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
@@ -48,6 +49,13 @@ export default function BuyPage() {
         eyebrow="Buy"
         title="Search Central Florida homes with a local guide."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Buy", path: "/buy" }]} />}
+        media={
+          <WelcomePhoto
+            src="/buy-family-welcome.jpg"
+            alt="A smiling couple and two children standing together on the lawn in front of a single-story home with a porch."
+            objectPosition="center 32%"
+          />
+        }
       >
         <p>
           Sanjeev Malik has lived here since 1999 and has been a Realtor since {CAREER_START_YEAR}. Start with the listings, then tell him what the house needs to do.
