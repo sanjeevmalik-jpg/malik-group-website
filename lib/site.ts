@@ -59,6 +59,7 @@ export const site = {
 
 export const nav = [
   { href: "/buy", label: "Buy" },
+  { href: "/mortgage-calculator", label: "Mortgage" },
   { href: "/sell", label: "Sell" },
   { href: "/relocation", label: "Relocation" },
   { href: "/communities", label: "Communities" },

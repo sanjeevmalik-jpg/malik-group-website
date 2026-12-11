@@ -50,13 +50,13 @@ export function Header() {
             className="hidden h-12 w-auto sm:block md:h-14"
           />
         </Link>
-        <nav aria-label="Primary" className="hidden items-center gap-5 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-x-3 xl:gap-x-4 lg:flex">
           {nav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={current(pathname, item.href) ? "page" : undefined}
-              className="text-[15px] font-semibold text-navy aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
+              className="text-sm font-semibold text-navy xl:text-[15px] aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
             >
               {item.label}
             </Link>

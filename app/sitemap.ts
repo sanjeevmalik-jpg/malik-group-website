@@ -6,6 +6,7 @@ const paths = [
   "/",
   "/about",
   "/buy",
+  "/mortgage-calculator",
   "/sell",
   "/relocation",
   "/communities",
