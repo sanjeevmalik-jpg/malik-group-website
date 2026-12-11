@@ -187,21 +187,44 @@ export function PageHero({
   title,
   children,
   before,
+  media,
 }: {
   eyebrow?: string;
   title: string;
   children?: React.ReactNode;
   before?: React.ReactNode;
+  media?: React.ReactNode;
 }) {
+  const eyebrowNode = eyebrow ? (
+    <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">{eyebrow}</p>
+  ) : null;
+  const titleNode = <h1 className="mt-3 max-w-3xl text-4xl leading-[1.15] text-navy sm:text-5xl">{title}</h1>;
+
+  if (!media) {
+    return (
+      <header className="border-b border-line bg-white">
+        <Container className="py-12 sm:py-16">
+          {before}
+          {eyebrowNode}
+          {titleNode}
+          {children ? <div className="mt-5 max-w-2xl text-lg leading-relaxed text-slate">{children}</div> : null}
+        </Container>
+      </header>
+    );
+  }
+
   return (
     <header className="border-b border-line bg-white">
-      <Container className="py-12 sm:py-16">
-        {before}
-        {eyebrow ? (
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">{eyebrow}</p>
+      <Container className="grid grid-cols-1 items-start gap-5 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-x-12 lg:gap-y-5 xl:gap-x-16">
+        <div className="lg:col-start-1 lg:row-start-1">
+          {before}
+          {eyebrowNode}
+          {titleNode}
+        </div>
+        <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">{media}</div>
+        {children ? (
+          <div className="max-w-2xl text-lg leading-relaxed text-slate lg:col-start-1 lg:row-start-2">{children}</div>
         ) : null}
-        <h1 className="mt-3 max-w-3xl text-4xl leading-[1.15] text-navy sm:text-5xl">{title}</h1>
-        {children ? <div className="mt-5 max-w-2xl text-lg leading-relaxed text-slate">{children}</div> : null}
       </Container>
     </header>
   );

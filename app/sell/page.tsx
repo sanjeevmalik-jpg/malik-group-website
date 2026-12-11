@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { LeadForm } from "@/components/LeadForm";
 import { RelatedPages } from "@/components/RelatedPages";
+import { WelcomePhoto } from "@/components/WelcomePhoto";
 import { btnPrimary, Container, JsonLd, PageHero } from "@/components/ui";
 import { pageMeta, sellFaqs } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
@@ -30,6 +31,13 @@ export default function SellPage() {
         eyebrow="Sell"
         title="A clear plan for selling, starting with a real value."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Sell", path: "/sell" }]} />}
+        media={
+          <WelcomePhoto
+            src="/sell-family-welcome.jpg"
+            alt="A smiling couple standing together on a front porch beside a wooden front door."
+            objectPosition="42% 22%"
+          />
+        }
       >
         <p>
           The useful first step is a current look at what comparable homes have sold for and what is listed now. Sanjeev will not promise a sale price on this page.

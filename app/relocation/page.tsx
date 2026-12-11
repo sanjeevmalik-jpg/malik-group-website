@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { RelatedPages } from "@/components/RelatedPages";
+import { WelcomePhoto } from "@/components/WelcomePhoto";
 import { Container, CtaLinks, JsonLd, PageHero } from "@/components/ui";
 import { communities } from "@/lib/communities";
 import { pageMeta, relocationFaqs } from "@/lib/seo";
@@ -30,6 +31,13 @@ export default function RelocationPage() {
         eyebrow="Relocation"
         title="Moving to Central Florida, without guessing from a map."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Relocation", path: "/relocation" }]} />}
+        media={
+          <WelcomePhoto
+            src="/relocation-family-welcome.jpg"
+            alt="A couple and a child carrying moving boxes along a sidewalk toward a house, with house keys in hand."
+            objectPosition="center 38%"
+          />
+        }
       >
         <p>
           Sanjeev has lived here since 1999. If you are moving for work, or buying while you are still somewhere else, he can help you sort commute, home style, and the communities he actually serves.
