@@ -105,7 +105,7 @@ function ReviewCard({
           {initials(review.name)}
         </span>
         <div className="min-w-0">
-          <p className="truncate font-display text-lg text-navy">{review.name}</p>
+          <p className="break-words font-display text-lg leading-snug text-navy">{review.name}</p>
           <p className="text-sm text-muted">{formatDate(review.date)}</p>
         </div>
       </div>
