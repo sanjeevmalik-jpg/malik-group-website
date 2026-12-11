@@ -10,6 +10,7 @@ export type BlogSource = { name: string; href: string };
 export type BlogPost = {
   slug: string;
   title: string;
+  seoTitle: string;
   description: string;
   date: string;
   category: string;
@@ -22,6 +23,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "orlando-housing-market-outlook-2027",
     title: "Central Florida’s housing market heading into 2027",
+    seoTitle: "Orlando Housing Market Outlook 2027",
     description:
       "What the Orlando Regional REALTOR® Association’s October 2026 report shows about prices, inventory, sales, and days on the market.",
     date: "2026-12-11",
@@ -126,6 +128,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "central-florida-mortgage-rates-and-insurance",
     title: "Mortgage rates, insurance, and how to prepare to buy or sell in Central Florida",
+    seoTitle: "Central Florida Mortgage Rates & Insurance",
     description:
       "Freddie Mac’s December 10, 2026 survey, Florida insurance figures from state reports, and practical steps before an offer.",
     date: "2026-12-11",

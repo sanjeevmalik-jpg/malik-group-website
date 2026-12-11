@@ -9,9 +9,9 @@ import { indianFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Orlando Indian Realtor | Hindi, Urdu",
+  title: "Hindi Punjabi Urdu Realtor in Orlando",
   description:
-    "Orlando Indian realtor Sanjeev Malik speaks Hindi, Punjabi, Urdu, and English. Buy or sell in Central Florida. Call (321) 297-3009.",
+    "Hindi, Punjabi, and Urdu speaking realtor in Orlando and Central Florida. Sanjeev Malik, eXp Realty, also works in English. Call (321) 297-3009.",
   path: "/indian-realtor-orlando",
   absolute: true,
 });

@@ -12,9 +12,9 @@ import { entitySummary, homeFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Lake Mary Realtor | Sanjeev Malik",
+  title: "Orlando & Lake Mary Realtor | Sanjeev Malik",
   description:
-    "Lake Mary realtor Sanjeev Malik helps you buy, sell, or relocate in Seminole County and Central Florida. Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
+    "Buy or sell in Orlando, Lake Mary, Sanford, and Central Florida with Sanjeev Malik, eXp Realty. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
   path: "/",
   absolute: true,
 });
@@ -97,6 +97,10 @@ export default function HomePage() {
           <p className="mt-6">
             <Link href="/mortgage-calculator" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
               Estimate a monthly payment
+            </Link>
+            <span className="mx-2 text-slate">·</span>
+            <Link href="/blog" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
+              Read the market notes
             </Link>
           </p>
         </Container>

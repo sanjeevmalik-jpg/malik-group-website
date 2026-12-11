@@ -77,6 +77,7 @@ export const areaServed = [
   "Longwood, FL",
   "Winter Springs, FL",
   "Oviedo, FL",
+  "Winter Park, FL",
   "Deltona, FL",
   "DeBary, FL",
   "DeLand, FL",

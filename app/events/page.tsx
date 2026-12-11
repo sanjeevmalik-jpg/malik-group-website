@@ -8,9 +8,9 @@ import { site } from "@/lib/site";
 export const revalidate = 86400;
 
 export const metadata = pageMeta({
-  title: "Indian & South Asian Events in Central Florida | Sanjeev Malik",
+  title: "Central Florida Indian Events | Sanjeev Malik",
   description:
-    "Upcoming Indian and South Asian events in the Orlando area: temple programs, dance, and concerts, with links to the organizers.",
+    "Upcoming Indian and South Asian events in Orlando and Central Florida: temple programs, dance, and concerts, with organizer links. Confirm before you go.",
   path: "/events",
   absolute: true,
 });

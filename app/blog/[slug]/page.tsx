@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug);
   if (!post) return {};
   const meta = pageMeta({
-    title: `${post.title} | Sanjeev Malik`,
+    title: `${post.seoTitle} | Sanjeev Malik`,
     description: post.description,
     path: `/blog/${post.slug}`,
     absolute: true,

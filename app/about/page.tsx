@@ -6,9 +6,9 @@ import { entitySummary, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Sanjeev Malik, MBA, GRI",
+  title: "About Sanjeev Malik, MBA, GRI | eXp Realty",
   description:
-    "About Sanjeev Malik, MBA, GRI, a Central Florida Realtor since 2014 with eXp Realty. English, Hindi, Punjabi, and Urdu. License BK3313715.",
+    "About Sanjeev Malik, MBA, GRI, a Central Florida Realtor since 2014 and a five-time eXp ICON Agent. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
   path: "/about",
   absolute: true,
 });

@@ -7,9 +7,9 @@ import { communities } from "@/lib/communities";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Central Florida Community Guides",
+  title: "Central Florida Cities | Lake Mary to Orlando",
   description:
-    "Area guides for Lake Mary, Sanford, Longwood, Winter Springs, Oviedo, Deltona, DeBary, DeLand, and Orlando from Sanjeev Malik.",
+    "Community guides for Lake Mary, Sanford, Oviedo, Winter Springs, Deltona, DeLand, and Orlando from Sanjeev Malik, eXp Realty. Call (321) 297-3009.",
   path: "/communities",
   absolute: true,
 });

@@ -8,9 +8,9 @@ import { serviceSchema } from "@/lib/schema";
 import { CAREER_START_YEAR } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Buy a Home in Central Florida",
+  title: "Buy a Home in Central Florida | Sanjeev Malik",
   description:
-    "Buy a home in Lake Mary, Sanford, or Orlando with Sanjeev Malik, eXp Realty. Showings and offers in English, Hindi, Punjabi, or Urdu.",
+    "Buy a home in Orlando, Lake Mary, Sanford, or Oviedo with Sanjeev Malik, eXp Realty. Showings in English, Hindi, Punjabi, or Urdu. Call (321) 297-3009.",
   path: "/buy",
   absolute: true,
 });

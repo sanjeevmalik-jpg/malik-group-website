@@ -67,15 +67,15 @@ const appraisers: Record<string, { name: string; url: string }> = {
 };
 
 const areaTitles: Record<string, string> = {
-  "lake-mary": "Lake Mary, FL Realtor",
-  sanford: "Sanford Real Estate Agent",
-  longwood: "Longwood FL Real Estate Agent",
-  "winter-springs": "Winter Springs Realtor",
-  oviedo: "Oviedo FL Real Estate Agent",
-  deltona: "Deltona FL Real Estate Agent",
-  debary: "DeBary FL Real Estate Agent",
-  deland: "DeLand FL Real Estate Agent",
-  orlando: "Orlando FL Real Estate Agent",
+  "lake-mary": "Lake Mary FL Realtor | Sanjeev Malik",
+  sanford: "Sanford FL Realtor | Sanjeev Malik",
+  longwood: "Longwood FL Realtor | Sanjeev Malik",
+  "winter-springs": "Winter Springs Realtor | Sanjeev Malik",
+  oviedo: "Oviedo FL Realtor | Sanjeev Malik",
+  deltona: "Deltona FL Realtor | Sanjeev Malik",
+  debary: "DeBary FL Realtor | Sanjeev Malik",
+  deland: "DeLand FL Realtor | Sanjeev Malik",
+  orlando: "Orlando FL Realtor | Sanjeev Malik",
 };
 
 export function areaTitle(community: Community): string {
@@ -83,7 +83,7 @@ export function areaTitle(community: Community): string {
 }
 
 export function areaDescription(community: Community): string {
-  return `${areaTitle(community)} Sanjeev Malik helps you buy or sell in ${community.name}, ${community.county}. Call ${site.phoneDisplay}. Hindi, Punjabi, and Urdu.`;
+  return `Buy or sell in ${community.name}, ${community.county}, with Sanjeev Malik. Central Florida realtor since 2014. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.`;
 }
 
 export function homeFaqs(): FaqItem[] {
@@ -105,6 +105,16 @@ export function homeFaqs(): FaqItem[] {
       question: "What is the best way to relocate to Central Florida?",
       answer:
         "Compare the drive, the house, and specific cities with someone who works those markets, then schedule showings for the days you are in town. Sanjeev Malik has lived in Central Florida since 1999 and covers Lake Mary, Sanford, Orlando, and nearby communities in Seminole, Volusia, Orange, and Osceola counties.",
+    },
+    {
+      question: "What is the Orlando housing market like heading into 2027?",
+      answer:
+        "ORRA’s October 2026 report, the latest narrative on its site as of December 11, 2026, showed 12,762 homes for sale and 5.8 months of supply. The median price was $398,719. Those figures can be revised and cover member sales mainly in Orange and Seminole counties.",
+    },
+    {
+      question: "Is there an Orlando mortgage calculator I can use?",
+      answer:
+        "Yes. The mortgage calculator on this site estimates principal, interest, taxes, insurance, HOA dues, and PMI. The starting rate is an example you can edit. It is not a live quote. Freddie Mac’s December 10, 2026 survey averaged 7.23% for a 30-year fixed loan with 20% down and excellent credit.",
     },
   ];
 }
@@ -188,6 +198,26 @@ export function areaFaqs(community: Community): FaqItem[] {
     {
       question: `How do people get around ${community.name}?`,
       answer: community.gettingAround,
+    },
+  ];
+}
+
+export function mortgageFaqs(): FaqItem[] {
+  return [
+    {
+      question: "Is this Orlando mortgage calculator a loan quote?",
+      answer:
+        "No. It is an estimate you can edit. The starting interest rate is an example, not a rate from a lender. Taxes, insurance, HOA dues, and PMI change with the property and the loan. Confirm the payment with a lender before you write an offer.",
+    },
+    {
+      question: "What mortgage rate are Orlando buyers seeing?",
+      answer:
+        "Freddie Mac’s December 10, 2026 survey averaged 7.23 percent for a 30-year fixed loan and 6.51 percent for a 15-year loan. Those averages are for conventional purchase loans with 20 percent down and excellent credit. Ask a lender for your own rate.",
+    },
+    {
+      question: "When does this estimate include PMI?",
+      answer:
+        "PMI is included only when you leave it on and the down payment is under 20 percent. At 20 percent or more, the estimate shows no PMI. The starting PMI rate is 0.6 percent of the loan per year, and you can change it.",
     },
   ];
 }

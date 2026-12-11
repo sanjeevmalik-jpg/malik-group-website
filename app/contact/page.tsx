@@ -7,9 +7,9 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Contact a Lake Mary Realtor",
+  title: "Contact a Lake Mary Realtor | Sanjeev Malik",
   description:
-    "Contact Lake Mary realtor Sanjeev Malik at (321) 297-3009 or sanjeev.malik@gmail.com. Broker Associate, eXp Realty LLC.",
+    "Contact Lake Mary and Orlando realtor Sanjeev Malik at (321) 297-3009 or sanjeev.malik@gmail.com. Broker Associate, eXp Realty LLC. Realtor since 2014.",
   path: "/contact",
   absolute: true,
 });

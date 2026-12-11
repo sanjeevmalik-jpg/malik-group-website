@@ -1,13 +1,15 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FaqSection } from "@/components/FaqSection";
 import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { RelatedPages } from "@/components/RelatedPages";
-import { Container, PageHero } from "@/components/ui";
-import { pageMeta } from "@/lib/seo";
+import { Container, JsonLd, PageHero } from "@/components/ui";
+import { mortgageFaqs, pageMeta } from "@/lib/seo";
+import { mortgageAppSchema } from "@/lib/schema";
 
 export const metadata = pageMeta({
-  title: "Mortgage Calculator | Sanjeev Malik",
+  title: "Orlando Mortgage Calculator | Sanjeev Malik",
   description:
-    "Estimate a monthly mortgage payment for a Central Florida home. Edit price, down payment, term, an example rate, taxes, insurance, HOA, and PMI.",
+    "Orlando mortgage calculator for a Central Florida home. Edit price, down payment, an example rate, taxes, insurance, HOA, and PMI. Not a loan quote.",
   path: "/mortgage-calculator",
   absolute: true,
 });
@@ -15,6 +17,7 @@ export const metadata = pageMeta({
 export default function MortgageCalculatorPage() {
   return (
     <>
+      <JsonLd data={mortgageAppSchema()} />
       <PageHero
         eyebrow="Buyers"
         title="Estimate a monthly payment."
@@ -26,6 +29,7 @@ export default function MortgageCalculatorPage() {
       </PageHero>
       <Container className="py-12 sm:py-16">
         <MortgageCalculator />
+        <FaqSection items={mortgageFaqs()} />
         <RelatedPages exclude="/mortgage-calculator" />
       </Container>
     </>

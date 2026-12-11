@@ -9,9 +9,9 @@ import { serviceSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Relocation Realtor in Orlando",
+  title: "Relocation Realtor in Orlando | Sanjeev Malik",
   description:
-    "Relocation realtor for Orlando and Central Florida. Compare Lake Mary, Sanford, Oviedo, and Deltona with Sanjeev Malik. Call (321) 297-3009.",
+    "Relocation realtor for Orlando and Central Florida. Compare Lake Mary, Sanford, Oviedo, and Deltona with Sanjeev Malik before you move. Call (321) 297-3009.",
   path: "/relocation",
   absolute: true,
 });

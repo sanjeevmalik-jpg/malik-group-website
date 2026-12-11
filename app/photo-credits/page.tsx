@@ -5,10 +5,11 @@ import { communities } from "@/lib/communities";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Photo credits",
+  title: "Community Photo Credits | Sanjeev Malik",
   description:
-    "Sources and licenses for the community photographs on sanjeevmalik.com. Images are from Wikimedia Commons.",
+    "Photo credits for Lake Mary, Sanford, Orlando, and other Central Florida city photos on sanjeevmalik.com. Images are from Wikimedia Commons.",
   path: "/photo-credits",
+  absolute: true,
 });
 
 export default function PhotoCreditsPage() {
