@@ -57,10 +57,16 @@ export const site = {
   },
 } as const;
 
-export const nav = [
+// Grouped under the "Services" dropdown in the header.
+export const services = [
   { href: "/buy", label: "Buy" },
   { href: "/sell", label: "Sell" },
   { href: "/relocation", label: "Relocation" },
+] as const;
+
+// Every page link, in order (the footer lists them all).
+export const nav = [
+  ...services,
   { href: "/communities", label: "Communities" },
   { href: "/events", label: "Events" },
   { href: "/mortgage-calculator", label: "Mortgage" },

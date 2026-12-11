@@ -3,15 +3,93 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import { nav, site } from "@/lib/site";
+import { useEffect, useRef, useState } from "react";
+import { nav, services, site } from "@/lib/site";
 import { btnPrimary, PhoneWithText } from "@/components/ui";
+
+const serviceHrefs: ReadonlySet<string> = new Set(services.map((item) => item.href));
+const otherNav = nav.filter((item) => !serviceHrefs.has(item.href));
 
 function current(pathname: string, href: string) {
   if (href === "/communities") {
     return pathname === href || pathname.startsWith("/communities/");
   }
   return pathname === href;
+}
+
+const desktopLink =
+  "text-sm font-semibold text-navy xl:text-[15px] aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8";
+
+function Chevron({ up }: { up: boolean }) {
+  return (
+    <svg viewBox="0 0 20 20" className={`h-4 w-4 transition-transform ${up ? "rotate-180" : ""}`} aria-hidden="true">
+      <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function ServicesMenu({ pathname }: { pathname: string }) {
+  const [openPath, setOpenPath] = useState<string | null>(null);
+  const open = openPath === pathname;
+  const ref = useRef<HTMLDivElement>(null);
+  const active = services.some((item) => current(pathname, item.href));
+
+  useEffect(() => {
+    if (!open) return;
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpenPath(null);
+    }
+    function onPointer(event: PointerEvent) {
+      if (ref.current && !ref.current.contains(event.target as Node)) setOpenPath(null);
+    }
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onPointer);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onPointer);
+    };
+  }, [open]);
+
+  return (
+    <div
+      ref={ref}
+      className="relative"
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpenPath(null);
+      }}
+    >
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls="services-menu"
+        onClick={() => setOpenPath(open ? null : pathname)}
+        className={`inline-flex items-center gap-1 text-sm font-semibold text-navy xl:text-[15px] ${
+          active ? "underline decoration-orange decoration-2 underline-offset-8" : ""
+        }`}
+      >
+        Services
+        <Chevron up={open} />
+      </button>
+      {open ? (
+        <ul
+          id="services-menu"
+          className="absolute left-1/2 top-full z-50 mt-3 grid w-44 -translate-x-1/2 gap-1 rounded-2xl border border-line bg-white p-2 shadow-lg"
+        >
+          {services.map((item) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                aria-current={current(pathname, item.href) ? "page" : undefined}
+                className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-navy hover:bg-sand aria-[current=page]:bg-sand"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </div>
+  );
 }
 
 export function Header() {
@@ -27,6 +105,9 @@ export function Header() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
+
+  const mobileLink =
+    "flex min-h-11 items-center rounded-xl px-3 font-semibold text-navy aria-[current=page]:bg-sand";
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
@@ -51,12 +132,13 @@ export function Header() {
           />
         </Link>
         <nav aria-label="Primary" className="hidden items-center gap-x-3 xl:gap-x-4 lg:flex">
-          {nav.map((item) => (
+          <ServicesMenu pathname={pathname} />
+          {otherNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={current(pathname, item.href) ? "page" : undefined}
-              className="text-sm font-semibold text-navy xl:text-[15px] aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
+              className={desktopLink}
             >
               {item.label}
             </Link>
@@ -92,12 +174,30 @@ export function Header() {
       {open ? (
         <nav id="mobile-nav" aria-label="Mobile" className="border-t border-line bg-white px-4 py-3 lg:hidden">
           <ul className="grid gap-1">
-            {nav.map((item) => (
+            <li>
+              <p id="mobile-services" className="px-3 pt-1 text-xs font-semibold uppercase tracking-[0.14em] text-orange">
+                Services
+              </p>
+              <ul aria-labelledby="mobile-services" className="mt-1 grid gap-1 border-l-2 border-line pl-2 ml-3">
+                {services.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      aria-current={current(pathname, item.href) ? "page" : undefined}
+                      className={mobileLink}
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
+            {otherNav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={current(pathname, item.href) ? "page" : undefined}
-                  className="flex min-h-11 items-center rounded-xl px-3 font-semibold text-navy aria-[current=page]:bg-sand"
+                  className={mobileLink}
                 >
                   {item.label}
                 </Link>
