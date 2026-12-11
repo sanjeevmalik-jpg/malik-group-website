@@ -5,9 +5,9 @@ import { blogPosts, formatBlogDate, readingMinutes } from "@/data/blog-posts";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Central Florida Real Estate Blog | Sanjeev Malik",
+  title: "Orlando Housing Market Blog | Sanjeev Malik",
   description:
-    "Notes on the Orlando-area housing market, mortgage rates, and insurance, with sources, from Sanjeev Malik.",
+    "Orlando and Central Florida housing market notes for 2026 and 2027, with cited ORRA, Freddie Mac, and insurance sources. No invented statistics.",
   path: "/blog",
   absolute: true,
 });

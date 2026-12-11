@@ -30,6 +30,7 @@ export const siteGraphSchema = {
       name: site.agent,
       honorificSuffix: "MBA, GRI",
       jobTitle: "Broker Associate",
+      description: `Sanjeev Malik, MBA, GRI, has been a Realtor since ${CAREER_START_YEAR}. He is a Broker Associate with eXp Realty LLC and has received five consecutive eXp Realty ICON Agent awards.`,
       telephone: "+1-321-297-3009",
       email: site.email,
       url: `${site.url}/`,
@@ -172,3 +173,19 @@ export const indianAgentSchema = {
 };
 
 export const indianFaqSchema = faqPageSchema(indianFaqs());
+
+export function mortgageAppSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Central Florida mortgage calculator",
+    applicationCategory: "FinanceApplication",
+    operatingSystem: "Web",
+    isAccessibleForFree: true,
+    url: `${site.url}/mortgage-calculator`,
+    description:
+      "Estimate a monthly mortgage payment for a Central Florida home. The interest rate is an editable example, not a lender quote.",
+    provider: { "@id": personId },
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  };
+}

@@ -9,9 +9,9 @@ import { serviceSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Sell My Home in Seminole County",
+  title: "Sell a Home in Seminole County | Sanjeev Malik",
   description:
-    "Sell my home in Seminole County with Sanjeev Malik. A home value and a clear plan. No promised price. Call (321) 297-3009.",
+    "Sell a home in Seminole County, Lake Mary, or Sanford with Sanjeev Malik, eXp Realty. A pricing conversation, not a promised price. Call (321) 297-3009.",
   path: "/sell",
   absolute: true,
 });

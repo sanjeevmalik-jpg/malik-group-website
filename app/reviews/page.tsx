@@ -5,9 +5,9 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Sanjeev Malik Reviews on Zillow",
+  title: "Sanjeev Malik Reviews | Zillow and Google",
   description:
-    "Read Sanjeev Malik’s public reviews: 4.9 stars from 150 Zillow reviews, and 160+ Google reviews. Malik Group does not rewrite them here.",
+    "Sanjeev Malik reviews: 4.9 stars from 150 Zillow reviews and 160+ Google reviews. Quotes on this site are copied, not rewritten. Call (321) 297-3009.",
   path: "/reviews",
   absolute: true,
 });

@@ -8,6 +8,7 @@ const pages = [
   { href: "/sell", label: "Sell my home in Seminole County" },
   { href: "/relocation", label: "Relocation realtor in Orlando" },
   { href: "/communities", label: "Central Florida communities" },
+  { href: "/blog", label: "Central Florida market notes" },
   { href: "/indian-realtor-orlando", label: "Hindi, Punjabi, and Urdu speaking realtor" },
   { href: "/contact", label: "Contact Sanjeev Malik" },
 ];
