@@ -4,11 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { nav, services, site } from "@/lib/site";
+import { nav, navGroups, site } from "@/lib/site";
 import { btnPrimary, PhoneWithText } from "@/components/ui";
 
-const serviceHrefs: ReadonlySet<string> = new Set(services.map((item) => item.href));
-const otherNav = nav.filter((item) => !serviceHrefs.has(item.href));
+type NavGroup = (typeof navGroups)[number];
+
+const groupedHrefs: ReadonlySet<string> = new Set(navGroups.flatMap((group) => group.items.map((item) => item.href)));
+const otherNav = nav.filter((item) => !groupedHrefs.has(item.href));
 
 function current(pathname: string, href: string) {
   if (href === "/communities") {
@@ -28,11 +30,12 @@ function Chevron({ up }: { up: boolean }) {
   );
 }
 
-function ServicesMenu({ pathname }: { pathname: string }) {
+function DropdownMenu({ group, pathname }: { group: NavGroup; pathname: string }) {
   const [openPath, setOpenPath] = useState<string | null>(null);
   const open = openPath === pathname;
   const ref = useRef<HTMLDivElement>(null);
-  const active = services.some((item) => current(pathname, item.href));
+  const active = group.items.some((item) => current(pathname, item.href));
+  const menuId = `${group.id}-menu`;
 
   useEffect(() => {
     if (!open) return;
@@ -61,21 +64,21 @@ function ServicesMenu({ pathname }: { pathname: string }) {
       <button
         type="button"
         aria-expanded={open}
-        aria-controls="services-menu"
+        aria-controls={menuId}
         onClick={() => setOpenPath(open ? null : pathname)}
         className={`inline-flex items-center gap-1 text-sm font-semibold text-navy xl:text-[15px] ${
           active ? "underline decoration-orange decoration-2 underline-offset-8" : ""
         }`}
       >
-        Services
+        {group.label}
         <Chevron up={open} />
       </button>
       {open ? (
         <ul
-          id="services-menu"
+          id={menuId}
           className="absolute left-1/2 top-full z-50 mt-3 grid w-44 -translate-x-1/2 gap-1 rounded-2xl border border-line bg-white p-2 shadow-lg"
         >
-          {services.map((item) => (
+          {group.items.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
@@ -132,7 +135,9 @@ export function Header() {
           />
         </Link>
         <nav aria-label="Primary" className="hidden items-center gap-x-3 xl:gap-x-4 lg:flex">
-          <ServicesMenu pathname={pathname} />
+          {navGroups.map((group) => (
+            <DropdownMenu key={group.id} group={group} pathname={pathname} />
+          ))}
           {otherNav.map((item) => (
             <Link
               key={item.href}
@@ -174,24 +179,26 @@ export function Header() {
       {open ? (
         <nav id="mobile-nav" aria-label="Mobile" className="border-t border-line bg-white px-4 py-3 lg:hidden">
           <ul className="grid gap-1">
-            <li>
-              <p id="mobile-services" className="px-3 pt-1 text-xs font-semibold uppercase tracking-[0.14em] text-orange">
-                Services
-              </p>
-              <ul aria-labelledby="mobile-services" className="mt-1 grid gap-1 border-l-2 border-line pl-2 ml-3">
-                {services.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      aria-current={current(pathname, item.href) ? "page" : undefined}
-                      className={mobileLink}
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </li>
+            {navGroups.map((group) => (
+              <li key={group.id}>
+                <p id={`mobile-${group.id}`} className="px-3 pt-1 text-xs font-semibold uppercase tracking-[0.14em] text-orange">
+                  {group.label}
+                </p>
+                <ul aria-labelledby={`mobile-${group.id}`} className="mt-1 mb-1 grid gap-1 border-l-2 border-line pl-2 ml-3">
+                  {group.items.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        aria-current={current(pathname, item.href) ? "page" : undefined}
+                        className={mobileLink}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
             {otherNav.map((item) => (
               <li key={item.href}>
                 <Link

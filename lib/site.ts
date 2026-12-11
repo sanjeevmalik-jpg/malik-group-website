@@ -57,19 +57,28 @@ export const site = {
   },
 } as const;
 
-// Grouped under the "Services" dropdown in the header.
-export const services = [
+const services = [
   { href: "/buy", label: "Buy" },
   { href: "/sell", label: "Sell" },
   { href: "/relocation", label: "Relocation" },
+  { href: "/mortgage-calculator", label: "Mortgage" },
+] as const;
+
+const localLiving = [
+  { href: "/communities", label: "Communities" },
+  { href: "/events", label: "Events" },
+] as const;
+
+// Dropdowns in the header, shown first and in this order.
+export const navGroups = [
+  { id: "services", label: "Services", items: services },
+  { id: "local-living", label: "Local Living", items: localLiving },
 ] as const;
 
 // Every page link, in order (the footer lists them all).
 export const nav = [
   ...services,
-  { href: "/communities", label: "Communities" },
-  { href: "/events", label: "Events" },
-  { href: "/mortgage-calculator", label: "Mortgage" },
+  ...localLiving,
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/reviews", label: "Reviews" },
