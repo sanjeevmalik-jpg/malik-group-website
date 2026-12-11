@@ -64,6 +64,7 @@ export const nav = [
   { href: "/relocation", label: "Relocation" },
   { href: "/communities", label: "Communities" },
   { href: "/events", label: "Events" },
+  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/reviews", label: "Reviews" },
   { href: "/contact", label: "Contact" },
