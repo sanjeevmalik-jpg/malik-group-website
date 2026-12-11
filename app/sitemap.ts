@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { blogPosts } from "@/data/blog-posts";
 import { communities } from "@/lib/communities";
 import { site } from "@/lib/site";
 
@@ -11,6 +12,8 @@ const paths = [
   "/relocation",
   "/communities",
   "/events",
+  "/blog",
+  ...blogPosts.map((post) => `/blog/${post.slug}`),
   "/indian-realtor-orlando",
   "/reviews",
   "/contact",
