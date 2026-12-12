@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
+import { StarRating } from "@/components/StarRating";
 import { HeroBackground } from "@/components/HeroBackground";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
@@ -9,6 +10,7 @@ import { Container, CtaLinks, EmailAddress, PhoneWithText, Tagline, WhyWorkWithM
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
+import { zillowRating, zillowReviewCount } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -39,6 +41,17 @@ export default function HomePage() {
             <p className="mt-3 text-base font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">{site.languages.join(" · ")}</p>
             <Tagline tone="light" accentClassName="text-[#ffb070]" className="mt-5" />
             <CtaLinks className="mt-7" tone="onDark" />
+            <a
+              href="#reviews"
+              className="mt-6 inline-flex max-w-xl flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]"
+            >
+              <StarRating rating={zillowRating} color="#ffd56a" sizeClass="h-4 w-4" label={`${zillowRating} out of 5 stars on Zillow`} />
+              <span>
+                {zillowRating}/5 on Zillow ({zillowReviewCount} reviews)
+              </span>
+              <span aria-hidden="true">•</span>
+              <span>160+ Google Reviews</span>
+            </a>
           </div>
         </Container>
       </section>

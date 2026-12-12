@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { GoogleWordmark, ZillowWordmark } from "@/components/ReviewMarks";
 import { StarRating } from "@/components/StarRating";
 
 export type ReviewItem = {
@@ -10,6 +11,7 @@ export type ReviewItem = {
   text: string;
   sourceId: string;
   context?: string;
+  platform?: "google" | "zillow";
 };
 
 function formatDate(iso: string) {
@@ -19,6 +21,12 @@ function formatDate(iso: string) {
     year: "numeric",
     timeZone: "UTC",
   }).format(new Date(Date.UTC(year, month - 1, day)));
+}
+
+function cardMark(review: ReviewItem, fallback: ReactNode) {
+  if (review.platform === "google") return <GoogleWordmark />;
+  if (review.platform === "zillow") return <ZillowWordmark />;
+  return fallback;
 }
 
 function initials(name: string) {
@@ -110,6 +118,10 @@ export function ReviewCarousel({
   footnote,
   summary,
   starColor = "#e07834",
+  autoAdvance = true,
+  singleUntilLg = false,
+  showProfileLink = true,
+  showLabel = true,
 }: {
   reviews: ReviewItem[];
   label: string;
@@ -121,6 +133,10 @@ export function ReviewCarousel({
   footnote: string;
   summary?: ReactNode;
   starColor?: string;
+  autoAdvance?: boolean;
+  singleUntilLg?: boolean;
+  showProfileLink?: boolean;
+  showLabel?: boolean;
 }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -136,12 +152,12 @@ export function ReviewCarousel({
   }, []);
 
   useEffect(() => {
-    if (paused || reduceMotion || expandedId || reviews.length < 2) return;
+    if (!autoAdvance || paused || reduceMotion || expandedId || reviews.length < 2) return;
     const id = window.setInterval(() => {
       setIndex((current) => (current + 1) % reviews.length);
     }, 6000);
     return () => window.clearInterval(id);
-  }, [paused, reduceMotion, expandedId, index, reviews.length]);
+  }, [autoAdvance, paused, reduceMotion, expandedId, index, reviews.length]);
 
   if (reviews.length === 0) return null;
 
@@ -152,7 +168,7 @@ export function ReviewCarousel({
   const step = (delta: number) => goTo(index + delta);
   // Always render up to three cards; CSS shows 1 on phones, 2 on tablets, 3 on laptops and up.
   const visible = Array.from({ length: Math.min(3, reviews.length) }, (_, offset) => reviews[(index + offset) % reviews.length]);
-  const slotClass = ["", "hidden sm:block", "hidden lg:block"];
+  const slotClass = singleUntilLg ? ["", "hidden lg:block", "hidden lg:block"] : ["", "hidden sm:block", "hidden lg:block"];
 
   return (
     <div
@@ -191,13 +207,15 @@ export function ReviewCarousel({
         if (delta < -48) step(1);
       }}
     >
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        {summary ?? (
-          <p className="inline-flex items-center gap-2 text-sm font-semibold text-navy">
-            {mark}
-            {label}
-          </p>
-        )}
+      <div className={`flex flex-wrap items-end gap-4 ${showLabel ? "justify-between" : "justify-end"}`}>
+        {showLabel ? (
+          summary ?? (
+            <p className="inline-flex items-center gap-2 text-sm font-semibold text-navy">
+              {mark}
+              {label}
+            </p>
+          )
+        ) : null}
         <p className="text-sm text-slate">
           {index + 1} of {reviews.length}
         </p>
@@ -207,7 +225,7 @@ export function ReviewCarousel({
           <li key={review.sourceId} className={`min-w-0 ${slotClass[slot]}`}>
             <ReviewCard
               review={review}
-              mark={mark}
+              mark={cardMark(review, mark)}
               starColor={starColor}
               expanded={expandedId === review.sourceId}
               onToggle={() => setExpandedId((current) => (current === review.sourceId ? null : review.sourceId))}
@@ -215,7 +233,7 @@ export function ReviewCarousel({
           </li>
         ))}
       </ul>
-      <div className="mt-5 flex items-center justify-between gap-4">
+      <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -234,14 +252,14 @@ export function ReviewCarousel({
             ›
           </button>
         </div>
-        <div className="hidden flex-wrap justify-end md:flex" role="group" aria-label={`Choose a ${shortName} review`}>
+        <div className="flex max-w-full flex-wrap justify-center sm:justify-end" role="group" aria-label={`Choose a ${shortName} review`}>
           {reviews.map((review, dot) => (
             <button
               key={review.sourceId}
               type="button"
               aria-label={`Show review by ${review.name}`}
               aria-current={dot === index ? "true" : undefined}
-              className="inline-flex min-h-11 min-w-9 items-center justify-center"
+              className="inline-flex min-h-11 min-w-7 items-center justify-center"
               onClick={() => goTo(dot)}
             >
               <span className={`h-2.5 w-2.5 rounded-full ${dot === index ? "bg-navy" : "bg-navy/25"}`} />
@@ -250,14 +268,36 @@ export function ReviewCarousel({
         </div>
       </div>
       <p className="mt-4 text-sm text-slate">{footnote}</p>
-      <a
-        href={profileUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-3 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4"
-      >
-        {linkText}
-      </a>
+      {showProfileLink ? (
+        <a
+          href={profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4"
+        >
+          {linkText}
+        </a>
+      ) : null}
     </div>
+  );
+}
+
+export function ReviewList({ reviews, starColor = "#e0a106" }: { reviews: ReviewItem[]; starColor?: string }) {
+  const [expandedId, setExpandedId] = useState<string | null>(null);
+  if (reviews.length === 0) return null;
+  return (
+    <ul className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {reviews.map((review) => (
+        <li key={review.sourceId} className="min-w-0">
+          <ReviewCard
+            review={review}
+            mark={cardMark(review, null)}
+            starColor={starColor}
+            expanded={expandedId === review.sourceId}
+            onToggle={() => setExpandedId((current) => (current === review.sourceId ? null : review.sourceId))}
+          />
+        </li>
+      ))}
+    </ul>
   );
 }

@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { AudienceReviews } from "@/components/AudienceReviews";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { LeadForm } from "@/components/LeadForm";
 import { RelatedPages } from "@/components/RelatedPages";
 import { WelcomePhoto } from "@/components/WelcomePhoto";
 import { btnPrimary, Container, JsonLd, PageHero } from "@/components/ui";
+import { sellerReviews } from "@/lib/reviews";
 import { pageMeta, sellFaqs } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -68,6 +70,7 @@ export default function SellPage() {
           intro="Share how to reach you and a little about the property. He will follow up by phone or email."
         />
         <div className="lg:col-span-2">
+          <AudienceReviews title="What Sellers Say" reviews={sellerReviews} />
           <FaqSection items={sellFaqs()} />
           <RelatedPages exclude="/sell" />
         </div>

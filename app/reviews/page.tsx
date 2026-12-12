@@ -1,8 +1,10 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
-import { btnPrimary, btnSecondary, Container, PageHero } from "@/components/ui";
+import { ReviewList } from "@/components/ReviewCarousel";
+import { ReviewSummaries } from "@/components/ReviewSummaries";
+import { Container, PageHero } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { googleReviews, zillowRating, zillowReviewCount, zillowReviews } from "@/lib/reviews";
 
 export const metadata = pageMeta({
   title: "Sanjeev Malik Reviews | Zillow and Google",
@@ -17,37 +19,30 @@ export default function ReviewsPage() {
     <>
       <PageHero
         eyebrow="Reviews"
-        title="Public reviews, linked rather than rewritten."
+        title="What My Clients Say"
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Reviews", path: "/reviews" }]} />}
       >
-        <p>
-          These numbers come from public profiles. This page does not add testimonials, and it does not edit what clients wrote.
-        </p>
+        <p>Trusted by buyers and sellers across Central Florida. These quotes are copied from public profiles, without edits.</p>
       </PageHero>
-      <Container className="grid gap-5 py-12 md:grid-cols-2 sm:py-16">
-        <article className="rounded-3xl bg-white p-7">
-          <p className="font-display text-5xl text-navy">4.9</p>
-          <h2 className="mt-3 text-2xl text-navy">Zillow</h2>
-          <p className="mt-3 leading-relaxed text-slate">
-            4.9 stars from 150 reviews on the Sanjeev Malik Team profile. The rating is the team’s, as published on Zillow.
+      <Container className="py-12 sm:py-16">
+        <ReviewSummaries />
+        <section className="mt-14">
+          <h2 className="text-3xl text-navy">Google Reviews</h2>
+          <p className="mt-3 max-w-2xl text-slate">160+ Google reviews. These {googleReviews.length} quotes are copied in full, without edits. No Google star average is shown here.</p>
+          <div className="mt-6">
+            <ReviewList reviews={googleReviews} />
+          </div>
+        </section>
+        <section className="mt-14">
+          <h2 className="text-3xl text-navy">Zillow Reviews</h2>
+          <p className="mt-3 max-w-2xl text-slate">
+            {zillowRating} stars from {zillowReviewCount} reviews on the Zillow team profile. These {zillowReviews.length} quotes are copied in full, without edits.
           </p>
-          <a href={site.zillowUrl} rel="noopener" className={`${btnPrimary} mt-6`}>
-            View the Zillow profile
-          </a>
-        </article>
-        <article className="rounded-3xl bg-white p-7">
-          <p className="font-display text-5xl text-navy">160+</p>
-          <h2 className="mt-3 text-2xl text-navy">Google reviews</h2>
-          <p className="mt-3 leading-relaxed text-slate">
-            Sanjeev has 160+ Google reviews on his Google Business Profile. A few public Zillow comments are quoted on the home page without edits. This page does not rewrite them.
-          </p>
-          <a href={site.googleReviewsUrl} target="_blank" rel="noopener" className={`${btnSecondary} mt-6`}>
-            Read Google reviews
-          </a>
-        </article>
-        <div className="md:col-span-2">
-          <RelatedPages exclude="/reviews" />
-        </div>
+          <div className="mt-6">
+            <ReviewList reviews={zillowReviews} />
+          </div>
+        </section>
+        <RelatedPages exclude="/reviews" />
       </Container>
     </>
   );
