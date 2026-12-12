@@ -20,21 +20,24 @@ export function AgentCard() {
   const link = "inline-flex min-h-11 items-center gap-3 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white";
   return (
     <div className="mx-auto w-full max-w-md overflow-hidden rounded-3xl bg-navy shadow-xl shadow-navy/20">
-      <Image
-        src={site.portrait.src}
-        alt={site.portrait.alt}
-        width={site.portrait.width}
-        height={site.portrait.height}
-        priority
-        sizes="(min-width: 1024px) 448px, 90vw"
-        className="h-auto w-full"
-      />
-      <div className="px-6 pb-6 pt-5 text-white sm:px-7">
+      {/* Studio-style grey backdrop. The photo's white background is multiplied into it, so only the white turns grey. */}
+      <div className="bg-[radial-gradient(ellipse_at_50%_35%,#f4f5f7_0%,#e3e6ea_55%,#c9ced5_100%)]">
+        <Image
+          src={site.portrait.src}
+          alt={site.portrait.alt}
+          width={site.portrait.width}
+          height={site.portrait.height}
+          priority
+          sizes="(min-width: 1024px) 448px, 90vw"
+          className="h-auto w-full mix-blend-multiply"
+        />
+      </div>
+      <div className="px-6 pb-6 pt-5 text-center text-white sm:px-7">
         <p className="font-display text-3xl leading-tight text-white">
           <NameWithCredentials credentialsClassName="text-white/80" />
         </p>
         <p className="mt-1 text-white/80">Broker Associate, eXp Realty</p>
-        <ul className="mt-4 grid gap-1">
+        <ul className="mt-4 grid justify-items-center gap-1">
           <li>
             <a href={site.phoneTel} aria-label={`Call ${site.phoneDisplay}`} className={link}>
               <Icon d={phonePath} />
