@@ -67,15 +67,17 @@ export const site = {
 } as const;
 
 const services = [
-  { href: "/buy", label: "Buy" },
-  { href: "/sell", label: "Sell" },
-  { href: "/relocation", label: "Relocation" },
-  { href: "/mortgage-calculator", label: "Mortgage" },
+  { href: "/buy", label: "Buy a Home", icon: "house" },
+  { href: "/sell", label: "Sell a Home", icon: "key" },
+  { href: "/relocation", label: "Relocation", icon: "truck" },
+  { href: "/investing", label: "Real Estate Investing", icon: "chart" },
+  { href: site.valuationUrl, label: "What's My Home Worth?", icon: "calculator" },
 ] as const;
 
 const localLiving = [
   { href: "/communities", label: "Communities" },
   { href: "/events", label: "Events" },
+  { href: "/mortgage-calculator", label: "Mortgage Calculator" },
 ] as const;
 
 // Dropdowns in the header, shown first and in this order.

@@ -7,6 +7,7 @@ const pages = [
   { href: "/mortgage-calculator", label: "Mortgage payment calculator" },
   { href: "/sell", label: "Sell my home in Seminole County" },
   { href: "/relocation", label: "Relocation realtor in Orlando" },
+  { href: "/investing", label: "Real estate investing" },
   { href: "/communities", label: "Central Florida communities" },
   { href: "/blog", label: "Central Florida market notes" },
   { href: "/indian-realtor-orlando", label: "Hindi, Punjabi, and Urdu speaking realtor" },
