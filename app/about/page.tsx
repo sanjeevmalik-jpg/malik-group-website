@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
-import { AboutContactLinks, Container, CtaLinks, ExperienceMotto, PageHero } from "@/components/ui";
+import { AboutContactLinks, ConsultationCta, Container, CtaLinks, ExperienceMotto, PageHero } from "@/components/ui";
 import { entitySummary, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -46,8 +46,9 @@ export default function AboutPage() {
               The engineering background is how I look at a house and a contract together. I sort the property, the numbers, and the terms, then say what the choice actually is. Negotiation stays practical: what an offer says, what it leaves open, and what happens next. I help buyers, sellers, investors, and first-time buyers.
             </p>
             <p className="mt-4">
-              I work in {site.areas.join(", ")}, across {site.counties.join(", ")} counties. I welcome clients of every background, and I do not describe a place by who lives there.
+              I work in {site.areas.join(", ")}, across {site.counties.join(", ")} counties.
             </p>
+            <ConsultationCta className="mt-4" />
             <ExperienceMotto className="mt-6" />
           </section>
           <section>
