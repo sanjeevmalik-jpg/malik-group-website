@@ -31,21 +31,25 @@ export function ScrollReveal() {
   return null;
 }
 
-// Counts up to `value` once when it scrolls into view. The real value is in the page
-// (server-rendered and for screen readers); only the visible digits animate, and only
-// when the number starts off-screen, so a visitor never sees it jump backwards.
+// Counts up from 0 to `value` once it is in view (on every page load). The real value is in
+// the page (server-rendered and for screen readers). CSS hides the digits until counting starts
+// (see .js-count in globals.css) and shows them after 3 s regardless, so they never stay hidden.
 export function CountUp({ value, decimals = 0, suffix = "" }: { value: number; decimals?: number; suffix?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const final = `${value.toFixed(decimals)}${suffix}`;
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || reducedMotion() || !("IntersectionObserver" in window)) return;
-    if (el.getBoundingClientRect().top < window.innerHeight) return;
+    if (!el) return;
     const show = (n: number) => {
       el.textContent = `${n.toFixed(decimals)}${suffix}`;
     };
+    if (reducedMotion() || !("IntersectionObserver" in window)) {
+      el.dataset.counting = "";
+      return;
+    }
     show(0);
+    el.dataset.counting = "";
     let frame = 0;
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -71,7 +75,7 @@ export function CountUp({ value, decimals = 0, suffix = "" }: { value: number; d
 
   return (
     <>
-      <span ref={ref} aria-hidden="true" className="tabular-nums">
+      <span ref={ref} data-countup aria-hidden="true" className="tabular-nums">
         {final}
       </span>
       <span className="sr-only">{final}</span>

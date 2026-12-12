@@ -36,7 +36,9 @@ export function CredibilityStrip() {
           rel="noopener"
           aria-label="160 plus Google reviews, opens the reviews on Google"
         >
-          <p className="font-display text-4xl text-navy">160+</p>
+          <p className="font-display text-4xl text-navy">
+            <CountUp value={160} suffix="+" />
+          </p>
           <p className="mt-2 font-semibold text-navy">Google reviews</p>
           <p className="mt-1 text-slate">Read them on Sanjeev’s Google Business Profile.</p>
         </a>

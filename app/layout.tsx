@@ -59,7 +59,11 @@ const analyticsEnabled = process.env.VERCEL_ENV === "production";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-      <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable} h-full antialiased`}>
+      <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable} h-full antialiased`} suppressHydrationWarning>
+        <head>
+          {/* Lets the count-up numbers start hidden only when JavaScript runs (see .js-count in globals.css). */}
+          <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js-count')" }} />
+        </head>
       <body className="flex min-h-full flex-col pb-[calc(4.75rem+env(safe-area-inset-bottom))] md:pb-0">
         <JsonLd data={siteGraphSchema} />
         <Header />
