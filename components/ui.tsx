@@ -269,17 +269,9 @@ export function Portrait({
   );
 }
 
-export function CentralFloridaLine({ className = "" }: { className?: string }) {
-  return (
-    <p className={`font-display text-xl leading-snug font-semibold text-navy sm:text-2xl ${className}`}>
-      Calling Central Florida Home Since 1999. Helping Buyers and Sellers for Over 15 Years.
-    </p>
-  );
-}
-
 export function ExperienceMotto({ className = "" }: { className?: string }) {
   return (
-    <p className={`max-w-full font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
+    <p className={`max-w-full font-display text-lg leading-snug font-semibold text-navy sm:text-xl ${className}`}>
       Experience{"\u00A0"}
       <span aria-hidden="true">•</span> Integrity{"\u00A0"}
       <span aria-hidden="true">•</span> Results
