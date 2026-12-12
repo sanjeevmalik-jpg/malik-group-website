@@ -49,22 +49,18 @@ export default function HomePage() {
         <HeroBackground />
         <Container className="relative z-10 pt-[16vh] lg:pt-20">
           <div className="max-w-2xl pb-8 lg:max-w-[56%] lg:pb-20 xl:max-w-2xl">
-            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.14em] text-white sm:text-sm sm:tracking-[0.16em] [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]">
-              <span className="h-px w-6 shrink-0 bg-[#ffb070] sm:w-8" aria-hidden="true" />
-              CENTRAL FLORIDA REAL ESTATE
-              <span className="hidden h-px w-8 sm:block bg-[#ffb070]" aria-hidden="true" />
+            <p className="text-sm font-semibold tracking-[0.12em] text-[#ffb070] [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
+              CENTRAL FLORIDA REAL ESTATE | eXp REALTY
             </p>
-            <h1 className="mt-3 text-4xl font-bold leading-[1.1] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] sm:text-5xl lg:text-[3.4rem] xl:text-6xl">
-              <span className="block">Your Local Expert</span>
-              <span className="block">
-                and <span className="text-[#ffb070]">Trusted Guide</span>
-              </span>
-              <span className="mt-2 block text-2xl font-normal italic text-white sm:text-3xl">in Central Florida Since 1999</span>
+            <h1 className="mt-3 text-4xl leading-[1.15] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-[3.4rem] xl:text-6xl">
+              <span className="block">Local Expertise.</span>
+              <span className="block">Proven Results.</span>
+              <span className="block text-[#ffb070]">Personalized Service.</span>
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]">
-              Sanjeev Malik is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has received five
-              consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, earned the GRI in 2016, and works in
-              English, Hindi, Punjabi, and Urdu.
+            <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Calling Central Florida Home Since 1999</p>
+            <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
+              Whether you’re buying, selling, investing, or relocating, I bring experience, market knowledge, and a personal commitment to helping
+              you make the right real estate decisions.
             </p>
             <ul className="mt-6 grid max-w-xl grid-cols-1 gap-4 text-sm font-semibold leading-snug text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] sm:grid-cols-3">
               {heroHighlights.map((item) => (
