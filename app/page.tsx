@@ -8,7 +8,7 @@ import { Testimonials } from "@/components/Testimonials";
 import { Container, CtaLinks, EmailAddress, PhoneWithText, Tagline } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { communities } from "@/lib/communities";
-import { entitySummary, homeFaqs, pageMeta } from "@/lib/seo";
+import { homeFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
 export const metadata = pageMeta({
@@ -49,21 +49,26 @@ export default function HomePage() {
           <AgentCard />
           <div className="space-y-5 text-lg leading-[1.7] text-slate">
             <h2 className="text-3xl text-navy sm:text-4xl">About Sanjeev Malik</h2>
-            <p>{entitySummary()}</p>
             <p>
-              The engineering background shows up in how he reads a house and a contract. He looks at the property, the numbers, and the terms, then explains the choice in plain language. Negotiation stays practical: what the offer says, what it leaves open, and what happens next.
+              Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has lived in Central Florida since 1999. He works in English, Hindi, Punjabi, and Urdu.
+            </p>
+            <h3 className="text-2xl text-navy">Why Work With Me</h3>
+            <p>
+              He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, and he earned the GRI in 2016. With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and he has 160+ Google reviews.
             </p>
             <p>
-              He helps people buy, sell, and invest, including first-time buyers, in {site.areas.join(", ")}, across {site.counties.join(", ")} counties. He works with clients of every background and does not describe a place by who lives there.
+              The engineering background shows up in how he reads a house and a contract. He looks at the property, the numbers, and the terms, then explains the choice in plain language.
             </p>
             <p>
-              With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow. Sanjeev has 160+ Google reviews. Those comments stay on the public profiles, and a few Zillow reviews are quoted below without edits.
+              He helps buyers, sellers, investors, and first-time buyers in {site.areas.join(", ")}, across {site.counties.join(", ")} counties. He works with clients of every background and does not describe a place by who lives there. A few of those reviews are quoted in the next section, without edits.
             </p>
           </div>
         </Container>
       </section>
 
-      <section className="py-14 sm:py-16">
+      <Testimonials />
+
+      <section className="bg-white py-14 sm:py-16">
         <Container>
           <h2 className="text-3xl text-navy sm:text-4xl">Buy, sell, or move here</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
@@ -106,7 +111,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-white py-14 sm:py-16">
+      <section className="py-14 sm:py-16">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -135,9 +140,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <Testimonials />
-
-      <section className="py-16 sm:py-20">
+      <section className="bg-white py-16 sm:py-20">
         <Container className="grid gap-6 lg:grid-cols-2">
           <div className="rounded-3xl border border-orange/40 bg-[#fff8f3] p-7 sm:p-9">
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Languages</p>

@@ -4,7 +4,7 @@ import { ZillowReviewCarousel } from "@/components/ZillowReviewCarousel";
 
 export function Testimonials() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="py-16 sm:py-20">
       <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Reviews</p>
         <h2 className="mt-3 max-w-3xl text-3xl text-navy sm:text-4xl">What clients wrote, in their words</h2>

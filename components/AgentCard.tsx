@@ -14,6 +14,17 @@ export function AgentCard() {
       <div className="mt-1 flex justify-center">
         <EmailAddress />
       </div>
+      <p className="mt-3 text-sm font-semibold tracking-[0.14em] text-navy">
+        Experience
+        <span className="px-2 text-orange" aria-hidden="true">
+          •
+        </span>
+        Integrity
+        <span className="px-2 text-orange" aria-hidden="true">
+          •
+        </span>
+        Results
+      </p>
       <div className="mt-4 flex items-center justify-center gap-3">
         <IconAgentBadge size={140} />
         <p className="text-base font-semibold text-navy">eXp Realty ICON Agent</p>
