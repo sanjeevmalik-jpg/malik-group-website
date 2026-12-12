@@ -154,7 +154,7 @@ export function ReachSanjeev({ className = "" }: { className?: string }) {
 export function ConsultationCta({ className = "" }: { className?: string }) {
   return (
     <div className={className}>
-      <p>Planning a move in Central Florida? Call, text, or send a message to talk through your goals and next steps.</p>
+      <p>Planning your next move? Let’s connect.</p>
       <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Link href="/contact" className={btnPrimary}>
           Schedule a Consultation
@@ -285,13 +285,35 @@ export function Portrait({
   );
 }
 
-export function ExperienceMotto({ className = "" }: { className?: string }) {
+export function CommitmentLine({ className = "" }: { className?: string }) {
   return (
-    <p className={`max-w-full font-display text-lg leading-snug font-semibold text-navy sm:text-xl ${className}`}>
-      Experience{"\u00A0"}
-      <span aria-hidden="true">•</span> Integrity{"\u00A0"}
-      <span aria-hidden="true">•</span> Results
+    <p className={`max-w-full font-display text-lg font-bold leading-snug text-navy sm:text-xl ${className}`}>
+      Your{"\u00A0"}Goals. Your{"\u00A0"}Investment. My{"\u00A0"}Commitment.
     </p>
+  );
+}
+
+export function WhyWorkWithMe({ className = "" }: { className?: string }) {
+  return (
+    <div className={className}>
+      <h3 className="text-2xl text-navy">Why Work With Me</h3>
+      <div className="mt-5 space-y-5">
+        <p>
+          A Central Florida resident since 1999, I bring over 15 years of real estate experience, extensive local market knowledge, strong negotiation skills, and personalized service to every transaction.
+        </p>
+        <p>
+          As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016. Together with my team, I have helped over 225 families buy or sell properties, including 30 sales in the past 12 months. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews.
+        </p>
+        <p>
+          Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful. My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts.
+        </p>
+        <p>
+          Whether you are buying, selling, investing, or relocating, I am committed to protecting your interests and helping you make informed decisions with confidence.
+        </p>
+        <CommitmentLine />
+        <ConsultationCta />
+      </div>
+    </div>
   );
 }
 
