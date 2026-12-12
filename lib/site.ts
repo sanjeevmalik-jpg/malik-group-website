@@ -25,7 +25,14 @@ export const site = {
   searchUrl: "https://sanjeevmalik.exprealty.com/",
   valuationUrl: "https://sanjeevmalik.exprealty.com/seller/valuation/",
   zillowUrl: "https://www.zillow.com/profile/SanjeevMalikTeam/",
-  googleBusinessUrl: "https://share.google/A8QiUrdW4lVTOQ0Uy",
+  googleBusinessUrl:
+    "https://www.google.com/maps/place/Sanjeev+Malik+-+Florida+Real+Estate+Agent/data=!4m7!3m6!1s0x88c36b82c55f3403:0xcb31c0fca252817a!8m2!3d28.555142!4d-81.417667!16s%2Fg%2F11rtsktgsy",
+  // Same Google Business Profile, opened on the Reviews tab.
+  googleReviewsUrl:
+    "https://www.google.com/maps/place/Sanjeev+Malik+-+Florida+Real+Estate+Agent/data=!4m8!3m7!1s0x88c36b82c55f3403:0xcb31c0fca252817a!8m2!3d28.555142!4d-81.417667!9m1!1b1!16s%2Fg%2F11rtsktgsy",
+  // Read on the Google Business Profile on 2026-12-12: 5.0 stars, 168 reviews.
+  googleRating: 5.0,
+  googleRatingChecked: "December 2026",
   leadSource: "sanjeevmalik.com website",
   // Public GA4 Measurement ID (property "sanjeevMalik.com" in Sanjeev's Google Analytics).
   gaMeasurementId: "G-KNB3G0P0RG",

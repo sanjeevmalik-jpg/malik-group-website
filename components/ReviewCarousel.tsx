@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { StarRating } from "@/components/StarRating";
 
 export type ReviewItem = {
   name: string;
@@ -28,31 +29,16 @@ function initials(name: string) {
   return name.slice(0, 1).toUpperCase();
 }
 
-function Stars({ rating }: { rating: number }) {
-  return (
-    <div className="flex items-center gap-1 text-orange" role="img" aria-label={`${rating} out of 5 stars`}>
-      {Array.from({ length: 5 }, (_, i) => (
-        <svg key={i} viewBox="0 0 20 20" className="h-4 w-4" aria-hidden="true">
-          <path
-            fill={i < rating ? "currentColor" : "none"}
-            stroke="currentColor"
-            strokeWidth="1.2"
-            d="m10 1.8 2.2 4.6 5 .7-3.6 3.5.9 5L10 13.2 5.5 15.6l.9-5L2.8 7.1l5-.7L10 1.8Z"
-          />
-        </svg>
-      ))}
-    </div>
-  );
-}
-
 function ReviewCard({
   review,
   mark,
+  starColor,
   expanded,
   onToggle,
 }: {
   review: ReviewItem;
   mark: ReactNode;
+  starColor: string;
   expanded: boolean;
   onToggle: () => void;
 }) {
@@ -73,11 +59,11 @@ function ReviewCard({
 
   return (
     <article
-      className="flex h-full flex-col rounded-3xl border border-line bg-white p-5 sm:p-6"
+      className="flex h-full flex-col rounded-3xl border border-line border-t-4 border-t-orange bg-white p-5 shadow-[0_8px_24px_-12px_rgba(26,54,93,0.25)] sm:p-6"
       aria-label={`${review.name}, ${review.rating} out of 5 stars`}
     >
       <div className="flex items-center justify-between gap-3">
-        <Stars rating={review.rating} />
+        <StarRating rating={review.rating} color={starColor} sizeClass="h-5 w-5" label={`${review.rating} out of 5 stars`} />
         {mark}
       </div>
       {review.context ? <p className="mt-3 text-sm font-semibold text-navy">{review.context}</p> : null}
@@ -122,6 +108,8 @@ export function ReviewCarousel({
   profileUrl,
   linkText,
   footnote,
+  summary,
+  starColor = "#e07834",
 }: {
   reviews: ReviewItem[];
   label: string;
@@ -131,6 +119,8 @@ export function ReviewCarousel({
   profileUrl: string;
   linkText: string;
   footnote: string;
+  summary?: ReactNode;
+  starColor?: string;
 }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -201,11 +191,13 @@ export function ReviewCarousel({
         if (delta < -48) step(1);
       }}
     >
-      <div className="flex items-end justify-between gap-4">
-        <p className="inline-flex items-center gap-2 text-sm font-semibold text-navy">
-          {mark}
-          {label}
-        </p>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        {summary ?? (
+          <p className="inline-flex items-center gap-2 text-sm font-semibold text-navy">
+            {mark}
+            {label}
+          </p>
+        )}
         <p className="text-sm text-slate">
           {index + 1} of {reviews.length}
         </p>
@@ -216,6 +208,7 @@ export function ReviewCarousel({
             <ReviewCard
               review={review}
               mark={mark}
+              starColor={starColor}
               expanded={expandedId === review.sourceId}
               onToggle={() => setExpandedId((current) => (current === review.sourceId ? null : review.sourceId))}
             />

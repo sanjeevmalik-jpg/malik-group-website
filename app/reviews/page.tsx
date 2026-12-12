@@ -41,7 +41,7 @@ export default function ReviewsPage() {
           <p className="mt-3 leading-relaxed text-slate">
             Sanjeev has 160+ Google reviews on his Google Business Profile. A few public Zillow comments are quoted on the home page without edits. This page does not rewrite them.
           </p>
-          <a href={site.googleBusinessUrl} target="_blank" rel="noopener" className={`${btnSecondary} mt-6`}>
+          <a href={site.googleReviewsUrl} target="_blank" rel="noopener" className={`${btnSecondary} mt-6`}>
             Read Google reviews
           </a>
         </article>

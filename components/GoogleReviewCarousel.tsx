@@ -3,10 +3,11 @@
 import reviewsFile from "@/data/google-reviews.json";
 import { ReviewCarousel, type ReviewItem } from "@/components/ReviewCarousel";
 import { site } from "@/lib/site";
+import { GOOGLE_STAR, RatingBadge } from "@/components/StarRating";
 
 const reviews = reviewsFile.reviews as ReviewItem[];
 
-function GoogleMark() {
+export function GoogleMark() {
   return (
     <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
       <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.7v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8Z" />
@@ -25,8 +26,20 @@ export function GoogleReviewCarousel() {
       shortName="Google"
       ariaLabel="Google reviews"
       mark={<GoogleMark />}
-      profileUrl={site.googleBusinessUrl}
-      linkText="Read all reviews on Google"
+      profileUrl={site.googleReviewsUrl}
+      starColor={GOOGLE_STAR}
+      summary={
+        <RatingBadge
+          href={site.googleReviewsUrl}
+          mark={<GoogleMark />}
+          platform="Google"
+          rating={site.googleRating}
+          starColor={GOOGLE_STAR}
+          count="160+"
+          cta="See them on Google"
+        />
+      }
+      linkText="Read all 160+ reviews on Google"
       footnote={`160+ Google reviews. These quotes are copied from the public Google reviews on Trustindex, checked ${reviewsFile.fetched}, without edits.`}
     />
   );

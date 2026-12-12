@@ -1,4 +1,5 @@
 import { IconAgentBadge } from "@/components/ui";
+import { GOOGLE_STAR, StarRating } from "@/components/StarRating";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
 const tile = "flex h-full flex-col justify-center rounded-3xl border border-line bg-white p-5 shadow-sm";
@@ -28,13 +29,16 @@ export function CredibilityStrip() {
         </a>
         <a
           className={tile}
-          href={site.googleBusinessUrl}
+          href={site.googleReviewsUrl}
           target="_blank"
           rel="noopener"
-          aria-label="160 plus Google reviews, opens the Google Business Profile"
+          aria-label={`${site.googleRating.toFixed(1)} stars from 160 plus Google reviews, opens the reviews on Google`}
         >
-          <p className="font-display text-4xl text-navy">160+</p>
-          <p className="mt-2 font-semibold text-navy">Google reviews</p>
+          <p className="flex items-center gap-3 font-display text-4xl text-navy">
+            {site.googleRating.toFixed(1)}
+            <StarRating rating={site.googleRating} color={GOOGLE_STAR} sizeClass="h-5 w-5" />
+          </p>
+          <p className="mt-2 font-semibold text-navy">160+ Google reviews</p>
           <p className="mt-1 text-slate">Read them on Sanjeev’s Google Business Profile.</p>
         </a>
         <div className={tile}>
