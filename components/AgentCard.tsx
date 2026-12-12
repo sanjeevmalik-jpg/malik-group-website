@@ -17,7 +17,7 @@ const phonePath =
 const mailPath = "M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm18 2-10 7L2 6";
 
 export function AgentCard() {
-  const link = "inline-flex min-h-11 items-center gap-3 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white";
+  const link = "inline-flex min-h-11 items-center gap-3 whitespace-nowrap font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white";
   return (
     <div className="mx-auto w-full max-w-md overflow-hidden rounded-3xl bg-navy shadow-xl shadow-navy/20">
       {/* Studio-style grey backdrop. The photo's white background is multiplied into it, so only the white turns grey. */}
@@ -32,12 +32,12 @@ export function AgentCard() {
           className="h-auto w-full mix-blend-multiply"
         />
       </div>
-      <div className="px-6 pb-6 pt-5 text-center text-white sm:px-7">
+      <div className="px-5 pb-6 pt-5 text-center text-white sm:px-6">
         <p className="font-display text-3xl leading-tight text-white">
           <NameWithCredentials credentialsClassName="text-white/80" />
         </p>
         <p className="mt-1 text-white/80">Broker Associate, eXp Realty</p>
-        <ul className="mt-4 grid justify-items-center gap-1">
+        <ul className="mx-auto mt-3 grid w-fit justify-items-start">
           <li>
             <a href={site.phoneTel} aria-label={`Call ${site.phoneDisplay}`} className={link}>
               <Icon d={phonePath} />
@@ -45,7 +45,7 @@ export function AgentCard() {
             </a>
           </li>
           <li>
-            <a href={`mailto:${site.email}`} aria-label={`Email ${site.email}`} className={`${link} break-all`}>
+            <a href={`mailto:${site.email}`} aria-label={`Email ${site.email}`} className={link}>
               <Icon d={mailPath} />
               {site.email}
             </a>

@@ -33,7 +33,7 @@ function Laurel({ flip = false }: { flip?: boolean }) {
   return (
     <svg
       viewBox="0 0 60 120"
-      className={`hidden h-24 w-12 shrink-0 sm:block sm:h-32 sm:w-16 ${flip ? "-scale-x-100" : ""}`}
+      className={`hidden h-24 w-12 shrink-0 sm:block sm:h-[5.5rem] sm:w-11 ${flip ? "-scale-x-100" : ""}`}
       aria-hidden="true"
       fill={gold}
     >
@@ -58,30 +58,31 @@ export function IconAgentBanner({ className = "" }: { className?: string }) {
       aria-labelledby="icon-agent-heading"
       className={`overflow-hidden rounded-3xl border border-line bg-white shadow-lg shadow-navy/10 md:grid md:grid-cols-[minmax(0,0.75fr)_minmax(0,2fr)] ${className}`}
     >
-      <div className="flex items-center justify-center p-6 sm:p-8">
-        <IconAgentBadge size={220} />
+      {/* Same studio-grey backdrop as the profile photo; the logo's white is multiplied into it. */}
+      <div className="flex items-center justify-center bg-[radial-gradient(ellipse_at_50%_40%,#f4f5f7_0%,#e3e6ea_55%,#c9ced5_100%)] p-5 sm:p-6">
+        <IconAgentBadge size={170} className="mix-blend-multiply" />
       </div>
-      <div className="bg-gradient-to-br from-navy to-navy-deep px-5 py-8 text-center text-white sm:px-8 sm:py-10">
+      <div className="bg-gradient-to-br from-navy to-navy-deep px-5 py-6 text-center text-white sm:px-8 sm:py-7">
         <div className="flex items-center justify-center gap-2 sm:gap-5">
           <Laurel />
           <div className="min-w-0">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] sm:text-sm" style={{ color: gold }}>
               Five-Time Consecutive
             </p>
-            <h3 id="icon-agent-heading" className="mt-2 font-display text-3xl leading-tight text-white sm:text-5xl">
+            <h3 id="icon-agent-heading" className="mt-1 font-display text-3xl leading-tight text-white sm:text-[2.6rem]">
               eXp Realty ICON Agent
             </h3>
           </div>
           <Laurel flip />
         </div>
-        <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed sm:text-base" style={{ color: gold }}>
+        <p className="mx-auto mt-2 text-sm leading-relaxed" style={{ color: gold }}>
           Recognized for exceptional production and contributions to the real estate community.
         </p>
-        <ul className="mt-7 grid grid-cols-3 divide-x divide-white/25">
+        <ul className="mt-5 grid grid-cols-3 divide-x divide-white/25">
           {stats.map((stat) => (
             <li key={stat.label} className="px-2">
-              <p className="font-display text-lg font-bold leading-none text-white min-[400px]:text-2xl sm:text-4xl">{stat.value}</p>
-              <p className="mt-2 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-white/85 sm:text-xs">{stat.label}</p>
+              <p className="font-display text-lg font-bold leading-none text-white min-[400px]:text-2xl sm:text-3xl">{stat.value}</p>
+              <p className="mt-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-white/85 sm:text-xs">{stat.label}</p>
             </li>
           ))}
         </ul>
