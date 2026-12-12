@@ -54,7 +54,7 @@ export default function HomePage() {
             </p>
             <h3 className="text-2xl text-navy">Why Work With Me</h3>
             <p>
-              He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, and he earned the GRI in 2016. With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and he has 160+ Google reviews. Those reviews come back to the same points: quick replies, patient explanations of each step, local market knowledge, and a process that keeps moving.
+              He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, and he earned the GRI in 2016. With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and he has 160+ Google reviews. Clients consistently describe Sanjeev as knowledgeable, patient, responsive, and punctual—a local market expert who is strong with the numbers, resourceful when challenges arise, and accommodating from the first conversation through closing.
             </p>
             <p>
               The engineering background shows up in how he reads a house and a contract. He looks at the property, the numbers, and the terms, then explains the choice in plain language.
