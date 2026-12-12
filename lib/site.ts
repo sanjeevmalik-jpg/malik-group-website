@@ -88,9 +88,9 @@ export const navGroups = [
 export const nav = [
   ...services,
   ...localLiving,
-  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/reviews", label: "Reviews" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
