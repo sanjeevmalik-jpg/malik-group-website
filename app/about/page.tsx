@@ -36,7 +36,11 @@ export default function AboutPage() {
           <section>
             <h2 className="text-3xl text-navy">A Broker Associate since 2014</h2>
             <p className="mt-4">
-              I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have received five consecutive eXp Realty ICON Agent awards. I hold an MBA and a master’s degree in engineering, and I earned the GRI designation in 2016. I work in English, Hindi, Punjabi, and Urdu.
+              I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have lived in Central Florida since 1999. I work in English, Hindi, Punjabi, and Urdu.
+            </p>
+            <h3 className="mt-8 text-2xl text-navy">Why Work With Me</h3>
+            <p className="mt-4">
+              I have received five consecutive eXp Realty ICON Agent awards. I hold an MBA and a master’s degree in engineering, and I earned the GRI designation in 2016. With my team I have helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and I have 160+ Google reviews.
             </p>
             <p className="mt-4">
               The engineering background is how I look at a house and a contract together. I sort the property, the numbers, and the terms, then say what the choice actually is. Negotiation stays practical: what an offer says, what it leaves open, and what happens next. I help buyers, sellers, investors, and first-time buyers.
@@ -63,7 +67,7 @@ export default function AboutPage() {
           <section>
             <h2 className="text-3xl text-navy">The work so far</h2>
             <p className="mt-4">
-              With my team, I have helped 225+ families buy or sell, including 30 sales in the last 12 months. Clients have rated the team 4.9 stars from 150 reviews on Zillow, and I have 160+ Google reviews. Those reviews are public. I do not rewrite them here.
+              Those sales and reviews are public. A few are quoted on the home page without edits. I do not rewrite them here.
             </p>
           </section>
           <section>
