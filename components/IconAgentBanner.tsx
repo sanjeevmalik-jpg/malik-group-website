@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { IconAgentBadge } from "@/components/ui";
 
 const gold = "#e9c46a";
@@ -52,12 +53,33 @@ function Laurel({ flip = false }: { flip?: boolean }) {
   );
 }
 
+const bannerAlt =
+  "eXp Realty ICON Agent logo. Five-time consecutive eXp Realty ICON Agent, recognized for exceptional production and contributions to the real estate community. $100M+ in real estate sales, 225+ families served, 15+ years of experience.";
+
+// Laptops and up show Sanjeev's banner artwork. Phones and tablets get a coded
+// version, because the artwork's small print would be too small to read there.
 export function IconAgentBanner({ className = "" }: { className?: string }) {
   return (
-    <section
-      aria-labelledby="icon-agent-heading"
-      className={`overflow-hidden rounded-3xl border border-line bg-white shadow-lg shadow-navy/10 md:grid md:grid-cols-[minmax(0,0.75fr)_minmax(0,2fr)] ${className}`}
-    >
+    <section aria-labelledby="icon-agent-heading" className={className}>
+      <h3 id="icon-agent-heading" className="sr-only">
+        Five-time consecutive eXp Realty ICON Agent
+      </h3>
+      <Image
+        src="/icon-agent-banner.webp"
+        alt={bannerAlt}
+        width={2000}
+        height={490}
+        sizes="(min-width: 1152px) 1088px, 100vw"
+        className="hidden h-auto w-full overflow-hidden rounded-3xl border border-line shadow-lg shadow-navy/10 lg:block"
+      />
+      <PhoneBanner />
+    </section>
+  );
+}
+
+function PhoneBanner() {
+  return (
+    <div className="overflow-hidden rounded-3xl border border-line bg-white shadow-lg shadow-navy/10 md:grid md:grid-cols-[minmax(0,0.75fr)_minmax(0,2fr)] lg:hidden">
       {/* Same studio-grey backdrop as the profile photo; the logo's white is multiplied into it. */}
       <div className="flex items-center justify-center bg-[radial-gradient(ellipse_at_50%_40%,#f4f5f7_0%,#e3e6ea_55%,#c9ced5_100%)] p-5 sm:p-6">
         <IconAgentBadge size={170} className="mix-blend-multiply" />
@@ -66,28 +88,30 @@ export function IconAgentBanner({ className = "" }: { className?: string }) {
         <div className="flex items-center justify-center gap-2 sm:gap-5">
           <Laurel />
           <div className="min-w-0">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] sm:text-sm" style={{ color: gold }}>
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-white sm:text-sm">
               Five-Time Consecutive
             </p>
-            <h3 id="icon-agent-heading" className="mt-1 font-display text-3xl leading-tight text-white sm:text-[2.6rem]">
+            <p className="mt-1 font-display text-3xl font-bold leading-tight sm:text-[2.6rem]" style={{ color: gold }}>
               eXp Realty ICON Agent
-            </h3>
+            </p>
           </div>
           <Laurel flip />
         </div>
-        <p className="mx-auto mt-2 text-sm leading-relaxed" style={{ color: gold }}>
+        <p className="mx-auto mt-2 text-sm italic leading-relaxed text-white/90">
           Recognized for exceptional production and contributions to the real estate community.
         </p>
         <ul className="mt-5 grid grid-cols-3 divide-x divide-white/25">
           {stats.map((stat) => (
             <li key={stat.label} className="px-2">
-              <p className="font-display text-lg font-bold leading-none text-white min-[400px]:text-2xl sm:text-3xl">{stat.value}</p>
+              <p className="font-display text-lg font-bold leading-none min-[400px]:text-2xl sm:text-3xl" style={{ color: gold }}>
+                {stat.value}
+              </p>
               <p className="mt-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-white/85 sm:text-xs">{stat.label}</p>
             </li>
           ))}
         </ul>
       </div>
-    </section>
+    </div>
   );
 }
 
