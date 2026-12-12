@@ -299,16 +299,13 @@ export function WhyWorkWithMe({ className = "" }: { className?: string }) {
       <h3 className="text-2xl text-navy">Why Work With Me</h3>
       <div className="mt-5 space-y-5">
         <p>
-          A Central Florida resident since 1999, I bring over 15 years of real estate experience, extensive local market knowledge, strong negotiation skills, and personalized service to every transaction.
+          With over 15 years of real estate experience, I bring extensive local market knowledge, strong negotiation skills, and personalized service to every transaction. As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016.
         </p>
         <p>
-          As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016. Together with my team, I have helped over 225 families buy or sell properties, including 30 sales in the past 12 months. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews.
+          Together with my team, I have helped over 225 families buy or sell properties, achieving over $100 million in real estate sales. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews. Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful.
         </p>
         <p>
-          Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful. My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts.
-        </p>
-        <p>
-          Whether you are buying, selling, investing, or relocating, I am committed to protecting your interests and helping you make informed decisions with confidence.
+          My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts. Whether you are buying, selling, investing, or relocating within Central Florida, I am committed to protecting your interests, maximizing your opportunities, and helping you make informed decisions with confidence.
         </p>
         <CommitmentLine />
         <ConsultationCta />

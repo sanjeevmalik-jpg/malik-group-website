@@ -14,6 +14,11 @@ export function AgentCard() {
       <div className="mt-1 flex justify-center">
         <EmailAddress />
       </div>
+      <p className="mt-3 text-center text-base font-semibold leading-snug text-navy sm:text-lg">
+        Experience{"\u00A0"}
+        <span aria-hidden="true">•</span> Integrity{"\u00A0"}
+        <span aria-hidden="true">•</span> Results
+      </p>
       <div className="mt-4 flex justify-center">
         <IconAgentBadge size={140} />
       </div>
