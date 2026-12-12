@@ -256,7 +256,7 @@ export function Header() {
         </button>
       </div>
       {open ? (
-        <nav id="mobile-nav" aria-label="Mobile" className="max-h-[calc(100dvh-9.5rem)] overflow-y-auto border-t border-line bg-white px-4 py-3 lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="max-h-[calc(100dvh-11.25rem)] overflow-y-auto border-t border-line bg-white px-4 pb-4 pt-3 lg:hidden">
           <ul className="grid gap-1">
             {navGroups.map((group) => (
               <li key={group.id}>

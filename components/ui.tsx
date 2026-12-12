@@ -133,7 +133,7 @@ export function TextSanjeevButton() {
     <a
       href={site.smsTel}
       aria-label={`Text ${site.phoneDisplay}`}
-      className="fixed right-4 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-orange-deep text-white shadow-lg bottom-[calc(5.5rem+env(safe-area-inset-bottom))] hover:bg-orange md:bottom-6 md:right-6"
+      className="fixed right-4 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-orange-deep text-white shadow-lg bottom-[calc(5.75rem+env(safe-area-inset-bottom))] hover:bg-orange md:bottom-6 md:right-6"
     >
       <ChatIcon />
       <span className="sr-only">Text {site.phoneDisplay}</span>
