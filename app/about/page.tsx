@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
-import { AboutContactLinks, ConsultationCta, Container, CtaLinks, ExperienceMotto, PageHero } from "@/components/ui";
+import { AboutContactLinks, Container, CtaLinks, PageHero, WhyWorkWithMe } from "@/components/ui";
 import { entitySummary, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -38,18 +38,7 @@ export default function AboutPage() {
             <p className="mt-4">
               I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have lived in Central Florida since 1999. I work in English, Hindi, Punjabi, and Urdu.
             </p>
-            <h3 className="mt-8 text-2xl text-navy">Why Work With Me</h3>
-            <p className="mt-4">
-              I have received five consecutive eXp Realty ICON Agent awards. I hold an MBA and a master’s degree in engineering, and I earned the GRI designation in 2016. With my team I have helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and I have 160+ Google reviews. Clients consistently describe me as knowledgeable, patient, responsive, and punctual—a local market expert who is strong with the numbers, resourceful when challenges arise, and accommodating from the first conversation through closing.
-            </p>
-            <p className="mt-4">
-              The engineering background is how I look at a house and a contract together. I sort the property, the numbers, and the terms, then say what the choice actually is. Negotiation stays practical: what an offer says, what it leaves open, and what happens next. I help buyers, sellers, investors, and first-time buyers.
-            </p>
-            <p className="mt-4">
-              I work in {site.areas.join(", ")}, across {site.counties.join(", ")} counties.
-            </p>
-            <ConsultationCta className="mt-4" />
-            <ExperienceMotto className="mt-6" />
+            <WhyWorkWithMe className="mt-8" />
           </section>
           <section>
             <h2 className="text-3xl text-navy">A neighbor, and a father</h2>
