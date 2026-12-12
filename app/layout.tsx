@@ -5,6 +5,7 @@ import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileContactBar } from "@/components/MobileContactBar";
+import { TextSanjeevButton } from "@/components/ui";
 import { JsonLd } from "@/components/ui";
 import { siteGraphSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <Footer />
         <MobileContactBar />
+        <TextSanjeevButton />
         {analyticsEnabled ? <ContactClickTracking /> : null}
       </body>
       {analyticsEnabled ? <GoogleAnalytics gaId={site.gaMeasurementId} /> : null}

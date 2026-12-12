@@ -34,9 +34,15 @@ export function Footer() {
           <ul className="mt-4 grid gap-2 text-sm">
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-white/90 hover:text-white">
-                  {item.label}
-                </Link>
+                {item.href.startsWith("http") ? (
+                  <a href={item.href} rel="noopener" className="text-white/90 hover:text-white">
+                    {item.label}
+                  </a>
+                ) : (
+                  <Link href={item.href} className="text-white/90 hover:text-white">
+                    {item.label}
+                  </Link>
+                )}
               </li>
             ))}
             <li>
