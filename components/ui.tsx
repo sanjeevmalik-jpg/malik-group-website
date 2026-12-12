@@ -217,13 +217,17 @@ export function PageHero({
   children,
   before,
   media,
+  agent = false,
 }: {
   eyebrow?: string;
   title: string;
   children?: React.ReactNode;
   before?: React.ReactNode;
   media?: React.ReactNode;
+  /** Show Sanjeev's small headshot chip under the intro. */
+  agent?: boolean;
 }) {
+  const agentNode = agent ? <AgentBadge className="mt-6" /> : null;
   const eyebrowNode = eyebrow ? (
     <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">{eyebrow}</p>
   ) : null;
@@ -237,6 +241,7 @@ export function PageHero({
           {eyebrowNode}
           {titleNode}
           {children ? <div className="mt-5 max-w-2xl text-lg leading-relaxed text-slate">{children}</div> : null}
+          {agentNode}
         </Container>
       </header>
     );
@@ -251,8 +256,11 @@ export function PageHero({
           {titleNode}
         </div>
         <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">{media}</div>
-        {children ? (
-          <div className="max-w-2xl text-lg leading-relaxed text-slate lg:col-start-1 lg:row-start-2">{children}</div>
+        {children || agentNode ? (
+          <div className="lg:col-start-1 lg:row-start-2">
+            {children ? <div className="max-w-2xl text-lg leading-relaxed text-slate">{children}</div> : null}
+            {agentNode}
+          </div>
         ) : null}
       </Container>
     </header>
@@ -273,6 +281,32 @@ export function NameWithCredentials({
         , MBA, GRI
       </span>
     </span>
+  );
+}
+
+/** Small headshot chip used in page headers on the buyer and seller pages. */
+export function AgentBadge({ className = "" }: { className?: string }) {
+  return (
+    <div className={`inline-flex items-center gap-4 rounded-full border border-line bg-white py-2 pl-2 pr-6 shadow-sm ${className}`}>
+      <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-[radial-gradient(ellipse_at_50%_35%,#f4f5f7_0%,#e3e6ea_55%,#c9ced5_100%)] ring-2 ring-[#fcefe3]">
+        <Image
+          src="/sanjeev-malik-hero.webp"
+          alt=""
+          fill
+          sizes="128px"
+          className="origin-[38%_22%] scale-[1.6] object-cover object-top"
+        />
+      </span>
+      <span className="text-left leading-tight">
+        <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-orange-deep">Your local guide</span>
+        <span className="mt-1 block font-display text-lg text-navy">
+          <NameWithCredentials />
+        </span>
+        <a href={site.phoneTel} className="mt-0.5 inline-block text-sm font-semibold text-slate underline decoration-slate/30 underline-offset-4 hover:decoration-slate">
+          {site.phoneDisplay}
+        </a>
+      </span>
+    </div>
   );
 }
 

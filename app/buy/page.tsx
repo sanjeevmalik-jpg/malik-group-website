@@ -48,6 +48,7 @@ export default function BuyPage() {
         })}
       />
       <PageHero
+        agent
         eyebrow="Buy"
         title="Search Central Florida homes with a local guide."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Buy", path: "/buy" }]} />}

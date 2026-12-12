@@ -30,6 +30,7 @@ export default function SellPage() {
         })}
       />
       <PageHero
+        agent
         eyebrow="Sell"
         title="A clear plan for selling, starting with a real value."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Sell", path: "/sell" }]} />}
