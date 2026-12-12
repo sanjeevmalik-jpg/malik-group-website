@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { btnPrimary, EmailAddress, PhoneWithText } from "@/components/ui";
+import { trackLead } from "@/components/Analytics";
 import { FRIENDLY_LEAD_ERROR, parseLead, type LeadField } from "@/lib/lead";
 
 type DealType = "buyer" | "seller" | "buyer,seller";
@@ -70,6 +71,7 @@ export function LeadForm({
         setDone(false);
         return;
       }
+      trackLead(sourcePage, payload.dealType);
       setDone(true);
       form.reset();
     } catch {

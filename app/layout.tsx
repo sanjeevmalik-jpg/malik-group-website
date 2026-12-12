@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { ContactClickTracking } from "@/components/Analytics";
 import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -52,6 +54,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+// Only the live Vercel production site reports to Google Analytics; local dev and preview deploys do not.
+const analyticsEnabled = process.env.VERCEL_ENV === "production";
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
       <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable} h-full antialiased`}>
@@ -63,7 +68,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <Footer />
         <MobileContactBar />
+        {analyticsEnabled ? <ContactClickTracking /> : null}
       </body>
+      {analyticsEnabled ? <GoogleAnalytics gaId={site.gaMeasurementId} /> : null}
     </html>
   );
 }

@@ -27,6 +27,8 @@ export const site = {
   zillowUrl: "https://www.zillow.com/profile/SanjeevMalikTeam/",
   googleBusinessUrl: "https://share.google/A8QiUrdW4lVTOQ0Uy",
   leadSource: "sanjeevmalik.com website",
+  // Public GA4 Measurement ID (property "sanjeevMalik.com" in Sanjeev's Google Analytics).
+  gaMeasurementId: "G-KNB3G0P0RG",
   languages: ["English", "Hindi", "Punjabi", "Urdu"] as const,
   areas: [
     "Lake Mary",
