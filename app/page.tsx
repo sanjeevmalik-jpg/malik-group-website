@@ -30,14 +30,19 @@ export default function HomePage() {
         <HeroBackground />
         <Container className="relative z-10 pt-[16vh] pb-14 lg:py-24">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              Central Florida · eXp Realty
+            <p className="text-sm font-semibold tracking-[0.12em] text-[#ffb070] [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
+              CENTRAL FLORIDA REAL ESTATE | eXp REALTY
             </p>
-            <h1 className="mt-3 text-4xl leading-[1.12] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-6xl">
-              Central Florida real estate, with a guide who has lived here since 1999.
+            <h1 className="mt-3 text-4xl leading-[1.15] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-6xl">
+              <span className="block">Local Expertise.</span>
+              <span className="block">Proven Results.</span>
+              <span className="block text-[#ffb070]">Personalized Service.</span>
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              Sanjeev Malik is a Broker Associate with eXp Realty LLC and has been a Realtor since {CAREER_START_YEAR}. He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, earned the GRI in 2016, and works in English, Hindi, Punjabi, and Urdu.
+            <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
+              Calling Central Florida Home Since 1999
+            </p>
+            <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
+              Whether you’re buying, selling, investing, or relocating, I bring experience, market knowledge, and a personal commitment to helping you make the right real estate decisions.
             </p>
             <p className="mt-3 text-base font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">{site.languages.join(" · ")}</p>
             <Tagline tone="light" accentClassName="text-[#ffb070]" className="mt-5" />
