@@ -91,7 +91,7 @@ export function HeroBackground() {
         />
       ) : null}
       {/* Kept dark and even so the video stays in the background behind the headline and portrait. */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(16,36,63,0.35)_0%,rgba(16,36,63,0.6)_30%,rgba(16,36,63,0.66)_100%)] lg:bg-[linear-gradient(100deg,rgba(16,36,63,0.74)_0%,rgba(16,36,63,0.58)_40%,rgba(16,36,63,0.4)_70%,rgba(16,36,63,0.45)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(16,36,63,0.28)_0%,rgba(16,36,63,0.52)_30%,rgba(16,36,63,0.58)_100%)] lg:bg-[linear-gradient(100deg,rgba(16,36,63,0.68)_0%,rgba(16,36,63,0.5)_40%,rgba(16,36,63,0.3)_70%,rgba(16,36,63,0.35)_100%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(16,36,63,0.35)_0%,rgba(16,36,63,0)_40%)]" />
     </div>
   );

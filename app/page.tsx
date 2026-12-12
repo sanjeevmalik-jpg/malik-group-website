@@ -60,8 +60,9 @@ export default function HomePage() {
               <span>160+ Google Reviews</span>
             </a>
           </div>
-          {/* Portrait stands on the bottom edge of the hero. A soft glow behind it separates it from the video. */}
-          <div className="relative mx-auto w-full max-w-[300px] self-end sm:max-w-[360px] lg:mx-0 lg:ml-auto lg:max-w-[480px]">
+          {/* On phones the portrait stands on the bottom edge of the hero. On laptops its top lines up with the
+              "Central Florida Real Estate" line and its lower edge fades into the video. A soft glow lifts it off the video. */}
+          <div className="relative mx-auto w-full max-w-[300px] self-end sm:max-w-[360px] lg:mx-0 lg:ml-auto lg:max-w-[440px] lg:self-start">
             <div
               className="absolute inset-x-[6%] bottom-0 top-[12%] rounded-t-full bg-[radial-gradient(ellipse_at_50%_40%,rgba(255,255,255,0.16)_0%,rgba(255,255,255,0.05)_55%,rgba(255,255,255,0)_75%)]"
               aria-hidden="true"
@@ -72,8 +73,8 @@ export default function HomePage() {
               width={582}
               height={674}
               priority
-              sizes="(min-width: 1024px) 480px, (min-width: 640px) 360px, 300px"
-              className="relative h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)]"
+              sizes="(min-width: 1024px) 440px, (min-width: 640px) 360px, 300px"
+              className="relative h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)] lg:[mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
             />
           </div>
         </Container>
