@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
-import { AboutContactLinks, Container, CtaLinks, ExperienceMotto, PageHero } from "@/components/ui";
+import { AboutContactLinks, CentralFloridaLine, Container, CtaLinks, ExperienceMotto, PageHero } from "@/components/ui";
 import { entitySummary, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -32,9 +32,10 @@ export default function AboutPage() {
       </PageHero>
       <Container className="grid items-start gap-10 py-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:py-16">
         <AgentCard />
-        <div className="space-y-10 text-lg leading-[1.7] text-slate">
+        <div className="min-w-0 space-y-10 text-lg leading-[1.7] text-slate">
           <section>
             <h2 className="text-3xl text-navy">A Broker Associate since 2014</h2>
+            <CentralFloridaLine className="mt-4" />
             <p className="mt-4">
               I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have lived in Central Florida since 1999. I work in English, Hindi, Punjabi, and Urdu.
             </p>

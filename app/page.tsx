@@ -5,7 +5,7 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
-import { Container, CtaLinks, EmailAddress, ExperienceMotto, PhoneWithText, Tagline } from "@/components/ui";
+import { CentralFloridaLine, Container, CtaLinks, EmailAddress, ExperienceMotto, PhoneWithText, Tagline } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { communities } from "@/lib/communities";
 import { homeFaqs, pageMeta } from "@/lib/seo";
@@ -47,8 +47,9 @@ export default function HomePage() {
       <section id="about-sanjeev" className="border-t border-line bg-white">
         <Container className="grid items-start gap-10 py-16 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14 lg:py-20">
           <AgentCard />
-          <div className="space-y-5 text-lg leading-[1.7] text-slate">
+          <div className="min-w-0 space-y-5 text-lg leading-[1.7] text-slate">
             <h2 className="text-3xl text-navy sm:text-4xl">About Sanjeev Malik</h2>
+            <CentralFloridaLine />
             <p>
               Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has lived in Central Florida since 1999. He works in English, Hindi, Punjabi, and Urdu.
             </p>

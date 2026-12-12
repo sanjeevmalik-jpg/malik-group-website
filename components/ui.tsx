@@ -269,10 +269,18 @@ export function Portrait({
   );
 }
 
+export function CentralFloridaLine({ className = "" }: { className?: string }) {
+  return (
+    <p className={`font-display text-xl leading-snug font-semibold text-navy sm:text-2xl ${className}`}>
+      Calling Central Florida Home Since 1999. Helping Buyers and Sellers for Over 15 Years.
+    </p>
+  );
+}
+
 export function ExperienceMotto({ className = "" }: { className?: string }) {
   const words = ["Experience", "Integrity", "Results"];
   return (
-    <p className={`font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
+    <p className={`max-w-full text-balance font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
       {words.map((word, index) => (
         <span key={word}>
           {word}
