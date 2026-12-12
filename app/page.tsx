@@ -155,7 +155,7 @@ export default function HomePage() {
             ))}
           </div>
           <p className="mt-6">
-            <Link href="/mortgage-calculator" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
+            <Link href="/mortgage#calculator" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
               Estimate a monthly payment
             </Link>
             <span className="mx-2 text-slate">·</span>

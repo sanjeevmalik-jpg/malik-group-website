@@ -80,7 +80,7 @@ export default function BuyPage() {
           <p className="mt-3 max-w-2xl leading-relaxed text-slate">
             Try a home price, down payment, and an example rate. Taxes, insurance, and HOA dues are estimates you can change. It is not a loan quote.
           </p>
-          <Link href="/mortgage-calculator" className="mt-5 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4">
+          <Link href="/mortgage#calculator" className="mt-5 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4">
             Open the mortgage calculator
           </Link>
         </section>

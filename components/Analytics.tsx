@@ -20,6 +20,16 @@ export function ContactClickTracking() {
   return null;
 }
 
+/** First time a visitor changes any calculator input on a page view. No amounts are sent. */
+export function trackMortgageCalculatorUse() {
+  sendGAEvent("event", "mortgage_calculator_use", { page_path: window.location.pathname });
+}
+
+/** A tap on the mortgage application QR code or button. */
+export function trackMortgageApplyClick(linkLocation: string) {
+  sendGAEvent("event", "mortgage_application_click", { link_location: linkLocation, page_path: window.location.pathname });
+}
+
 export function trackLead(sourcePage: string, dealType: string) {
   sendGAEvent("event", "generate_lead", { form_location: sourcePage, deal_type: dealType || "unspecified" });
 }

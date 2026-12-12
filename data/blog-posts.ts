@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
         type: "p",
         parts: [
           "You can put an example rate into the ",
-          { text: "mortgage calculator", href: "/mortgage-calculator" },
+          { text: "mortgage calculator", href: "/mortgage#calculator" },
           " and change the price, down payment, taxes, insurance, and HOA dues. The calculator labels its starting rate as an example. It does not pull a live lender quote.",
         ],
       },
@@ -199,7 +199,7 @@ export const blogPosts: BlogPost[] = [
         type: "p",
         parts: [
           "There is no single HOA number that describes Central Florida. Some houses have no association. Others have a monthly fee, a master association, or both. Before you rely on a payment estimate, read the current budget, the reserves, any special assessment, and the rules that affect how you can use the property. The ",
-          { text: "mortgage calculator", href: "/mortgage-calculator" },
+          { text: "mortgage calculator", href: "/mortgage#calculator" },
           " lets you type a monthly HOA amount or leave it at zero.",
         ],
       },

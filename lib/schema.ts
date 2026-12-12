@@ -182,7 +182,7 @@ export function mortgageAppSchema() {
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web",
     isAccessibleForFree: true,
-    url: `${site.url}/mortgage-calculator`,
+    url: `${site.url}/mortgage`,
     description:
       "Estimate a monthly mortgage payment for a Central Florida home. The interest rate is an editable example, not a lender quote.",
     provider: { "@id": personId },

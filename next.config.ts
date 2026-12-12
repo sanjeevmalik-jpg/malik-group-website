@@ -32,6 +32,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/mortgage-calculator",
+        destination: "/mortgage",
+        permanent: true,
+      },
+      {
         source: "/service-areas",
         destination: "/communities",
         permanent: true,

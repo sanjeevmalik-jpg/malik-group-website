@@ -45,7 +45,7 @@ export default function InvestingPage() {
         </ul>
         <p className="mt-8 max-w-3xl leading-relaxed text-slate">
           He works with clients of every background and does not describe a place by who lives there. A payment estimate is on the{" "}
-          <Link href="/mortgage-calculator" className="font-semibold text-navy underline decoration-orange underline-offset-4">
+          <Link href="/mortgage#calculator" className="font-semibold text-navy underline decoration-orange underline-offset-4">
             mortgage calculator
           </Link>
           . It is not a quote and it is not an investment projection.

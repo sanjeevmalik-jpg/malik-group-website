@@ -30,7 +30,7 @@ Counties: Seminole, Volusia, Orange, Osceola.
 
 - https://sanjeevmalik.com/ — Lake Mary realtor and Central Florida home page
 - https://sanjeevmalik.com/buy/ — Buy a home
-- https://sanjeevmalik.com/mortgage-calculator/ — Payment estimate. The rate on the page is an example, not a lender quote.
+- https://sanjeevmalik.com/mortgage/ — Mortgage payment calculator (the rate is an example, not a lender quote) and a link to Sanjeev's online mortgage application. Sanjeev Malik, NMLS #2548934, Florida License #LO136549, NEXA Mortgage, LLC NMLS #1660690.
 - https://sanjeevmalik.com/blog/ — Market notes with cited sources
 - https://sanjeevmalik.com/blog/orlando-housing-market-outlook-2027/
 - https://sanjeevmalik.com/blog/central-florida-mortgage-rates-and-insurance/

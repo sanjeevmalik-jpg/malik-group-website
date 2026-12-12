@@ -51,8 +51,8 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="/mortgage-calculator" className="text-white/90 hover:text-white">
-                Mortgage calculator
+              <Link href="/mortgage" className="text-white/90 hover:text-white">
+                Mortgage calculator and application
               </Link>
             </li>
             <li>

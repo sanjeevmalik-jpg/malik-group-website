@@ -66,6 +66,24 @@ export const site = {
   },
 } as const;
 
+/** Mortgage origination details. Sanjeev originates loans through NEXA Mortgage, LLC. */
+export const mortgage = {
+  applyUrl: "https://app.bevri.ai/apply/2548934",
+  qrSrc: "/mortgage-application-qr.svg",
+  originator: "Sanjeev Malik",
+  originatorNmls: "2548934",
+  floridaLicense: "LO136549",
+  company: "NEXA Mortgage, LLC",
+  companyNmls: "1660690",
+  originatorNmlsUrl: "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2548934",
+  companyNmlsUrl: "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/1660690",
+} as const;
+
+const mortgageMenu = [
+  { href: "/mortgage#calculator", label: "Mortgage Calculator", icon: "calculator" },
+  { href: "/mortgage#apply", label: "Apply for a Mortgage", icon: "form" },
+] as const;
+
 const services = [
   { href: "/buy", label: "Buy a Home", icon: "house" },
   { href: "/sell", label: "Sell a Home", icon: "key" },
@@ -90,6 +108,7 @@ const aboutMenu = [
 // Dropdowns in the header, shown first and in this order.
 export const navGroups = [
   { id: "services", label: "Services", items: services },
+  { id: "mortgage", label: "Mortgage", items: mortgageMenu },
   { id: "local-living", label: "Local Living", items: localLiving },
   { id: "about", label: "About", items: aboutMenu },
 ] as const;
@@ -97,6 +116,7 @@ export const navGroups = [
 // Every page link, in order (the footer lists them all).
 export const nav = [
   ...services,
+  ...mortgageMenu,
   ...localLiving,
   ...aboutMenu,
   { href: "/reviews", label: "Reviews" },

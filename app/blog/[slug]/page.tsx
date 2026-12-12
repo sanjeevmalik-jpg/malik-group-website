@@ -147,7 +147,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
             <EmailAddress />
           </div>
           <div className="mt-4 grid gap-2">
-            <Link href="/mortgage-calculator" className="font-semibold text-navy underline decoration-orange underline-offset-4">
+            <Link href="/mortgage#calculator" className="font-semibold text-navy underline decoration-orange underline-offset-4">
               Mortgage calculator
             </Link>
             <a href={site.searchUrl} rel="noopener" className="font-semibold text-navy underline decoration-orange underline-offset-4">

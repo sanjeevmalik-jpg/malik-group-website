@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState, type ReactNode } from "react";
+import { useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { trackMortgageCalculatorUse } from "@/components/Analytics";
 import { estimateMortgage, pmiApplies } from "@/lib/mortgage";
 import { site } from "@/lib/site";
 
@@ -56,6 +57,14 @@ export function MortgageCalculator() {
   const [pmiRate, setPmiRate] = useState(0.6);
   const [includePmi, setIncludePmi] = useState(true);
   const [showSchedule, setShowSchedule] = useState(false);
+  const usageTracked = useRef(false);
+
+  // Count one calculator use per page view, on the first change. Only the event is sent, never the numbers.
+  function markUsed() {
+    if (usageTracked.current) return;
+    usageTracked.current = true;
+    trackMortgageCalculatorUse();
+  }
 
   const years = termChoice === "custom" ? customYears : termChoice;
   const downPayment = downMode === "percent" ? (price * downPercent) / 100 : downDollars;
@@ -125,7 +134,14 @@ export function MortgageCalculator() {
 
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:items-start">
-      <form className="grid gap-6 rounded-3xl border border-line bg-white p-5 sm:p-7" onSubmit={(event) => event.preventDefault()}>
+      <form
+        className="grid gap-6 rounded-3xl border border-line bg-white p-5 sm:p-7"
+        onSubmit={(event) => event.preventDefault()}
+        onChangeCapture={markUsed}
+        onClickCapture={(event) => {
+          if ((event.target as HTMLElement).closest("button")) markUsed();
+        }}
+      >
         <Field label="Home price">
           <input
             className={numberClass}

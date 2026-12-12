@@ -8,7 +8,7 @@ const paths = [
   "/",
   "/about",
   "/buy",
-  "/mortgage-calculator",
+  "/mortgage",
   "/sell",
   "/relocation",
   "/investing",
