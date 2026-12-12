@@ -278,19 +278,11 @@ export function CentralFloridaLine({ className = "" }: { className?: string }) {
 }
 
 export function ExperienceMotto({ className = "" }: { className?: string }) {
-  const words = ["Experience", "Integrity", "Results"];
   return (
-    <p className={`max-w-full text-balance font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
-      {words.map((word, index) => (
-        <span key={word}>
-          {word}
-          {index < words.length - 1 ? (
-            <span className="px-2.5" aria-hidden="true">
-              •
-            </span>
-          ) : null}
-        </span>
-      ))}
+    <p className={`max-w-full font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
+      Experience{"\u00A0"}
+      <span aria-hidden="true">•</span> Integrity{"\u00A0"}
+      <span aria-hidden="true">•</span> Results
     </p>
   );
 }
