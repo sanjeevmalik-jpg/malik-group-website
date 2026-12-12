@@ -68,6 +68,7 @@ export default function EventsPage() {
         }}
       />
       <PageHero
+        agent
         eyebrow="Events"
         title="Indian and South Asian events in Central Florida."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Events", path: "/events" }]} />}

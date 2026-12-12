@@ -47,6 +47,7 @@ export default function ThingsToDoPage() {
   return (
     <>
       <PageHero
+        agent
         eyebrow="Local living"
         title="Things to do around the cities Sanjeev serves."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Things to do", path: "/things-to-do" }]} />}

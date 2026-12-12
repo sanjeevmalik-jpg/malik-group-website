@@ -34,6 +34,7 @@ export default async function AreaGuidePage({ params }: { params: Promise<{ slug
   return (
     <>
       <PageHero
+        agent
         eyebrow="Area Guide"
         title={guide.title}
         before={

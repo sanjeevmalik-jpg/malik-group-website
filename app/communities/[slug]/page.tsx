@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CommunityImage } from "@/components/CommunityImage";
 import { FaqSection } from "@/components/FaqSection";
 import { NearbyCommunities, RelatedPages } from "@/components/RelatedPages";
-import { Container, CtaLinks } from "@/components/ui";
+import { AgentBadge, Container, CtaLinks } from "@/components/ui";
 import { communities, getCommunity } from "@/lib/communities";
 import { areaDescription, areaFaqs, areaTitle, pageMeta } from "@/lib/seo";
 
@@ -52,6 +52,7 @@ export default async function CommunityPage({ params }: { params: Promise<{ slug
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">{community.county}</p>
           <h1 className="mt-3 text-4xl text-navy sm:text-5xl">{community.name}, Florida</h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate">{community.overview}</p>
+          <AgentBadge className="mt-6" />
         </Container>
       </header>
       <Container className="grid gap-10 py-12 lg:grid-cols-[0.9fr_1.1fr] lg:py-16">
