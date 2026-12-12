@@ -269,6 +269,24 @@ export function Portrait({
   );
 }
 
+export function ExperienceMotto({ className = "" }: { className?: string }) {
+  const words = ["Experience", "Integrity", "Results"];
+  return (
+    <p className={`font-display text-2xl leading-snug font-semibold text-navy sm:text-3xl ${className}`}>
+      {words.map((word, index) => (
+        <span key={word}>
+          {word}
+          {index < words.length - 1 ? (
+            <span className="px-2.5" aria-hidden="true">
+              •
+            </span>
+          ) : null}
+        </span>
+      ))}
+    </p>
+  );
+}
+
 export function Tagline({
   tone = "navy",
   className = "",

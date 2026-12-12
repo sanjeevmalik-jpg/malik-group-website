@@ -5,7 +5,7 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
-import { Container, CtaLinks, EmailAddress, PhoneWithText, Tagline } from "@/components/ui";
+import { Container, CtaLinks, EmailAddress, ExperienceMotto, PhoneWithText, Tagline } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { communities } from "@/lib/communities";
 import { homeFaqs, pageMeta } from "@/lib/seo";
@@ -54,8 +54,9 @@ export default function HomePage() {
             </p>
             <h3 className="text-2xl text-navy">Why Work With Me</h3>
             <p>
-              He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, and he earned the GRI in 2016. With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and he has 160+ Google reviews.
+              He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, and he earned the GRI in 2016. With his team he has helped 225+ families buy or sell, including 30 sales in the last 12 months. The team is rated 4.9 stars from 150 reviews on Zillow, and he has 160+ Google reviews. Those reviews come back to the same points: quick replies, patient explanations of each step, local market knowledge, and a process that keeps moving.
             </p>
+            <ExperienceMotto />
             <p>
               The engineering background shows up in how he reads a house and a contract. He looks at the property, the numbers, and the terms, then explains the choice in plain language.
             </p>
