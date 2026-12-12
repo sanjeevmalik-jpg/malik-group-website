@@ -1,7 +1,8 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
-import { AboutContactLinks, Container, CtaLinks, PageHero, WhyWorkWithMe } from "@/components/ui";
+import { CommitmentBanner } from "@/components/IconAgentBanner";
+import { AboutContactLinks, ConsultationCta, Container, CtaLinks, PageHero, WhyWorkWithMe } from "@/components/ui";
 import { entitySummary, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -39,6 +40,8 @@ export default function AboutPage() {
               I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have lived in Central Florida since 1999. I work in English, Hindi, Punjabi, and Urdu.
             </p>
             <WhyWorkWithMe className="mt-8" />
+            <CommitmentBanner className="mt-8" />
+            <ConsultationCta className="mt-5" />
           </section>
           <section id="team" className="scroll-mt-28">
             <h2 className="text-3xl text-navy">Meet the Team</h2>

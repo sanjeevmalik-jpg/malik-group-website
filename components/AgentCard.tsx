@@ -1,26 +1,58 @@
-import { EmailAddress, IconAgentBadge, NameWithCredentials, PhoneWithText, Portrait } from "@/components/ui";
+import Image from "next/image";
+import { NameWithCredentials } from "@/components/ui";
+import { site } from "@/lib/site";
+
+function Icon({ d }: { d: string }) {
+  return (
+    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10" aria-hidden="true">
+      <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d={d} />
+      </svg>
+    </span>
+  );
+}
+
+const phonePath =
+  "M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z";
+const mailPath = "M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm18 2-10 7L2 6";
 
 export function AgentCard() {
+  const link = "inline-flex min-h-11 items-center gap-3 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white";
   return (
-    <div className="mx-auto w-full max-w-md text-center">
-      <Portrait priority />
-      <p className="mt-5 text-center font-display text-3xl leading-tight text-navy sm:text-4xl">
-        <NameWithCredentials />
-      </p>
-      <p className="mt-1 text-center text-base text-slate">Broker Associate, eXp Realty</p>
-      <div className="mt-3 flex justify-center text-xl sm:text-2xl">
-        <PhoneWithText />
-      </div>
-      <div className="mt-1 flex justify-center">
-        <EmailAddress />
-      </div>
-      <p className="mt-3 text-center text-base font-semibold leading-snug text-navy sm:text-lg">
-        Experience{"\u00A0"}
-        <span aria-hidden="true">•</span> Integrity{"\u00A0"}
-        <span aria-hidden="true">•</span> Results
-      </p>
-      <div className="mt-4 flex justify-center">
-        <IconAgentBadge size={140} />
+    <div className="mx-auto w-full max-w-md overflow-hidden rounded-3xl bg-navy shadow-xl shadow-navy/20">
+      <Image
+        src={site.portrait.src}
+        alt={site.portrait.alt}
+        width={site.portrait.width}
+        height={site.portrait.height}
+        priority
+        sizes="(min-width: 1024px) 448px, 90vw"
+        className="h-auto w-full"
+      />
+      <div className="px-6 pb-6 pt-5 text-white sm:px-7">
+        <p className="font-display text-3xl leading-tight text-white">
+          <NameWithCredentials credentialsClassName="text-white/80" />
+        </p>
+        <p className="mt-1 text-white/80">Broker Associate, eXp Realty</p>
+        <ul className="mt-4 grid gap-1">
+          <li>
+            <a href={site.phoneTel} aria-label={`Call ${site.phoneDisplay}`} className={link}>
+              <Icon d={phonePath} />
+              {site.phoneDisplay}
+            </a>
+          </li>
+          <li>
+            <a href={`mailto:${site.email}`} aria-label={`Email ${site.email}`} className={`${link} break-all`}>
+              <Icon d={mailPath} />
+              {site.email}
+            </a>
+          </li>
+        </ul>
+        <p className="mt-5 border-t border-white/20 pt-4 text-center font-display text-lg italic text-white/90">
+          Experience{" "}
+          <span aria-hidden="true" className="text-orange">•</span> Integrity{" "}
+          <span aria-hidden="true" className="text-orange">•</span> Results
+        </p>
       </div>
     </div>
   );

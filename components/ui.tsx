@@ -164,11 +164,11 @@ export function ReachSanjeev({ className = "" }: { className?: string }) {
   );
 }
 
-export function ConsultationCta({ className = "" }: { className?: string }) {
+export function ConsultationCta({ className = "", centered = false }: { className?: string; centered?: boolean }) {
   return (
-    <div className={className}>
+    <div className={`${centered ? "text-center" : ""} ${className}`}>
       <p>Planning your next move? Let’s connect.</p>
-      <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+      <div className={`mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap ${centered ? "sm:justify-center" : ""}`}>
         <Link href="/contact" className={btnPrimary}>
           Schedule a Consultation
         </Link>
@@ -298,34 +298,46 @@ export function Portrait({
   );
 }
 
-export function CommitmentLine({ className = "" }: { className?: string }) {
-  return (
-    <p className={`max-w-full font-display text-lg font-bold leading-snug text-navy sm:text-xl ${className}`}>
-      Your{"\u00A0"}Goals. Your{"\u00A0"}Investment. My{"\u00A0"}Commitment.
-    </p>
-  );
-}
-
 export function WhyWorkWithMe({ className = "" }: { className?: string }) {
   return (
     <div className={className}>
-      <h3 className="text-2xl text-navy">Why Work With Me</h3>
-      <div className="mt-5 space-y-5">
-        <p>
-          With over 15 years of real estate experience, I bring extensive local market knowledge, strong negotiation skills, and personalized service to every transaction. As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016.
-        </p>
-        <p>
-          Together with my team, I have helped over 225 families buy or sell properties, achieving over $100 million in real estate sales. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews. Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful.
-        </p>
-        <p>
-          My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts. Whether you are buying, selling, investing, or relocating within Central Florida, I am committed to protecting your interests, maximizing your opportunities, and helping you make informed decisions with confidence.
-        </p>
-        <CommitmentLine />
-        <ConsultationCta />
-      </div>
+      <h3 className="text-3xl text-navy">Why Work With Me</h3>
+      <ul className="mt-6 space-y-7">
+        {whyWorkWithMe.map((item) => (
+          <li key={item.title} className="flex gap-4">
+            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#fcefe3] text-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                <path d={item.icon} />
+              </svg>
+            </span>
+            <div className="min-w-0">
+              <h4 className="font-sans text-lg font-bold text-navy">{item.title}</h4>
+              <p className="mt-1 text-base leading-relaxed text-slate">{item.text}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
+
+const whyWorkWithMe = [
+  {
+    title: "Proven Experience & Recognition",
+    icon: "M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM8.2 13.3 7 21l5-3 5 3-1.2-7.7",
+    text: "With over 15 years of real estate experience, I bring extensive local market knowledge, strong negotiation skills, and personalized service to every transaction. As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016.",
+  },
+  {
+    title: "A Record of Results",
+    icon: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",
+    text: "Together with my team, I have helped over 225 families buy or sell properties, achieving over $100 million in real estate sales. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews. Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful.",
+  },
+  {
+    title: "A Unique Advantage",
+    icon: "M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z",
+    text: "My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts. Whether you are buying, selling, investing, or relocating within Central Florida, I am committed to protecting your interests, maximizing your opportunities, and helping you make informed decisions with confidence.",
+  },
+];
 
 export function Tagline({
   tone = "navy",
