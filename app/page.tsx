@@ -8,7 +8,7 @@ import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
 import { CommitmentBanner, IconAgentBanner } from "@/components/IconAgentBanner";
-import { ConsultationCta, Container, CtaLinks, EmailAddress, PhoneWithText, Tagline, WhyWorkWithMe } from "@/components/ui";
+import { ConsultationCta, Container, EmailAddress, PhoneWithText, WhyWorkWithMe } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
@@ -24,45 +24,103 @@ export const metadata = pageMeta({
   absolute: true,
 });
 
+const heroHighlights = [
+  {
+    label: "languages",
+    lines: ["English", "Hindi", "Punjabi", "Urdu"],
+    icon: "M4 5h9v7H8l-3 2.5V12H4zM13 9h7v7h-1v2.5L16 16h-3a1 1 0 0 1-1-1M6.5 8.5h4",
+  },
+  {
+    label: "icon",
+    lines: ["5x Consecutive", "eXp ICON Agent"],
+    icon: "M12 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.8 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3ZM8.5 12.5 7 21l5-2.5 5 2.5-1.5-8.5",
+  },
+  {
+    label: "education",
+    lines: ["MBA,", "Master’s in Engineering,", "GRI (2016)"],
+    icon: "M2.5 9 12 4.5 21.5 9 12 13.5ZM6.5 11v4.5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3V11M21.5 9v5",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
       <section className="relative isolate overflow-hidden bg-navy text-white">
         <HeroBackground />
-        <Container className="relative z-10 pt-[16vh] lg:grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-6 lg:pt-20">
-          <div className="max-w-2xl pb-8 lg:pb-24">
-            <p className="text-sm font-semibold tracking-[0.12em] text-[#ffb070] [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              CENTRAL FLORIDA REAL ESTATE | eXp REALTY
+        <Container className="relative z-10 pt-[16vh] lg:pt-20">
+          <div className="max-w-2xl pb-8 lg:max-w-[56%] lg:pb-20 xl:max-w-2xl">
+            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.14em] text-white sm:text-sm sm:tracking-[0.16em] [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]">
+              <span className="h-px w-6 shrink-0 bg-[#ffb070] sm:w-8" aria-hidden="true" />
+              CENTRAL FLORIDA REAL ESTATE
+              <span className="hidden h-px w-8 sm:block bg-[#ffb070]" aria-hidden="true" />
             </p>
-            <h1 className="mt-3 text-4xl leading-[1.15] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-6xl">
-              <span className="block">Local Expertise.</span>
-              <span className="block">Proven Results.</span>
-              <span className="block text-[#ffb070]">Personalized Service.</span>
+            <h1 className="mt-3 text-4xl font-bold leading-[1.1] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] sm:text-5xl lg:text-[3.4rem] xl:text-6xl">
+              <span className="block">Your Local Expert</span>
+              <span className="block">
+                and <span className="text-[#ffb070]">Trusted Guide</span>
+              </span>
+              <span className="mt-2 block text-2xl font-normal italic text-white sm:text-3xl">in Central Florida Since 1999</span>
             </h1>
-            <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              Calling Central Florida Home Since 1999
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]">
+              Sanjeev Malik is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has received five
+              consecutive eXp Realty ICON Agent awards. He holds an MBA and a master’s degree in engineering, earned the GRI in 2016, and works in
+              English, Hindi, Punjabi, and Urdu.
             </p>
-            <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              Whether you’re buying, selling, investing, or relocating, I bring experience, market knowledge, and a personal commitment to helping you make the right real estate decisions.
-            </p>
-            <p className="mt-3 text-base font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">{site.languages.join(" · ")}</p>
-            <Tagline tone="light" accentClassName="text-[#ffb070]" className="mt-5" />
-            <CtaLinks className="mt-7" tone="onDark" />
+            <ul className="mt-6 grid max-w-xl grid-cols-1 gap-4 text-sm font-semibold leading-snug text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] sm:grid-cols-3">
+              {heroHighlights.map((item) => (
+                <li key={item.label} className="flex items-center gap-3">
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center text-[#ffb070]" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" className="h-8 w-8" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                      <path d={item.icon} />
+                    </svg>
+                  </span>
+                  <span>
+                    {item.lines.map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href={site.searchUrl}
+                rel="noopener"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-orange px-6 text-base font-semibold text-white shadow-lg transition hover:bg-orange-deep"
+              >
+                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5" />
+                </svg>
+                Search Homes
+              </a>
+              <a
+                href={site.valuationUrl}
+                rel="noopener"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/80 bg-white/10 px-6 text-base font-semibold text-white transition hover:bg-white/20"
+              >
+                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 3.5h12a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1ZM8 7h8v3H8zM8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01" />
+                </svg>
+                What’s My Home Worth?
+              </a>
+            </div>
             <a
               href="#reviews"
-              className="mt-6 inline-flex max-w-xl flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]"
+              className="mt-6 inline-flex max-w-xl flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]"
             >
               <StarRating rating={zillowRating} color="#ffd56a" sizeClass="h-4 w-4" label={`${zillowRating} out of 5 stars on Zillow`} />
               <span>
-                {zillowRating}/5 on Zillow ({zillowReviewCount} reviews)
+                {zillowRating}/5 on Zillow ({zillowReviewCount} Reviews)
               </span>
-              <span aria-hidden="true">•</span>
+              <span aria-hidden="true">|</span>
               <span>160+ Google Reviews</span>
             </a>
           </div>
-          {/* On phones the portrait stands on the bottom edge of the hero. On laptops its top lines up with the
-              "Central Florida Real Estate" line and its lower edge fades into the video. A soft glow lifts it off the video. */}
-          <div className="relative mx-auto w-full max-w-[300px] self-end sm:max-w-[360px] lg:mx-0 lg:ml-auto lg:max-w-[440px] lg:self-start">
+          {/* On phones the portrait sits under the text. On laptops it fills the hero's full height: the top of the head
+              lines up with the "Central Florida Real Estate" line and the body runs down to the bottom edge. */}
+          <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[360px] lg:absolute lg:bottom-0 lg:right-8 lg:top-20 lg:mx-0 lg:w-auto lg:max-w-none">
             <div
               className="absolute inset-x-[6%] bottom-0 top-[12%] rounded-t-full bg-[radial-gradient(ellipse_at_50%_40%,rgba(255,255,255,0.16)_0%,rgba(255,255,255,0.05)_55%,rgba(255,255,255,0)_75%)]"
               aria-hidden="true"
@@ -73,8 +131,8 @@ export default function HomePage() {
               width={880}
               height={1181}
               priority
-              sizes="(min-width: 1024px) 440px, (min-width: 640px) 360px, 300px"
-              className="relative h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)] lg:[mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
+              sizes="(min-width: 1024px) 620px, (min-width: 640px) 360px, 300px"
+              className="relative block h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)] lg:h-full lg:w-auto lg:max-w-[40vw] lg:object-contain lg:object-bottom xl:max-w-[46vw]"
             />
           </div>
         </Container>
