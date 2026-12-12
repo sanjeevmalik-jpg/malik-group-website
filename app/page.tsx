@@ -5,7 +5,7 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
-import { Container, CtaLinks, EmailAddress, ExperienceMotto, PhoneWithText, Tagline } from "@/components/ui";
+import { ConsultationCta, Container, CtaLinks, EmailAddress, ExperienceMotto, PhoneWithText, Tagline } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { communities } from "@/lib/communities";
 import { homeFaqs, pageMeta } from "@/lib/seo";
@@ -60,8 +60,9 @@ export default function HomePage() {
               The engineering background shows up in how he reads a house and a contract. He looks at the property, the numbers, and the terms, then explains the choice in plain language.
             </p>
             <p>
-              He helps buyers, sellers, investors, and first-time buyers in {site.areas.join(", ")}, across {site.counties.join(", ")} counties. He works with clients of every background and does not describe a place by who lives there. A few of those reviews are quoted in the next section, without edits.
+              He helps buyers, sellers, investors, and first-time buyers in {site.areas.join(", ")}, across {site.counties.join(", ")} counties.
             </p>
+            <ConsultationCta />
             <ExperienceMotto />
           </div>
         </Container>

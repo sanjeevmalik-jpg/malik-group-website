@@ -151,6 +151,22 @@ export function ReachSanjeev({ className = "" }: { className?: string }) {
   );
 }
 
+export function ConsultationCta({ className = "" }: { className?: string }) {
+  return (
+    <div className={className}>
+      <p>Planning a move in Central Florida? Call, text, or send a message to talk through your goals and next steps.</p>
+      <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <Link href="/contact" className={btnPrimary}>
+          Schedule a Consultation
+        </Link>
+        <a href={site.phoneTel} className={btnSecondary} aria-label={`Call Sanjeev at ${site.phoneDisplay}`}>
+          Call {site.phoneDisplay}
+        </a>
+      </div>
+    </div>
+  );
+}
+
 export function CtaLinks({
   searchLabel = "Search Homes",
   valueLabel = "What’s my home worth",
