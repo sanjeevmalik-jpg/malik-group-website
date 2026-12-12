@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
 import { StarRating } from "@/components/StarRating";
@@ -28,8 +29,8 @@ export default function HomePage() {
     <>
       <section className="relative isolate overflow-hidden bg-navy text-white">
         <HeroBackground />
-        <Container className="relative z-10 pt-[16vh] pb-14 lg:py-24">
-          <div className="max-w-2xl">
+        <Container className="relative z-10 pt-[16vh] lg:grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-6 lg:pt-20">
+          <div className="max-w-2xl pb-8 lg:pb-24">
             <p className="text-sm font-semibold tracking-[0.12em] text-[#ffb070] [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
               CENTRAL FLORIDA REAL ESTATE | eXp REALTY
             </p>
@@ -58,6 +59,22 @@ export default function HomePage() {
               <span aria-hidden="true">•</span>
               <span>160+ Google Reviews</span>
             </a>
+          </div>
+          {/* Portrait stands on the bottom edge of the hero. A soft glow behind it separates it from the video. */}
+          <div className="relative mx-auto w-full max-w-[300px] self-end sm:max-w-[360px] lg:mx-0 lg:ml-auto lg:max-w-[480px]">
+            <div
+              className="absolute inset-x-[6%] bottom-0 top-[12%] rounded-t-full bg-[radial-gradient(ellipse_at_50%_40%,rgba(255,255,255,0.16)_0%,rgba(255,255,255,0.05)_55%,rgba(255,255,255,0)_75%)]"
+              aria-hidden="true"
+            />
+            <Image
+              src="/sanjeev-malik-hero.webp"
+              alt="Sanjeev Malik, Broker Associate with eXp Realty"
+              width={582}
+              height={674}
+              priority
+              sizes="(min-width: 1024px) 480px, (min-width: 640px) 360px, 300px"
+              className="relative h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)]"
+            />
           </div>
         </Container>
       </section>

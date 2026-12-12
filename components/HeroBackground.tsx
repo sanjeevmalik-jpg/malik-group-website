@@ -76,12 +76,12 @@ export function HeroBackground() {
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="object-cover [filter:saturate(0.7)_blur(1.5px)]"
       />
       {src ? (
         <video
           ref={videoRef}
-          className="hero-kenburns absolute inset-0 h-full w-full object-cover"
+          className="hero-kenburns absolute inset-0 h-full w-full object-cover [filter:saturate(0.7)_blur(1.5px)]"
           autoPlay
           muted
           loop
@@ -90,8 +90,9 @@ export function HeroBackground() {
           poster={POSTER_SRC}
         />
       ) : null}
-      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(16,36,63,0.18)_0%,rgba(16,36,63,0.24)_14%,rgba(16,36,63,0.72)_30%,rgba(16,36,63,0.74)_100%)] lg:bg-[linear-gradient(100deg,rgba(16,36,63,0.74)_0%,rgba(16,36,63,0.58)_26%,rgba(16,36,63,0.22)_52%,rgba(16,36,63,0.16)_100%)]" />
-      <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(16,36,63,0.3)_0%,rgba(16,36,63,0)_40%)]" />
+      {/* Kept dark and even so the video stays in the background behind the headline and portrait. */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(16,36,63,0.55)_0%,rgba(16,36,63,0.78)_30%,rgba(16,36,63,0.82)_100%)] lg:bg-[linear-gradient(100deg,rgba(16,36,63,0.86)_0%,rgba(16,36,63,0.76)_40%,rgba(16,36,63,0.66)_70%,rgba(16,36,63,0.7)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(16,36,63,0.35)_0%,rgba(16,36,63,0)_40%)]" />
     </div>
   );
 }

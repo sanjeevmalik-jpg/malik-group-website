@@ -26,7 +26,7 @@
 }
 
 .hero-kenburns {
-  animation: hero-kenburns 15s linear infinite alternate;
+  animation: hero-kenburns 30s linear infinite alternate;
   transform-origin: center center;
 }
 
