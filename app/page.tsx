@@ -68,10 +68,10 @@ export default function HomePage() {
               aria-hidden="true"
             />
             <Image
-              src="/sanjeev-malik-hero.webp"
+              src="/sanjeev-malik-portrait.webp"
               alt="Sanjeev Malik, Broker Associate with eXp Realty"
-              width={582}
-              height={674}
+              width={880}
+              height={1181}
               priority
               sizes="(min-width: 1024px) 440px, (min-width: 640px) 360px, 300px"
               className="relative h-auto w-full drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)] lg:[mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
