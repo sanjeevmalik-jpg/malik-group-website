@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { AudienceReviews } from "@/components/AudienceReviews";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { RelatedPages } from "@/components/RelatedPages";
 import { WelcomePhoto } from "@/components/WelcomePhoto";
 import { Container, CtaLinks, JsonLd, PageHero, PhoneWithText } from "@/components/ui";
+import { buyerReviews } from "@/lib/reviews";
 import { buyFaqs, pageMeta } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
 import { CAREER_START_YEAR } from "@/lib/site";
@@ -84,6 +86,7 @@ export default function BuyPage() {
         <p className="mt-10 max-w-2xl leading-relaxed text-slate">
           Moving from another city? The <Link href="/relocation" className="font-semibold text-navy underline">relocation realtor guide</Link> covers how to compare communities before a visit. You can also call <PhoneWithText />.
         </p>
+        <AudienceReviews title="What Buyers Say" reviews={buyerReviews} />
         <FaqSection items={buyFaqs()} />
         <RelatedPages exclude="/buy" />
       </Container>
