@@ -16,21 +16,21 @@ function pathOf(href: string) {
   return href.split("#")[0].split("?")[0];
 }
 
-function current(pathname: string, href: string) {
-  if (href.includes("#")) return false;
-  const path = pathOf(href);
-  if (path === "/communities") {
-    return pathname === path || pathname.startsWith("/communities/");
-  }
+// Sections whose child pages should keep their menu item marked as current.
+const sectionPaths = ["/communities", "/area-guides"];
+
+function onPath(pathname: string, path: string) {
+  if (sectionPaths.includes(path)) return pathname === path || pathname.startsWith(`${path}/`);
   return pathname === path;
 }
 
+function current(pathname: string, href: string) {
+  if (href.includes("#")) return false;
+  return onPath(pathname, pathOf(href));
+}
+
 function groupIsActive(pathname: string, items: readonly { href: string }[]) {
-  return items.some((item) => {
-    const path = pathOf(item.href);
-    if (path === "/communities") return pathname === path || pathname.startsWith("/communities/");
-    return pathname === path;
-  });
+  return items.some((item) => onPath(pathname, pathOf(item.href)));
 }
 
 const desktopLink =
@@ -101,6 +101,13 @@ function ServiceIcon({ name }: { name: string }) {
       <svg {...common}>
         <circle cx="12" cy="12" r="8" />
         <path d="m14.8 9.2-1.6 4-4 1.6 1.6-4 4-1.6Z" />
+      </svg>
+    );
+  }
+  if (name === "book") {
+    return (
+      <svg {...common}>
+        <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5v-15ZM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5v-15Z" />
       </svg>
     );
   }

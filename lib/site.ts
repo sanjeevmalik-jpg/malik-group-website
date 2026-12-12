@@ -78,6 +78,7 @@ const localLiving = [
   { href: "/communities", label: "Communities", icon: "pin" },
   { href: "/events", label: "Local Events", icon: "calendar" },
   { href: "/things-to-do", label: "Things to Do", icon: "compass" },
+  { href: "/area-guides", label: "Area Guides", icon: "book" },
 ] as const;
 
 const aboutMenu = [
