@@ -7,6 +7,7 @@ import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
 import { Container, CtaLinks, EmailAddress, PhoneWithText, Tagline, WhyWorkWithMe } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
+import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
 import { homeFaqs, pageMeta } from "@/lib/seo";
 import { CAREER_START_YEAR, site } from "@/lib/site";
@@ -46,8 +47,10 @@ export default function HomePage() {
 
       <section id="about-sanjeev" className="border-t border-line bg-white">
         <Container className="grid items-start gap-10 py-16 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14 lg:py-20">
-          <AgentCard />
-          <div className="min-w-0 space-y-5 text-lg leading-[1.7] text-slate">
+          <div data-reveal>
+            <AgentCard />
+          </div>
+          <div data-reveal style={{ "--reveal-delay": "0.08s" } as React.CSSProperties} className="min-w-0 space-y-5 text-lg leading-[1.7] text-slate">
             <h2 className="text-3xl text-navy sm:text-4xl">About Sanjeev Malik</h2>
             <p>
               Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has lived in Central Florida since 1999. He works in English, Hindi, Punjabi, and Urdu.
@@ -61,7 +64,7 @@ export default function HomePage() {
 
       <section className="bg-white py-14 sm:py-16">
         <Container>
-          <h2 className="text-3xl text-navy sm:text-4xl">Buy, sell, or move here</h2>
+          <h2 data-reveal className="text-3xl text-navy sm:text-4xl">Buy, sell, or move here</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {[
               {
@@ -69,24 +72,41 @@ export default function HomePage() {
                 title: "Buy",
                 text: "Search current homes and work through showings, the offer, and closing with someone who has been in Central Florida since 1999.",
                 link: "How buying a home works",
+                icon: "M3 10.5 12 3l9 7.5M5.5 8.5V21h13V8.5M9.5 21v-6h5v6",
               },
               {
                 href: "/sell",
                 title: "Sell",
                 text: "Start with a home value, then a clear pricing conversation and a plan through closing. No promised sale price.",
                 link: "How selling a home works",
+                icon: "M4 21V4M4 5h14l-3 4 3 4H4",
               },
               {
                 href: "/relocation",
                 title: "Relocate",
                 text: "Compare Lake Mary, Sanford, Oviedo, Deltona, and the other communities Sanjeev serves before you spend a weekend driving.",
                 link: "Relocation help in Orlando",
+                icon: "M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z",
               },
-            ].map((card) => (
-              <Link key={card.href} href={card.href} className="flex flex-col rounded-3xl border border-line bg-white p-6 shadow-sm transition hover:-translate-y-0.5">
-                <h3 className="text-2xl text-navy">{card.title}</h3>
+            ].map((card, i) => (
+              <Link
+                key={card.href}
+                href={card.href}
+                data-reveal
+                style={{ "--reveal-delay": `${i * 0.08}s` } as React.CSSProperties}
+                className="group flex flex-col rounded-3xl border border-line bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-orange/40 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+              >
+                <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#fcefe3] text-orange-deep" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                    <path d={card.icon} />
+                  </svg>
+                </span>
+                <h3 className="mt-4 text-2xl text-navy">{card.title}</h3>
                 <p className="mt-3 flex-1 leading-relaxed text-slate">{card.text}</p>
-                <span className="mt-5 text-sm font-semibold text-orange-deep">{card.link}</span>
+                <span className="mt-5 text-sm font-semibold text-orange-deep">
+                  {card.link}
+                  <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
+                </span>
               </Link>
             ))}
           </div>
@@ -104,7 +124,7 @@ export default function HomePage() {
 
       <section className="py-14 sm:py-16">
         <Container>
-          <div className="flex flex-wrap items-end justify-between gap-4">
+          <div data-reveal className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="text-3xl text-navy sm:text-4xl">Communities</h2>
               <p className="mt-3 max-w-2xl text-slate">
@@ -116,13 +136,23 @@ export default function HomePage() {
             </Link>
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {communities.map((community) => (
-              <li key={community.slug}>
-                <Link href={`/communities/${community.slug}`} className="block overflow-hidden rounded-3xl border border-line bg-white">
-                  <CommunityImage community={community} />
+            {communities.map((community, i) => (
+              <li key={community.slug} data-reveal style={{ "--reveal-delay": `${(i % 3) * 0.08}s` } as React.CSSProperties}>
+                <Link
+                  href={`/communities/${community.slug}`}
+                  className="group block overflow-hidden rounded-3xl border border-line bg-white transition-shadow duration-200 hover:shadow-lg motion-reduce:transition-none"
+                >
+                  <CommunityImage
+                    community={community}
+                    imageClassName="transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  />
                   <div className="p-5">
                     <h3 className="text-2xl text-navy">{community.name}</h3>
                     <p className="mt-1 text-sm text-muted">{community.county}</p>
+                    <p className="mt-3 text-sm font-semibold text-orange-deep">
+                      View guide
+                      <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
+                    </p>
                   </div>
                 </Link>
               </li>
@@ -132,16 +162,47 @@ export default function HomePage() {
       </section>
 
       <section className="bg-white py-16 sm:py-20">
-        <Container className="grid gap-6 lg:grid-cols-2">
-          <div className="rounded-3xl border border-orange/40 bg-[#fff8f3] p-7 sm:p-9">
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Languages</p>
-            <h2 className="mt-3 text-3xl text-navy">An Indian realtor in Orlando and Central Florida</h2>
-            <p className="mt-4 leading-relaxed text-slate">
-              Sanjeev works in English, Hindi, Punjabi, and Urdu. He has called Central Florida home since 1999 and welcomes clients of every background.
-            </p>
-            <Link href="/indian-realtor-orlando" className="mt-6 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4">
-              Hindi, Punjabi, and Urdu speaking realtor
-            </Link>
+        <Container>
+          <div
+            data-reveal
+            className="grid gap-8 rounded-3xl border border-orange/40 bg-[#fff8f3] p-7 sm:p-9 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center lg:gap-12 lg:p-12"
+          >
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Languages</p>
+              <h2 className="mt-3 text-3xl text-navy sm:text-4xl">An Indian realtor in Orlando and Central Florida</h2>
+              <p className="mt-4 max-w-xl leading-relaxed text-slate">
+                Sanjeev works in English, Hindi, Punjabi, and Urdu. He has called Central Florida home since 1999 and welcomes clients of every background.
+              </p>
+              <Link href="/indian-realtor-orlando" className="mt-6 inline-flex min-h-11 items-center font-semibold text-navy underline decoration-orange underline-offset-4">
+                Hindi, Punjabi, and Urdu speaking realtor
+              </Link>
+            </div>
+            <div className="lg:border-l lg:border-orange/30 lg:pl-12">
+              <p className="text-sm font-semibold text-navy">Talk with Sanjeev in</p>
+              <ul className="mt-3 flex flex-wrap gap-2" aria-label="Languages Sanjeev speaks">
+                {site.languages.map((language) => (
+                  <li key={language} className="rounded-full border border-orange/40 bg-white px-4 py-1.5 font-semibold text-navy">
+                    {language}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row lg:flex-col">
+                <a
+                  href={site.phoneTel}
+                  aria-label={`Call ${site.phoneDisplay}`}
+                  className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy px-5 font-semibold text-white transition-colors hover:bg-navy-deep"
+                >
+                  Call {site.phoneDisplay}
+                </a>
+                <a
+                  href={site.smsTel}
+                  aria-label={`Text ${site.phoneDisplay}`}
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-navy/30 bg-white px-5 font-semibold text-navy transition-colors hover:border-navy"
+                >
+                  Text {site.phoneDisplay}
+                </a>
+              </div>
+            </div>
           </div>
         </Container>
       </section>
@@ -166,6 +227,7 @@ export default function HomePage() {
         </Container>
       </section>
       <Container className="pb-16">
+        <ScrollReveal />
         <FaqSection items={homeFaqs()} />
         <RelatedPages />
       </Container>

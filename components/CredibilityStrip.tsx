@@ -1,4 +1,5 @@
 import { IconAgentBadge } from "@/components/ui";
+import { CountUp } from "@/components/Motion";
 import { GOOGLE_STAR, StarRating } from "@/components/StarRating";
 import { CAREER_START_YEAR, site } from "@/lib/site";
 
@@ -23,7 +24,9 @@ export function CredibilityStrip() {
           rel="noopener"
           aria-label="4.9 stars from 150 Zillow reviews, opens the Zillow team profile"
         >
-          <p className="font-display text-4xl text-navy">4.9</p>
+          <p className="font-display text-4xl text-navy">
+            <CountUp value={4.9} decimals={1} />
+          </p>
           <p className="mt-2 font-semibold text-navy">Zillow team rating</p>
           <p className="mt-1 text-slate">150 reviews on the Zillow team profile, November 2026.</p>
         </a>
@@ -35,14 +38,16 @@ export function CredibilityStrip() {
           aria-label={`${site.googleRating.toFixed(1)} stars from 160 plus Google reviews, opens the reviews on Google`}
         >
           <p className="flex items-center gap-3 font-display text-4xl text-navy">
-            {site.googleRating.toFixed(1)}
+            <CountUp value={site.googleRating} decimals={1} />
             <StarRating rating={site.googleRating} color={GOOGLE_STAR} sizeClass="h-5 w-5" />
           </p>
           <p className="mt-2 font-semibold text-navy">160+ Google reviews</p>
           <p className="mt-1 text-slate">Read them on Sanjeev’s Google Business Profile.</p>
         </a>
         <div className={tile}>
-          <p className="font-display text-4xl text-navy">225+</p>
+          <p className="font-display text-4xl text-navy">
+            <CountUp value={225} suffix="+" />
+          </p>
           <p className="mt-2 font-semibold text-navy">Homes sold</p>
           <p className="mt-1 text-slate">30 sales in the last 12 months. Zillow shows 227 total team sales.</p>
         </div>
