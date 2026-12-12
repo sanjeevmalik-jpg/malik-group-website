@@ -9,6 +9,7 @@ const pages = [
   { href: "/relocation", label: "Relocation realtor in Orlando" },
   { href: "/investing", label: "Real estate investing" },
   { href: "/communities", label: "Central Florida communities" },
+  { href: "/things-to-do", label: "Things to do nearby" },
   { href: "/blog", label: "Central Florida market notes" },
   { href: "/indian-realtor-orlando", label: "Hindi, Punjabi, and Urdu speaking realtor" },
   { href: "/contact", label: "Contact Sanjeev Malik" },
