@@ -75,22 +75,29 @@ const services = [
 ] as const;
 
 const localLiving = [
-  { href: "/communities", label: "Communities" },
-  { href: "/events", label: "Events" },
-  { href: "/mortgage-calculator", label: "Mortgage Calculator" },
+  { href: "/communities", label: "Communities", icon: "pin" },
+  { href: "/events", label: "Local Events", icon: "calendar" },
+  { href: "/things-to-do", label: "Things to Do", icon: "compass" },
+] as const;
+
+const aboutMenu = [
+  { href: "/about", label: "Meet Sanjeev", icon: "person" },
+  { href: "/about#team", label: "Meet the Team", icon: "people" },
+  { href: "/about#credentials", label: "Awards & Credentials", icon: "award" },
 ] as const;
 
 // Dropdowns in the header, shown first and in this order.
 export const navGroups = [
   { id: "services", label: "Services", items: services },
   { id: "local-living", label: "Local Living", items: localLiving },
+  { id: "about", label: "About", items: aboutMenu },
 ] as const;
 
 // Every page link, in order (the footer lists them all).
 export const nav = [
   ...services,
   ...localLiving,
-  { href: "/about", label: "About" },
+  ...aboutMenu,
   { href: "/reviews", label: "Reviews" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },

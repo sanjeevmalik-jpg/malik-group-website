@@ -13,6 +13,7 @@ const paths = [
   "/investing",
   "/communities",
   "/events",
+  "/things-to-do",
   "/blog",
   ...blogPosts.map((post) => `/blog/${post.slug}`),
   "/indian-realtor-orlando",
