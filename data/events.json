@@ -1,90 +1,6 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "events": [
-    {
-      "title": "Sunday Love Feast",
-      "date": "2026-12-06",
-      "endDate": "2026-12-06",
-      "startTime": "4:00 PM",
-      "endTime": "8:00 PM",
-      "venue": "Bhakti House ISKCON Orlando",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
-      "price": null,
-      "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Sunday Raagi Kirtan",
-      "date": "2026-12-06",
-      "endDate": "2026-12-06",
-      "startTime": "11:00 AM",
-      "endTime": "12:45 PM",
-      "venue": "Sikh Society of Central Florida Gurdwara",
-      "city": "Oviedo",
-      "category": "Gurdwara",
-      "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
-      "price": null,
-      "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "IABA Ugly Sweater Appreciation Dinner",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
-      "startTime": "6:00 PM",
-      "endTime": "10:00 PM",
-      "venue": "Renaissance Orlando Airport Hotel",
-      "city": "Orlando",
-      "category": "Community",
-      "description": "The Indian American Business Association lists an appreciation dinner for volunteers, sponsors, and partners, with food, music, and dance. The listing does not publish a ticket price.",
-      "price": null,
-      "sourceUrl": "https://www.iabausa.com/upcoming-events",
-      "lastVerified": "2026-12-06"
-    },
-    {
-      "title": "Friday Rahraas and Raagi Kirtan",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "startTime": "7:00 PM",
-      "endTime": "8:30 PM",
-      "venue": "Sikh Society of Central Florida Gurdwara",
-      "city": "Oviedo",
-      "category": "Gurdwara",
-      "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
-      "price": null,
-      "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Sanyukta Sabha",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
-      "startTime": "5:00 PM",
-      "endTime": "7:00 PM",
-      "venue": "BAPS Shri Swaminarayan Mandir",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
-      "price": null,
-      "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Seva Saturday",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
-      "startTime": "6:00 AM",
-      "endTime": "9:00 AM",
-      "venue": "Bhakti House ISKCON Orlando",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "ISKCON Orlando holds Seva Saturday on the second Saturday of each month, with the morning program, group reading, and prasadam.",
-      "price": null,
-      "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
-    },
     {
       "title": "Sunday Love Feast",
       "date": "2026-12-13",
@@ -139,7 +55,7 @@
       "description": "ROUX lists an 18+ Bollywood and Punjabi dance party at Debonair Supper Club. Eventbrite says it starts at 10:00 PM and that ticket prices may rise as tiers sell out. The listing does not show an end time.",
       "price": null,
       "sourceUrl": "https://www.eventbrite.com/e/bollywood-boiler-room-orlando-debonair-fri-dec-18-18-tickets-2005739798731",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -209,7 +125,21 @@
       "description": "Chinmaya Mission Orlando's 2026–2027 calendar lists Gita Jayanti and Swami Tapovan Maharaj Jayanti on this Sunday. It does not publish a start time. The mission's address is 1221 Chinmaya Way, Casselberry.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "title": "Gita Jayanti at Shri Shiv Dham",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "startTime": "3:00 PM",
+      "endTime": "7:00 PM",
+      "venue": "Shri Shiv Dham Hindu Temple",
+      "city": "Orlando",
+      "category": "Temple",
+      "description": "Shri Shiv Dham lists Gita Jayanti with Gita reading and a talk from 3:00 to 7:00 PM, and dinner after aarti, at 460 Oberry Hoover Road.",
+      "price": null,
+      "sourceUrl": "https://shivatempleorlando.org/",
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Radha Krishna Bhajan",
@@ -254,6 +184,34 @@
       "lastVerified": "2026-11-26"
     },
     {
+      "title": "Som Pradosh",
+      "date": "2026-12-21",
+      "endDate": "2026-12-21",
+      "startTime": "7:00 PM",
+      "endTime": "8:30 PM",
+      "venue": "Shri Shiv Dham Hindu Temple",
+      "city": "Orlando",
+      "category": "Temple",
+      "description": "Shri Shiv Dham lists Som Pradosh from 7:00 to 8:30 PM, with Shiv and Nandi abhishekam at 7:00 PM, at 460 Oberry Hoover Road.",
+      "price": null,
+      "sourceUrl": "https://shivatempleorlando.org/",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "title": "Dattatreya Jayanti",
+      "date": "2026-12-23",
+      "endDate": "2026-12-23",
+      "startTime": "6:30 PM",
+      "endTime": "8:30 PM",
+      "venue": "Shri Shiv Dham Hindu Temple",
+      "city": "Orlando",
+      "category": "Temple",
+      "description": "Shri Shiv Dham lists Dattatreya Jayanti from 6:30 to 8:30 PM at 460 Oberry Hoover Road. The temple's festival list also names Satyanarayan Pooja on this date.",
+      "price": null,
+      "sourceUrl": "https://shivatempleorlando.org/",
+      "lastVerified": "2026-12-13"
+    },
+    {
       "title": "Purnima Satyanarayana Pooja",
       "date": "2026-12-23",
       "endDate": "2026-12-23",
@@ -279,7 +237,7 @@
       "description": "Chinmaya Mission Orlando lists a visit by Swami Ishwarananda from Thursday, December 24 through Sunday, December 27. The calendar does not publish daily start times.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Durga Ma Puja (Chowki)",
@@ -391,7 +349,7 @@
       "description": "Chinmaya Mission Orlando lists Gita Parayanam on Friday, January 1. The calendar does not publish a start time.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Sanyukta Sabha",
@@ -671,7 +629,7 @@
       "description": "The Indian American Business Association lists India's 78th Republic Day celebration and its 6th annual India Fair, with a noon flag raising, cultural performances, food, and a DJ. The page says entry is free with an RSVP.",
       "price": "Free with RSVP",
       "sourceUrl": "https://www.iabausa.com/upcoming-events",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Sunday Love Feast",
@@ -839,7 +797,7 @@
       "description": "Chinmaya Mission Orlando lists a Devi Retreat from Friday, February 12 through Monday, February 15. The calendar does not publish daily start times.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-12-13"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
