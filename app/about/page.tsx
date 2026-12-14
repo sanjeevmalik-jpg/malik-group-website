@@ -37,7 +37,8 @@ export default function AboutPage() {
               <p className="mt-4 text-lg leading-[1.7] text-slate">
                 I&apos;m Sanjeev Malik, a Broker Associate with eXp Realty and a Mortgage Loan Originator with NEXA Mortgage, working across
                 Central Florida. In more than 15 years in real estate, I&apos;ve helped buyers, sellers and investors with everything from
-                finding the right property to lining up the right loan.
+                finding the right property to lining up the right loan. You&apos;ll get clear answers, sound advice and my attention when you
+                need it, in English, Hindi, Punjabi or Urdu.
               </p>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {highlights.map((item) => (
