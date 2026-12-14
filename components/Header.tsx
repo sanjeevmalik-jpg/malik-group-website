@@ -1,11 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { nav, navGroups, site } from "@/lib/site";
 import { btnPrimary } from "@/components/ui";
+import { BrandLogo } from "@/components/BrandLogo";
 
 type NavGroup = (typeof navGroups)[number];
 
@@ -34,7 +34,7 @@ function groupIsActive(pathname: string, items: readonly { href: string }[]) {
 }
 
 const desktopLink =
-  "text-sm font-semibold text-navy xl:text-[15px] aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8";
+  "inline-flex min-h-11 items-center text-sm font-semibold text-white hover:text-[#f0b27a] xl:text-[15px] aria-[current=page]:underline aria-[current=page]:decoration-orange aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8";
 
 function ServiceIcon({ name }: { name: string }) {
   const common = {
@@ -247,7 +247,7 @@ function DropdownMenu({ group, pathname }: { group: NavGroup; pathname: string }
         aria-expanded={open}
         aria-controls={menuId}
         onClick={() => setOpenPath(open ? null : pathname)}
-        className={`inline-flex items-center gap-1 text-sm font-semibold text-navy xl:text-[15px] ${
+        className={`inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-white hover:text-[#f0b27a] xl:text-[15px] ${
           active ? "underline decoration-orange decoration-2 underline-offset-8" : ""
         }`}
       >
@@ -257,7 +257,7 @@ function DropdownMenu({ group, pathname }: { group: NavGroup; pathname: string }
       {open ? (
         <ul
           id={menuId}
-          className="absolute left-0 top-full z-50 mt-3 grid w-72 gap-1 rounded-2xl border border-line bg-white p-2 shadow-lg"
+          className="absolute left-0 top-full z-50 mt-0 grid w-72 gap-1 rounded-2xl border border-line bg-white p-2 shadow-lg"
         >
           {group.items.map((item) => (
             <li key={item.href}>
@@ -304,52 +304,36 @@ export function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-line bg-white">
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:px-8">
-        <Link href="/" aria-label="Malik Group home" className="mr-auto shrink-0">
-          <Image
-            src="/logo-icon-trim.png"
-            alt="Malik Group"
-            width={649}
-            height={580}
-            className="h-11 w-auto sm:hidden"
-          />
-          <Image
-            src="/logo-full-trim.png"
-            alt="Malik Group"
-            width={1102}
-            height={305}
-            className="hidden h-12 w-auto sm:block md:h-14"
-          />
+      {/* Top row: logo and brokerage, with phone and email on wider screens. */}
+      <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-2 sm:gap-3 sm:px-8">
+        <Link href="/" aria-label="Sanjeev Malik Real Estate, eXp Realty, home" className="mr-auto shrink-0">
+          <BrandLogo />
         </Link>
-        <nav aria-label="Primary" className="hidden items-center gap-x-3 xl:gap-x-4 lg:flex">
-          {navGroups.map((group) => (
-            <DropdownMenu key={group.id} group={group} pathname={pathname} />
-          ))}
-          {otherNav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={current(pathname, item.href) ? "page" : undefined}
-              className={desktopLink}
-            >
-              {item.label}
-            </Link>
-          ))}
-        </nav>
         <a
           href={site.phoneTel}
           aria-label={`Call ${site.phoneDisplay}`}
-          className="inline-flex min-h-11 items-center whitespace-nowrap text-sm font-semibold text-navy hover:text-orange-deep"
+          className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold text-navy hover:text-orange-deep"
         >
-          {site.phoneDisplay}
+          <svg viewBox="0 0 24 24" className="h-5 w-5 text-[#a35f2a]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true">
+            <path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z" />
+          </svg>
+          <span className="hidden sm:inline">{site.phoneDisplay}</span>
         </a>
-        <a href={site.searchUrl} rel="noopener" className={`${btnPrimary} px-3 sm:px-5`}>
-          <span className="sm:hidden">Search</span>
-          <span className="hidden sm:inline">Search Homes</span>
+        <a
+          href={`mailto:${site.email}`}
+          className="hidden min-h-11 items-center gap-2 whitespace-nowrap pl-3 text-sm font-semibold text-navy hover:text-orange-deep xl:inline-flex"
+        >
+          <svg viewBox="0 0 24 24" className="h-5 w-5 text-[#a35f2a]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true">
+            <path d="M3.5 6h17v12h-17zM3.5 6.5l8.5 6.5 8.5-6.5" />
+          </svg>
+          {site.email}
+        </a>
+        <a href={site.searchUrl} rel="noopener" className={`${btnPrimary} px-3 lg:hidden`}>
+          Search
         </a>
         <button
           type="button"
@@ -370,6 +354,40 @@ export function Header() {
             )}
           </svg>
         </button>
+      </div>
+      {/* Navy menu bar, laptops and up. */}
+      <div className="hidden bg-navy lg:block">
+        <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 sm:px-8">
+          <nav aria-label="Primary" className="flex items-center gap-x-5 xl:gap-x-7">
+            <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className={desktopLink}>
+              Home
+            </Link>
+            {navGroups.map((group) => (
+              <DropdownMenu key={group.id} group={group} pathname={pathname} />
+            ))}
+            {otherNav.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={current(pathname, item.href) ? "page" : undefined}
+                className={desktopLink}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          <a
+            href={site.searchUrl}
+            rel="noopener"
+            className="ml-auto inline-flex min-h-9 items-center gap-2 rounded-lg bg-orange px-4 text-sm font-semibold text-white transition hover:bg-orange-deep"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5" />
+              <path d="m16 16 4 4" />
+            </svg>
+            Search Homes
+          </a>
+        </div>
       </div>
       {open ? (
         <nav id="mobile-nav" aria-label="Mobile" className="max-h-[calc(100dvh-11.25rem)] overflow-y-auto border-t border-line bg-cream px-4 py-4 lg:hidden">

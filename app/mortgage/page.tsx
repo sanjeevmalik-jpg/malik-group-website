@@ -111,7 +111,7 @@ export default function MortgagePage() {
       </section>
 
       {/* Calculator: runs entirely in the browser, no sign-up. */}
-      <section id="calculator" aria-labelledby="calculator-heading" className="scroll-mt-28">
+      <section id="calculator" aria-labelledby="calculator-heading" className="scroll-mt-24 lg:scroll-mt-32">
         <Container className="py-12 sm:py-16">
           <p className={`text-sm font-semibold uppercase tracking-[0.16em] ${copper}`}>Mortgage Calculator</p>
           <h2 id="calculator-heading" className="mt-2 text-3xl text-navy sm:text-4xl">Estimate your monthly payment</h2>
@@ -128,7 +128,7 @@ export default function MortgagePage() {
       <LoanPrograms />
 
       {/* Application and disclosures, side by side on desktop. */}
-      <section id="apply" aria-labelledby="apply-heading" className="scroll-mt-28 border-t border-line bg-white">
+      <section id="apply" aria-labelledby="apply-heading" className="scroll-mt-24 lg:scroll-mt-32 border-t border-line bg-white">
         <Container className="grid gap-8 py-12 sm:py-16 lg:grid-cols-2 lg:items-start">
           <div className="overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
             <div className="bg-navy px-6 py-7 text-center">

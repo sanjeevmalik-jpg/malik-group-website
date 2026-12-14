@@ -27,7 +27,7 @@ const programs: { title: string; text: string; icon: keyof typeof icons }[] = [
 
 export function LoanPrograms() {
   return (
-    <section id="loan-programs" aria-labelledby="loan-programs-heading" className="scroll-mt-28 border-t border-navy/15 bg-[#eef2f7]">
+    <section id="loan-programs" aria-labelledby="loan-programs-heading" className="scroll-mt-24 lg:scroll-mt-32 border-t border-navy/15 bg-[#eef2f7]">
       <Container className="py-12 sm:py-16">
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#a35f2a]">Loan programs</p>
         <h2 id="loan-programs-heading" className="mt-2 text-3xl text-navy sm:text-4xl">
