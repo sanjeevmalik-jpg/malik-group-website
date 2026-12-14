@@ -38,7 +38,7 @@ export function HomeFinancing({
           </Heading>
         )}
         <p className="text-lg leading-relaxed text-slate">
-          See how much home you can afford, compare your mortgage options and find a loan that fits your financial goals.
+          Understand your buying power, explore mortgage options and find financing that aligns with your financial goals.
         </p>
         {/* Side by side; they stack only when the column is too narrow for both. */}
         <div className="mt-6 flex flex-wrap gap-3">
