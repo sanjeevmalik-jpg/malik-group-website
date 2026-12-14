@@ -22,19 +22,6 @@ export const metadata = pageMeta({
 const copper = "text-[#a35f2a]";
 const copperOnNavy = "text-[#f0b27a]";
 
-function CardIcon({ d }: { d: string }) {
-  return (
-    <span className={`inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#fcefe3] ${copper}`} aria-hidden="true">
-      <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d={d} />
-      </svg>
-    </span>
-  );
-}
-
-const calculatorIcon = "M6 3.5h12a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1ZM8 7h8v3H8zM8.5 13.5h.01M12 13.5h.01M15.5 13.5h.01M8.5 17h.01M12 17h.01M15.5 17h.01";
-const applyIcon = "M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20V3.5ZM14 3.5V8h4M9.5 14l2 2 3.5-4";
-
 const roles = [
   {
     title: "Real estate services",
@@ -52,17 +39,6 @@ const roles = [
   },
 ];
 
-function Licensing({ className = "" }: { className?: string }) {
-  return (
-    <div className={className}>
-      <p className="text-sm text-slate">
-        Individual NMLS #{mortgage.originatorNmls} <span aria-hidden="true">|</span> Florida License #{mortgage.floridaLicense}
-      </p>
-      <p className="mt-1 text-sm text-slate">Company NMLS #{mortgage.companyNmls}</p>
-    </div>
-  );
-}
-
 export default function MortgagePage() {
   return (
     <>
@@ -72,46 +48,14 @@ export default function MortgagePage() {
       <header className="border-b border-line bg-[#eef2f7]">
         <Container className="py-10 sm:py-14">
           <HeaderTopBar agent before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Mortgage", path: "/mortgage" }]} />} />
-          <HomeFinancing headingLevel="h1" location="mortgage_home_financing" />
-          <div className="mt-8 overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
+          <div className="overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
             <div className="bg-navy px-6 py-8 text-center text-white sm:px-10 sm:py-10">
               <p className={`text-sm font-semibold uppercase tracking-[0.16em] ${copperOnNavy}`}>Central Florida Home Financing</p>
-              <h2 className="mt-3 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">Your Home. Your Mortgage. Your Future.</h2>
+              <h1 className="mt-3 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">Your Home. Your Mortgage. Your Future.</h1>
               <p className="mx-auto mt-3 max-w-2xl text-white/90">Personalized mortgage guidance to help you make informed financing decisions.</p>
             </div>
 
-            <div className="border-b border-line px-6 py-7 text-center">
-              <p className="font-display text-2xl text-navy">{mortgage.originator}</p>
-              <p className={`mt-1 font-semibold ${copper}`}>Mortgage Loan Originator</p>
-              <p className="mt-2 font-semibold text-navy">{mortgage.company}</p>
-              <Licensing className="mt-2" />
-            </div>
-
-            <div className="grid gap-5 p-5 sm:p-7 md:grid-cols-2">
-              <section aria-labelledby="overview-calculator" className="flex flex-col rounded-2xl border border-line p-6">
-                <CardIcon d={calculatorIcon} />
-                <h2 id="overview-calculator" className="mt-4 text-2xl text-navy">Mortgage Calculator</h2>
-                <p className="mt-2 text-slate">Estimate your monthly payments and explore financing scenarios before purchasing your next home.</p>
-                <div className="mt-auto pt-5">
-                  <a href="#calculator" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-navy px-6 font-semibold text-white transition hover:bg-navy-deep">
-                    Calculate My Payment
-                  </a>
-                </div>
-              </section>
-              <section aria-labelledby="overview-apply" className="flex flex-col rounded-2xl border border-line p-6">
-                <CardIcon d={applyIcon} />
-                <h2 id="overview-apply" className="mt-4 text-2xl text-navy">Apply for a Mortgage</h2>
-                <p className="mt-2 text-slate">Start your online mortgage application and take the next step toward homeownership.</p>
-                {/* Phones lead with the button. The QR code is for someone reading on a larger screen. */}
-                <div className="mt-5 hidden flex-col items-center gap-2 sm:flex">
-                  <MortgageQrLink location="overview" />
-                  <p className="text-sm font-semibold text-navy">Scan to Apply</p>
-                </div>
-                <div className="mt-4">
-                  <MortgageApplyButton location="overview" />
-                </div>
-              </section>
-            </div>
+            <HomeFinancing location="mortgage_home_financing" framed={false} />
 
             <div className="bg-sand px-6 py-6 text-center">
               <p className="font-display text-xl text-navy">Buy Smarter. Finance Wisely. Move With Confidence.</p>

@@ -7,10 +7,20 @@ import { mortgage } from "@/lib/site";
  * Home financing card: calculator link, online application (button and QR code) and licensing lines.
  * The QR code is hidden on phones, where the button is the easier way in.
  */
-export function HomeFinancing({ headingLevel = "h2", location }: { headingLevel?: "h1" | "h2"; location: string }) {
+export function HomeFinancing({
+  headingLevel = "h2",
+  location,
+  framed = true,
+}: {
+  headingLevel?: "h1" | "h2";
+  location: string;
+  /** false when it sits inside another card and shouldn't draw its own border. */
+  framed?: boolean;
+}) {
   const Heading = headingLevel;
+  const frame = framed ? "rounded-3xl border border-navy/10 bg-white shadow-sm" : "";
   return (
-    <div className="grid items-stretch gap-6 rounded-3xl border border-navy/10 bg-white p-5 shadow-sm sm:p-7 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-8">
+    <div className={`grid items-stretch gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-8 ${frame}`}>
       <div className="flex flex-col justify-center">
         <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#a35f2a]">Home financing</p>
         <Heading id="home-financing" className="mt-2 text-3xl leading-tight text-navy sm:text-4xl">
