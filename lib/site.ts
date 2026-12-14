@@ -80,6 +80,7 @@ export const mortgage = {
 } as const;
 
 const mortgageMenu = [
+  { href: "/mortgage", label: "Home Financing", icon: "bank" },
   { href: "/mortgage#calculator", label: "Mortgage Calculator", icon: "calculator" },
   { href: "/mortgage#apply", label: "Apply for a Mortgage", icon: "form" },
 ] as const;
@@ -107,7 +108,7 @@ const aboutMenu = [
 
 // Dropdowns in the header, shown first and in this order.
 export const navGroups = [
-  { id: "services", label: "Services", items: services },
+  { id: "services", label: "Real Estate", items: services },
   { id: "mortgage", label: "Mortgage", items: mortgageMenu },
   { id: "local-living", label: "Local Living", items: localLiving },
   { id: "about", label: "About", items: aboutMenu },

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
+import { HomeFinancing } from "@/components/HomeFinancing";
 import { MortgageApplyButton, MortgageQrLink } from "@/components/MortgageApply";
 import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { RelatedPages } from "@/components/RelatedPages";
@@ -68,13 +69,14 @@ export default function MortgagePage() {
       <JsonLd data={mortgageAppSchema()} />
 
       {/* Overview: who Sanjeev is as a loan originator, with the two ways to start. */}
-      <header className="border-b border-line bg-white">
+      <header className="border-b border-line bg-[#eef2f7]">
         <Container className="py-10 sm:py-14">
           <HeaderTopBar agent before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Mortgage", path: "/mortgage" }]} />} />
-          <div className="overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
+          <HomeFinancing headingLevel="h1" location="mortgage_home_financing" />
+          <div className="mt-8 overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
             <div className="bg-navy px-6 py-8 text-center text-white sm:px-10 sm:py-10">
               <p className={`text-sm font-semibold uppercase tracking-[0.16em] ${copperOnNavy}`}>Central Florida Home Financing</p>
-              <h1 className="mt-3 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">Your Home. Your Mortgage. Your Future.</h1>
+              <h2 className="mt-3 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">Your Home. Your Mortgage. Your Future.</h2>
               <p className="mx-auto mt-3 max-w-2xl text-white/90">Personalized mortgage guidance to help you make informed financing decisions.</p>
             </div>
 

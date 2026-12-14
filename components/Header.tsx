@@ -47,6 +47,13 @@ function ServiceIcon({ name }: { name: string }) {
     strokeLinejoin: "round" as const,
     "aria-hidden": true as const,
   };
+  if (name === "bank") {
+    return (
+      <svg {...common}>
+        <path d="M3.5 9.5 12 4l8.5 5.5M5 20.5h14M6.5 10.5v7M10 10.5v7M14 10.5v7M17.5 10.5v7M4 20.5v-1.5h16v1.5" />
+      </svg>
+    );
+  }
   if (name === "house") {
     return (
       <svg {...common}>
