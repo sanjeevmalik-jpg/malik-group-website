@@ -5,6 +5,7 @@ import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileContactBar } from "@/components/MobileContactBar";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import { TextSanjeevButton } from "@/components/ui";
 import { JsonLd } from "@/components/ui";
 import { siteGraphSchema } from "@/lib/schema";
@@ -60,12 +61,13 @@ const analyticsEnabled = process.env.VERCEL_ENV === "production";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-      <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable} h-full antialiased`} suppressHydrationWarning>
+      <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable} h-full antialiased`} data-scroll-behavior="smooth" suppressHydrationWarning>
         <head>
           {/* Lets the count-up numbers start hidden only when JavaScript runs (see .js-count in globals.css). */}
           <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js-count')" }} />
         </head>
       <body className="flex min-h-full flex-col pb-[calc(4.75rem+env(safe-area-inset-bottom))] md:pb-0">
+        <ScrollToTop />
         <JsonLd data={siteGraphSchema} />
         <Header />
         <main id="main" className="flex-1">

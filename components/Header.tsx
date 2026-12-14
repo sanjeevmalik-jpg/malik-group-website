@@ -29,6 +29,11 @@ function current(pathname: string, href: string) {
   return onPath(pathname, pathOf(href));
 }
 
+// A plain page link to the page already open does not reload, so send the reader back to its top.
+function topIfSamePage(pathname: string, href: string) {
+  if (!href.includes("#") && pathOf(href) === pathname) window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+}
+
 function groupIsActive(pathname: string, items: readonly { href: string }[]) {
   return items.some((item) => onPath(pathname, pathOf(item.href)));
 }
@@ -205,7 +210,15 @@ function NavItem({
     );
   }
   return (
-    <Link href={href} aria-current={current(pathname, href) ? "page" : undefined} className={className} onClick={onNavigate}>
+    <Link
+      href={href}
+      aria-current={current(pathname, href) ? "page" : undefined}
+      className={className}
+      onClick={() => {
+        topIfSamePage(pathname, href);
+        onNavigate?.();
+      }}
+    >
       {children}
     </Link>
   );
@@ -359,7 +372,7 @@ export function Header() {
       <div className="hidden bg-navy lg:block">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 sm:px-8">
           <nav aria-label="Primary" className="flex items-center gap-x-5 xl:gap-x-7">
-            <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className={desktopLink}>
+            <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className={desktopLink} onClick={() => topIfSamePage(pathname, "/")}>
               Home
             </Link>
             {navGroups.map((group) => (
@@ -371,6 +384,7 @@ export function Header() {
                 href={item.href}
                 aria-current={current(pathname, item.href) ? "page" : undefined}
                 className={desktopLink}
+                onClick={() => topIfSamePage(pathname, item.href)}
               >
                 {item.label}
               </Link>

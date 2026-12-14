@@ -349,21 +349,21 @@ export function WhyWorkWithMe({ className = "" }: { className?: string }) {
   return (
     <div className={className}>
       <h3 className="text-3xl text-navy">Why Work With Me</h3>
-      <ul className="mt-6 space-y-7">
+      <ul className="mt-6 space-y-4">
         {whyWorkWithMe.map((item) => (
-          <li key={item.title} className="flex gap-4">
+          <li key={item.title} className="flex items-center gap-4">
             <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#fcefe3] text-navy" aria-hidden="true">
               <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                 <path d={item.icon} />
               </svg>
             </span>
-            <div className="min-w-0">
-              <h4 className="font-sans text-lg font-bold text-navy">{item.title}</h4>
-              <p className="mt-1 text-base leading-relaxed text-slate">{item.text}</p>
-            </div>
+            <h4 className="min-w-0 font-sans text-lg font-bold text-navy">{item.title}</h4>
           </li>
         ))}
       </ul>
+      <Link href="/about" className={`mt-8 ${btnPrimary}`}>
+        Learn More About Sanjeev
+      </Link>
     </div>
   );
 }
@@ -372,27 +372,22 @@ const whyWorkWithMe = [
   {
     title: "Proven Experience & Recognition",
     icon: "M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM8.2 13.3 7 21l5-3 5 3-1.2-7.7",
-    text: "I've worked in real estate for more than 15 years and have earned eXp Realty's ICON Agent award five years in a row. I know the local market, I negotiate firmly on your behalf, and you get my personal attention from start to finish.",
   },
   {
     title: "A Record of Results",
     icon: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",
-    text: "With my team, I've helped more than 225 families buy or sell, for over $100 million in sales. We have a 4.9-star rating on Zillow from 150 team reviews, plus more than 160 reviews on Google.",
   },
   {
     title: "Real Estate & Mortgage Expertise",
     icon: "M3.5 10.5 12 4l8.5 6.5M5.5 9v11h13V9M12 11v6M14 12.2c-.4-.5-1-.8-1.8-.8-1 0-1.7.5-1.7 1.2 0 1.6 3.6.9 3.6 2.6 0 .7-.8 1.2-1.9 1.2-.8 0-1.5-.3-1.9-.8",
-    text: "Because I'm licensed in both real estate and mortgage lending, I evaluate both the property and its financial implications. Whether you're buying, selling, investing, relocating or comparing loans, I guide you through the options, the costs and the decisions in front of you.",
   },
   {
     title: "Education That Makes a Difference",
     icon: "M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9ZM6.5 11v5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-5M21.5 9v6",
-    text: "My business and engineering background, including an MBA, engineering degrees and the GRI designation, provides a distinct advantage when evaluating a property's condition and potential, analyzing financial opportunities, negotiating contracts and managing complex transactions.",
   },
   {
     title: "Personalized Service",
     icon: "M4 5.5h16v10H9l-5 4v-14ZM8 9.5h8M8 12.5h5",
-    text: "You should get clear answers, sound advice and my attention when you need it. I work with clients across Central Florida in English, Hindi, Punjabi and Urdu.",
   },
 ];
 
