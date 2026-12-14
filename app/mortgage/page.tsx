@@ -55,7 +55,7 @@ export default function MortgagePage() {
               <p className="mx-auto mt-3 max-w-2xl text-white/90">Personalized mortgage guidance to help you make informed financing decisions.</p>
             </div>
 
-            <HomeFinancing location="mortgage_home_financing" framed={false} />
+            <HomeFinancing location="mortgage_home_financing" framed={false} showEyebrow={false} />
 
             <div className="bg-sand px-6 py-6 text-center">
               <p className="font-display text-xl text-navy">Buy Smarter. Finance Wisely. Move With Confidence.</p>
