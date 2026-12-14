@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { HomeFinancing } from "@/components/HomeFinancing";
+import { LoanPrograms } from "@/components/LoanPrograms";
 import { MortgageApplyButton, MortgageQrLink } from "@/components/MortgageApply";
 import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { RelatedPages } from "@/components/RelatedPages";
@@ -55,7 +56,7 @@ export default function MortgagePage() {
               <p className="mx-auto mt-3 max-w-2xl text-white/90">Personalized mortgage guidance to help you make informed financing decisions.</p>
             </div>
 
-            <HomeFinancing location="mortgage_home_financing" framed={false} showEyebrow={false} />
+            <HomeFinancing location="mortgage_home_financing" framed={false} showEyebrow={false} showHeading={false} />
 
             <div className="bg-sand px-6 py-6 text-center">
               <p className="font-display text-xl text-navy">Buy Smarter. Finance Wisely. Move With Confidence.</p>
@@ -84,16 +85,12 @@ export default function MortgagePage() {
             <h2 id="financing-confidence" className="text-3xl text-navy sm:text-4xl">Financing Your Home with Confidence</h2>
             <div className="mt-5 space-y-4 text-lg leading-relaxed text-slate">
               <p>
-                Buying a home is one of life’s most significant financial decisions. As a Mortgage Loan Originator with NEXA Mortgage and an
-                experienced real estate professional, I understand both the home-buying and financing processes.
+                I&apos;m a Mortgage Loan Originator with NEXA Mortgage and an experienced Central Florida real estate professional, so I can help
+                with both the house and the loan that pays for it.
               </p>
               <p>
-                My goal is to help you understand your mortgage options, evaluate affordability and make informed decisions that align with your
-                financial goals.
-              </p>
-              <p>
-                Whether you are purchasing your first home, upgrading, investing or exploring refinancing options, I am here to help you navigate
-                the financing process.
+                Whether you&apos;re buying your first home, moving up, investing or refinancing, I&apos;ll go over your mortgage options with you so
+                you can make an informed choice.
               </p>
             </div>
           </div>
@@ -102,7 +99,7 @@ export default function MortgagePage() {
               <Image src="/sanjeev-malik-hero.webp" alt="Sanjeev Malik" width={582} height={674} sizes="(min-width: 1024px) 300px, 80vw" className="mx-auto h-auto w-full max-w-[240px]" />
             </div>
             <div className="px-6 py-5">
-              <p className="font-display text-xl text-navy">{mortgage.originator}</p>
+              <p className="font-display text-xl text-navy">{mortgage.originator}, MBA, MS, GRI</p>
               <p className={`font-semibold ${copper}`}>Mortgage Loan Originator</p>
               <p className="mt-1 text-sm text-slate">Individual NMLS #{mortgage.originatorNmls}</p>
               <p className="text-sm text-slate">Florida License #{mortgage.floridaLicense}</p>
@@ -126,6 +123,9 @@ export default function MortgagePage() {
           </div>
         </Container>
       </section>
+
+      {/* Loan programs offered through NEXA. */}
+      <LoanPrograms />
 
       {/* Application and disclosures, side by side on desktop. */}
       <section id="apply" aria-labelledby="apply-heading" className="scroll-mt-28 border-t border-line bg-white">

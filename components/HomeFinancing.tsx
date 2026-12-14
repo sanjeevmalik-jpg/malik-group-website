@@ -13,6 +13,7 @@ export function HomeFinancing({
   framed = true,
   showQr = true,
   showEyebrow = true,
+  showHeading = true,
 }: {
   headingLevel?: "h1" | "h2";
   location: string;
@@ -20,19 +21,23 @@ export function HomeFinancing({
   framed?: boolean;
   /** The homepage version leaves the QR code out. */
   showQr?: boolean;
-  /** The small "Home financing" label above the heading. */
+  /** The small "Smart Financing. Confident Homeownership." line above the heading. */
   showEyebrow?: boolean;
+  /** The "The right home, and a loan that fits it." heading. */
+  showHeading?: boolean;
 }) {
   const Heading = headingLevel;
   const frame = framed ? "rounded-3xl border border-navy/10 bg-white shadow-sm" : "";
   return (
     <div className={`grid items-stretch gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-8 ${frame}`}>
       <div className="flex flex-col justify-center">
-        {showEyebrow && <p className="mb-2 text-sm font-semibold uppercase tracking-[0.14em] text-[#a35f2a]">Home financing</p>}
-        <Heading id="home-financing" className="text-3xl leading-tight text-navy sm:text-4xl">
-          The right home, and a loan that fits it.
-        </Heading>
-        <p className="mt-3 text-lg leading-relaxed text-slate">
+        {showEyebrow && <p className="mb-2 text-sm font-semibold uppercase tracking-[0.14em] text-[#a35f2a]">Smart Financing. Confident Homeownership.</p>}
+        {showHeading && (
+          <Heading id="home-financing" className="mb-3 text-3xl leading-tight text-navy sm:text-4xl">
+            The right home, and a loan that fits it.
+          </Heading>
+        )}
+        <p className="text-lg leading-relaxed text-slate">
           Use the calculator to see what a home would cost you each month. When you&apos;re ready, you can apply online, and I&apos;ll go over the loan
           options with you.
         </p>
