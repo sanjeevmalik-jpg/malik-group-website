@@ -24,6 +24,10 @@ export const metadata = pageMeta({
   absolute: true,
 });
 
+// Six communities featured on the homepage; the Communities page lists all of them.
+const featuredSlugs = ["lake-mary", "sanford", "longwood", "oviedo", "winter-springs", "orlando"];
+const featuredCommunities = featuredSlugs.flatMap((slug) => communities.filter((c) => c.slug === slug));
+
 export default function HomePage() {
   return (
     <>
@@ -219,40 +223,31 @@ export default function HomePage() {
 
       <section className="py-14 sm:py-16">
         <Container>
-          <div data-reveal className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="text-3xl text-navy sm:text-4xl">Communities</h2>
-              <p className="mt-3 max-w-2xl text-slate">
-                Short, neutral notes on where each city sits, how people get around, and the kinds of homes that are typical. Every community is open to every buyer.
-              </p>
-            </div>
-            <Link href="/communities" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
-              All communities
-            </Link>
-          </div>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {communities.map((community, i) => (
+          <h2 data-reveal className="text-3xl text-navy sm:text-4xl">
+            Explore Central Florida Communities
+          </h2>
+          <ul className="mt-8 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-3 lg:gap-x-5">
+            {featuredCommunities.map((community, i) => (
               <li key={community.slug} data-reveal style={{ "--reveal-delay": `${(i % 3) * 0.08}s` } as React.CSSProperties}>
-                <Link
-                  href={`/communities/${community.slug}`}
-                  className="group block overflow-hidden rounded-3xl border border-line bg-white transition-shadow duration-200 hover:shadow-lg motion-reduce:transition-none"
-                >
-                  <CommunityImage
-                    community={community}
-                    imageClassName="transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                  />
-                  <div className="p-5">
-                    <h3 className="text-2xl text-navy">{community.name}</h3>
-                    <p className="mt-1 text-sm text-muted">{community.county}</p>
-                    <p className="mt-3 text-sm font-semibold text-orange-deep">
-                      View guide
-                      <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
-                    </p>
-                  </div>
+                <Link href={`/communities/${community.slug}`} className="group block">
+                  <span className="block overflow-hidden rounded-2xl">
+                    <CommunityImage
+                      community={community}
+                      sizes="(min-width: 1024px) 360px, 50vw"
+                      imageClassName="transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                    />
+                  </span>
+                  <span className="mt-2 block font-sans text-lg font-semibold text-navy group-hover:text-orange-deep">{community.name}</span>
                 </Link>
               </li>
             ))}
           </ul>
+          <Link
+            href="/communities"
+            className="mt-8 flex min-h-12 w-full items-center justify-center rounded-full border border-navy/20 bg-white px-5 font-semibold text-navy transition hover:border-navy/40 hover:bg-sand"
+          >
+            Explore All Communities
+          </Link>
         </Container>
       </section>
 
