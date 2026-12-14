@@ -48,7 +48,7 @@ export default function HomePage() {
               <span className="block">Proven Results.</span>{" "}
               <span className="block text-[#ffb070]">Personalized Service.</span>
             </h1>
-            <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Calling Central Florida Home Since 1999</p>
+            <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Rooted in Central Florida Since 1999</p>
             <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
               Helping you buy, sell, invest and relocate with confidence through local expertise, strong negotiation skills and personalized
               guidance.
