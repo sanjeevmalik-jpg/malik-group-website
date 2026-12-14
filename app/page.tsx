@@ -130,9 +130,8 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <Testimonials />
-
-      <section className="bg-white py-14 sm:py-16">
+      {/* Services sit on a full-width peach band so they read as a separate block. */}
+      <section className="border-y border-orange/25 bg-[#fcefe3] py-14 sm:py-16">
         <Container>
           <h2 data-reveal className="text-3xl text-navy sm:text-4xl">How Can I Help You?</h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -217,6 +216,8 @@ export default function HomePage() {
         </Container>
       </section>
 
+      <Testimonials />
+
       <section className="py-14 sm:py-16">
         <Container>
           <h2 data-reveal className="text-3xl text-navy sm:text-4xl">
@@ -290,7 +291,7 @@ export default function HomePage() {
           >
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">Languages</p>
-              <h2 className="mt-3 text-3xl text-navy sm:text-4xl">An Indian realtor in Orlando and Central Florida</h2>
+              <h2 className="mt-3 text-3xl text-navy sm:text-4xl">Local Expertise. In Your Language.</h2>
               <p className="mt-4 max-w-xl leading-relaxed text-slate">
                 Sanjeev works in English, Hindi, Punjabi, and Urdu. He has called Central Florida home since 1999 and welcomes clients of every background.
               </p>

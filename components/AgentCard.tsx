@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { NameWithCredentials } from "@/components/ui";
-import { site } from "@/lib/site";
+import { mortgage, site } from "@/lib/site";
 
 function Icon({ d }: { d: string }) {
   return (
@@ -37,6 +37,13 @@ export function AgentCard() {
           <NameWithCredentials credentialsClassName="text-white/80" />
         </p>
         <p className="mt-1 text-white/80">Broker Associate, eXp Realty</p>
+        <p className="mt-1 text-white/80">Mortgage Loan Originator, {mortgage.company}</p>
+        <p className="mt-1 text-sm text-white/70">
+          <a href={mortgage.originatorNmlsUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-white/40 underline-offset-4 hover:decoration-white">
+            NMLS #{mortgage.originatorNmls}
+          </a>{" "}
+          <span aria-hidden="true">·</span> Florida License #{mortgage.floridaLicense}
+        </p>
         <ul className="mx-auto mt-3 grid w-fit justify-items-start">
           <li>
             <a href={site.phoneTel} aria-label={`Call ${site.phoneDisplay}`} className={link}>
