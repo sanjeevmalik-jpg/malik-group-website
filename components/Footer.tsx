@@ -100,7 +100,7 @@ function Credentials() {
   return (
     <section aria-labelledby="footer-credentials" className="rounded-2xl border border-white/10 bg-navy px-5 py-6 sm:px-8 sm:py-7">
       <h2 id="footer-credentials" className="font-sans text-xl font-semibold text-white">
-        Sanjeev Malik, MBA, MS, GRI
+        Sanjeev Malik, MBA, GRI
       </h2>
       <div className="mt-5 grid gap-6 border-t border-white/15 pt-5 sm:grid-cols-2 sm:gap-10">
         <div>

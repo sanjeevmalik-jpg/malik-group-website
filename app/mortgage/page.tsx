@@ -26,7 +26,7 @@ const copperOnNavy = "text-[#f0b27a]";
 const roles = [
   {
     title: "Real estate services",
-    items: ["Sanjeev Malik Real Estate", "eXp Realty", "Broker Associate", "MBA, MS, GRI", "Five-time consecutive ICON Agent"],
+    items: ["Sanjeev Malik Real Estate", "eXp Realty", "Broker Associate", "MBA, GRI", "Five-time consecutive ICON Agent"],
   },
   {
     title: "Mortgage services",
@@ -99,7 +99,7 @@ export default function MortgagePage() {
               <Image src="/sanjeev-malik-hero.webp" alt="Sanjeev Malik" width={582} height={674} sizes="(min-width: 1024px) 300px, 80vw" className="mx-auto h-auto w-full max-w-[240px]" />
             </div>
             <div className="px-6 py-5">
-              <p className="font-display text-xl text-navy">{mortgage.originator}, MBA, MS, GRI</p>
+              <p className="font-display text-xl text-navy">{mortgage.originator}, MBA, GRI</p>
               <p className={`font-semibold ${copper}`}>Mortgage Loan Originator</p>
               <p className="mt-1 text-sm text-slate">Individual NMLS #{mortgage.originatorNmls}</p>
               <p className="text-sm text-slate">Florida License #{mortgage.floridaLicense}</p>

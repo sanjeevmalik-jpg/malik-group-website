@@ -276,7 +276,7 @@ export function NameWithCredentials({
     <span className={className}>
       {site.agent}
       <span className={`whitespace-nowrap align-baseline text-[0.55em] font-semibold ${credentialsClassName}`}>
-        , MBA, MS, GRI
+        , MBA, GRI
       </span>
     </span>
   );

@@ -75,7 +75,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           author: {
             "@type": "Person",
             name: site.agent,
-            honorificSuffix: "MBA, MS, GRI",
+            honorificSuffix: "MBA, GRI",
             jobTitle: "Broker Associate",
             worksFor: { "@type": "Organization", name: "eXp Realty LLC" },
             url: `${site.url}/about`,
@@ -138,7 +138,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         </article>
         <aside className="h-fit rounded-3xl border border-line bg-white p-6 lg:sticky lg:top-24">
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">About the author</p>
-          <h2 className="mt-3 text-2xl text-navy">Sanjeev Malik, MBA, MS, GRI</h2>
+          <h2 className="mt-3 text-2xl text-navy">Sanjeev Malik, MBA, GRI</h2>
           <p className="mt-3 leading-relaxed text-slate">
             Broker Associate with eXp Realty LLC. Five consecutive eXp Realty ICON Agent awards. MBA and a master’s degree in engineering. GRI earned in 2016.
           </p>

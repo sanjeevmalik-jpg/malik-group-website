@@ -9,9 +9,9 @@ import { pageMeta } from "@/lib/seo";
 import { mortgage, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Sanjeev Malik, MBA, MS, GRI | eXp Realty",
+  title: "About Sanjeev Malik, MBA, GRI | eXp Realty",
   description:
-    "About Sanjeev Malik, MBA, MS, GRI, a Central Florida Realtor and a five-time eXp ICON Agent. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
+    "About Sanjeev Malik, MBA, GRI, a Central Florida Realtor and a five-time eXp ICON Agent. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
   path: "/about",
   absolute: true,
 });
@@ -177,7 +177,7 @@ const highlights = [
   {
     title: "Education That Makes a Difference",
     icon: "M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9ZM6.5 11v5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-5M21.5 9v6",
-    text: "My MBA, MS and GRI help me size up a property, run the numbers and negotiate a contract.",
+    text: "My MBA and GRI help me size up a property, run the numbers and negotiate a contract.",
   },
 ];
 
@@ -243,7 +243,7 @@ function ProfileCard() {
         </Credential>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-line px-4 py-3 text-sm">
-        <span className="font-bold text-navy">MBA, MS, GRI</span>
+        <span className="font-bold text-navy">MBA, GRI</span>
         <span className="italic text-slate">Central Florida Home Since 1999</span>
       </div>
     </div>
