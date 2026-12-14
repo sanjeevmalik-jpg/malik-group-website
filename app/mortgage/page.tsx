@@ -26,7 +26,7 @@ const copperOnNavy = "text-[#f0b27a]";
 const roles = [
   {
     title: "Real estate services",
-    items: ["Malik Group Real Estate", "eXp Realty", "Broker Associate", "MBA, MS, GRI", "Five-time consecutive ICON Agent"],
+    items: ["Sanjeev Malik Real Estate", "eXp Realty", "Broker Associate", "MBA, MS, GRI", "Five-time consecutive ICON Agent"],
   },
   {
     title: "Mortgage services",

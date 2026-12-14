@@ -93,7 +93,7 @@ export default function AboutPage() {
           <section id="team" className="scroll-mt-24 lg:scroll-mt-32">
             <h2 className="text-3xl text-navy">Meet the Team</h2>
             <p className="mt-4">
-              The Malik Group is my team at eXp Realty LLC. I am the Broker Associate you reach on this site. When a sale needs more than one person, I bring in help for showings, paperwork, and follow-up.
+              Sanjeev Malik Real Estate is my team at eXp Realty LLC. I am the Broker Associate you reach on this site. When a sale needs more than one person, I bring in help for showings, paperwork, and follow-up.
             </p>
             <p className="mt-4">
               Individual names and bios are not published here yet. I can add them when I am ready. Until then, call or write me and I will tell you who is working on your file.

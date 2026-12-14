@@ -84,7 +84,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
             "@type": "Organization",
             name: site.name,
             url: site.url,
-            logo: { "@type": "ImageObject", url: `${site.url}/logo-full-trim.png` },
+            logo: { "@type": "ImageObject", url: `${site.url}/sanjeev-malik-real-estate-logo.png` },
           },
         }}
       />

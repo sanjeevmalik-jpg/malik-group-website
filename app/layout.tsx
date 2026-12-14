@@ -32,8 +32,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Malik Group | Central Florida Real Estate",
-    template: "%s | Malik Group",
+    default: "Sanjeev Malik Real Estate | Central Florida",
+    template: "%s | Sanjeev Malik Real Estate",
   },
   description:
     "Buy Smarter. Sell Stronger. Move With Confidence. Sanjeev Malik, Broker Associate with eXp Realty, helps people buy and sell in Central Florida.",

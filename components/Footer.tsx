@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { communities } from "@/lib/communities";
 import { nav, site } from "@/lib/site";
+import { BrandLogo } from "@/components/BrandLogo";
 import { SocialLinks } from "@/components/SocialLinks";
 import { EmailAddress, EqualHousing, IconAgentBadge, NameWithCredentials, PhoneWithText, Tagline } from "@/components/ui";
 
@@ -10,10 +10,9 @@ export function Footer() {
     <footer className="mt-auto bg-navy-deep text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:px-8 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Link href="/" aria-label="Malik Group home" className="inline-flex rounded-2xl bg-white p-2.5">
-            <Image src="/logo-icon-trim.png" alt="Malik Group" width={649} height={580} className="h-16 w-auto" />
+          <Link href="/" aria-label="Sanjeev Malik Real Estate home" className="inline-flex rounded-2xl bg-white px-4 pb-3 pt-2.5">
+            <BrandLogo showBrokerage={false} />
           </Link>
-          <p className="mt-4 font-display text-2xl">Malik Group</p>
           <div className="mt-2">
             <Tagline tone="light" compact />
           </div>
@@ -93,7 +92,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/15">
         <p className="mx-auto max-w-6xl px-5 py-4 text-xs leading-relaxed text-white/70 sm:px-8">
-          © {new Date().getFullYear()} Malik Group. {site.disclosure} Florida real estate license {site.license}.
+          © {new Date().getFullYear()} {site.name}. {site.disclosure} Florida real estate license {site.license}.
         </p>
       </div>
     </footer>

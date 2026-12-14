@@ -382,12 +382,12 @@ const whyWorkWithMe = [
   {
     title: "Real Estate & Mortgage Expertise",
     icon: "M3.5 10.5 12 4l8.5 6.5M5.5 9v11h13V9M12 11v6M14 12.2c-.4-.5-1-.8-1.8-.8-1 0-1.7.5-1.7 1.2 0 1.6 3.6.9 3.6 2.6 0 .7-.8 1.2-1.9 1.2-.8 0-1.5-.3-1.9-.8",
-    text: "Because I'm licensed in both real estate and mortgage lending, I can look at the house and the money together. Whether you're buying, selling, investing, relocating or comparing loans, I'll walk you through the options, the costs and the decisions in front of you.",
+    text: "Because I'm licensed in both real estate and mortgage lending, I evaluate both the property and its financial implications. Whether you're buying, selling, investing, relocating or comparing loans, I guide you through the options, the costs and the decisions in front of you.",
   },
   {
     title: "Education That Makes a Difference",
     icon: "M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9ZM6.5 11v5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-5M21.5 9v6",
-    text: "My MBA, engineering degrees and GRI designation come in handy when I'm judging a property, running the numbers on an investment, negotiating a contract or working through a complicated sale.",
+    text: "My business and engineering background, including an MBA, engineering degrees and the GRI designation, provides a distinct advantage when evaluating a property's condition and potential, analyzing financial opportunities, negotiating contracts and managing complex transactions.",
   },
   {
     title: "Personalized Service",

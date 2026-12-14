@@ -76,7 +76,7 @@ export const siteGraphSchema = {
       "@id": orgId,
       name: site.name,
       url: `${site.url}/`,
-      logo: `${site.url}/logo-full-trim.png`,
+      logo: `${site.url}/sanjeev-malik-real-estate-logo.png`,
       telephone: "+1-321-297-3009",
       email: site.email,
       employee: { "@id": personId },

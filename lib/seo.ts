@@ -30,7 +30,7 @@ export function pageMeta({
           url: "/og.jpg",
           width: 1200,
           height: 630,
-          alt: "Sanjeev Malik, Broker Associate with eXp Realty, Malik Group",
+          alt: "Sanjeev Malik, Broker Associate with eXp Realty, Sanjeev Malik Real Estate",
         },
       ],
     },

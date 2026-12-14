@@ -9,7 +9,7 @@ export const socialLinks = [
 ] as const;
 
 export const site = {
-  name: "Malik Group",
+  name: "Sanjeev Malik Real Estate",
   url: "https://sanjeevmalik.com",
   agent: "Sanjeev Malik",
   title: "Broker Associate, eXp Realty LLC",

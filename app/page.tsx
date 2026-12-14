@@ -50,8 +50,8 @@ export default function HomePage() {
             </h1>
             <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Calling Central Florida Home Since 1999</p>
             <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              I help you buy, sell, invest and relocate with confidence, drawing on local know-how, firm negotiating and advice that fits your
-              plans.
+              Helping you buy, sell, invest and relocate with confidence through local expertise, strong negotiation skills and personalized
+              guidance.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -117,7 +117,7 @@ export default function HomePage() {
               <p className="mt-2 font-semibold text-[#a35f2a]">Real Estate Expertise. Mortgage Knowledge. Personalized Guidance.</p>
               <p className="mt-4 text-lg leading-[1.7]">
                 I have called Central Florida home since 1999. I&apos;m a Broker Associate with eXp Realty and a licensed Mortgage Loan Originator with
-                NEXA Mortgage, so I can help you with the property, what it&apos;s worth and how to pay for it.
+                NEXA Mortgage, so I can help you evaluate the property, assess its value and understand your home financing options.
               </p>
               <WhyWorkWithMe className="mt-10" />
             </div>
