@@ -12,14 +12,15 @@ import { ConsultationCta, Container, EmailAddress, PhoneWithText, WhyWorkWithMe 
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
+import { blogPosts, formatBlogDate, readingMinutes } from "@/data/blog-posts";
 import { zillowRating } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Orlando & Lake Mary Realtor | Sanjeev Malik",
+  title: "Central Florida Realtor | Orlando & Lake Mary | Sanjeev Malik",
   description:
-    "Buy or sell in Orlando, Lake Mary, Sanford, and Central Florida with Sanjeev Malik, eXp Realty. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
+    "Buy, sell or invest in Central Florida with Sanjeev Malik, eXp Realty Broker Associate and five-time consecutive ICON Agent. Explore homes, communities and mortgage options.",
   path: "/",
   absolute: true,
 });
@@ -28,6 +29,9 @@ export const metadata = pageMeta({
 const featuredSlugs = ["lake-mary", "sanford", "longwood", "oviedo", "winter-springs", "orlando"];
 const featuredCommunities = featuredSlugs.flatMap((slug) => communities.filter((c) => c.slug === slug));
 
+// Newest three blog articles for the Latest Market Insights section.
+const latestPosts = [...blogPosts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+
 export default function HomePage() {
   return (
     <>
@@ -35,12 +39,13 @@ export default function HomePage() {
         <HeroBackground />
         <Container className="relative z-10 pt-[16vh] lg:pt-20">
           <div className="max-w-2xl pb-8 lg:max-w-[56%] lg:pb-20 xl:max-w-2xl">
-            <p className="text-sm font-semibold tracking-[0.12em] text-[#ffb070] [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              CENTRAL FLORIDA REAL ESTATE | eXp REALTY
-            </p>
-            <h1 className="mt-3 text-4xl leading-[1.15] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-[3.4rem] xl:text-6xl">
-              <span className="block">Local Expertise.</span>
-              <span className="block">Proven Results.</span>
+            {/* The location line is part of the H1 so search engines read "Central Florida Real Estate" as the page's main heading. */}
+            <h1 className="text-4xl leading-[1.15] text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)] sm:text-5xl lg:text-[3.4rem] xl:text-6xl">
+              <span className="mb-3 block font-sans text-sm font-semibold leading-normal tracking-[0.12em] text-[#ffb070]">
+                <span className="uppercase">Central Florida Real Estate</span> <span aria-hidden="true">|</span> eXp <span className="uppercase">Realty</span>
+              </span>{" "}
+              <span className="block">Local Expertise.</span>{" "}
+              <span className="block">Proven Results.</span>{" "}
               <span className="block text-[#ffb070]">Personalized Service.</span>
             </h1>
             <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Calling Central Florida Home Since 1999</p>
@@ -200,15 +205,6 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
-          <p className="mt-6">
-            <Link href="/mortgage#calculator" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
-              Estimate a monthly payment
-            </Link>
-            <span className="mx-2 text-slate">·</span>
-            <Link href="/blog" className="font-semibold text-navy underline decoration-orange/70 underline-offset-4">
-              Read the market notes
-            </Link>
-          </p>
         </Container>
       </section>
 
@@ -248,6 +244,41 @@ export default function HomePage() {
           >
             Explore All Communities
           </Link>
+        </Container>
+      </section>
+
+      {/* Latest Market Insights: the three newest blog articles. */}
+      <section aria-labelledby="market-insights" className="border-t border-line bg-[#fbf8f4] py-14 sm:py-16">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="market-insights" data-reveal className="text-3xl text-navy sm:text-4xl">
+              Latest Market Insights
+            </h2>
+            <Link href="/blog" className="font-semibold text-[#a35f2a] underline-offset-4 hover:underline">
+              View all articles <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <ul className={`mt-8 grid gap-5 ${latestPosts.length >= 3 ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
+            {latestPosts.map((post, i) => (
+              <li key={post.slug} data-reveal style={{ "--reveal-delay": `${i * 0.08}s` } as React.CSSProperties}>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-orange/40 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                >
+                  <span className="text-xs font-semibold uppercase tracking-[0.16em] text-orange-deep">{post.category}</span>
+                  <h3 className="mt-3 font-sans text-xl font-semibold leading-snug text-navy group-hover:text-orange-deep">{post.title}</h3>
+                  <span className="mt-2 text-sm text-slate">
+                    {formatBlogDate(post.date)} · {readingMinutes(post)} min read
+                  </span>
+                  <span className="mt-3 line-clamp-4 flex-1 leading-relaxed text-slate">{post.summary}</span>
+                  <span className="mt-4 font-semibold text-[#a35f2a]">
+                    Read the article
+                    <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 

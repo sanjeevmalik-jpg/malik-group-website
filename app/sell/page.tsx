@@ -37,7 +37,7 @@ export default function SellPage() {
         media={
           <WelcomePhoto
             src="/sell-family-welcome.jpg"
-            alt="A smiling couple standing together on a front porch beside a wooden front door."
+            alt="A smiling couple on the front porch of their home, with an orange SOLD stamp beside them."
             objectPosition="42% 22%"
           />
         }
