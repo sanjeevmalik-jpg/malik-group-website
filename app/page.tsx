@@ -5,7 +5,6 @@ import { HomeFinancing } from "@/components/HomeFinancing";
 import { HeroBackground } from "@/components/HeroBackground";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
-import { StatsBar } from "@/components/StatsBar";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
 import { CommitmentBanner, IconAgentBanner } from "@/components/IconAgentBanner";
@@ -118,7 +117,6 @@ export default function HomePage() {
               <WhyWorkWithMe className="mt-10" />
             </div>
           </div>
-          <StatsBar className="mt-12" />
           <IconAgentBanner className="mt-14" />
           <div data-reveal className="mt-14 text-lg text-slate">
             <CommitmentBanner />
