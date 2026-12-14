@@ -7,7 +7,7 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
 import { CredibilityStrip } from "@/components/CredibilityStrip";
 import { Testimonials } from "@/components/Testimonials";
-import { CommitmentBanner, IconAgentBanner } from "@/components/IconAgentBanner";
+import { CommitmentBanner } from "@/components/IconAgentBanner";
 import { ConsultationCta, Container, EmailAddress, PhoneWithText, WhyWorkWithMe } from "@/components/ui";
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
@@ -122,7 +122,6 @@ export default function HomePage() {
               <WhyWorkWithMe className="mt-10" />
             </div>
           </div>
-          <IconAgentBanner className="mt-14" />
           <div data-reveal className="mt-14 text-lg text-slate">
             <CommitmentBanner />
             <ConsultationCta centered className="mt-5" />
