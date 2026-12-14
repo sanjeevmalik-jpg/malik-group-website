@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
+import { HomeFinancing } from "@/components/HomeFinancing";
 import { StarRating } from "@/components/StarRating";
 import { HeroBackground } from "@/components/HeroBackground";
 import { RelatedPages } from "@/components/RelatedPages";
@@ -159,6 +160,15 @@ export default function HomePage() {
       </section>
 
       <Testimonials />
+
+      {/* Home financing: points to the mortgage calculator and the online application. */}
+      <section aria-labelledby="home-financing" className="border-y border-navy/15 bg-[#eef2f7] py-14 sm:py-16">
+        <Container>
+          <div data-reveal>
+            <HomeFinancing location="home_financing" showQr={false} />
+          </div>
+        </Container>
+      </section>
 
       <section className="bg-white py-14 sm:py-16">
         <Container>

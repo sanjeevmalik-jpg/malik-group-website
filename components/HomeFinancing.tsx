@@ -11,11 +11,14 @@ export function HomeFinancing({
   headingLevel = "h2",
   location,
   framed = true,
+  showQr = true,
 }: {
   headingLevel?: "h1" | "h2";
   location: string;
   /** false when it sits inside another card and shouldn't draw its own border. */
   framed?: boolean;
+  /** The homepage version leaves the QR code out. */
+  showQr?: boolean;
 }) {
   const Heading = headingLevel;
   const frame = framed ? "rounded-3xl border border-navy/10 bg-white shadow-sm" : "";
@@ -49,10 +52,12 @@ export function HomeFinancing({
               {mortgage.company} | NMLS #{mortgage.companyNmls}
             </p>
           </div>
-          <div className="hidden shrink-0 flex-col items-center gap-1 sm:flex">
-            <MortgageQrLink location={location} size={112} />
-            <p className="text-xs font-semibold text-navy">Scan to apply</p>
-          </div>
+          {showQr && (
+            <div className="hidden shrink-0 flex-col items-center gap-1 sm:flex">
+              <MortgageQrLink location={location} size={112} />
+              <p className="text-xs font-semibold text-navy">Scan to apply</p>
+            </div>
+          )}
         </div>
       </div>
       <div className="relative aspect-[3/2] overflow-hidden rounded-2xl md:aspect-auto md:min-h-[300px]">

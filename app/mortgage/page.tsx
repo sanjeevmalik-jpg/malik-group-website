@@ -47,7 +47,7 @@ export default function MortgagePage() {
       {/* Overview: who Sanjeev is as a loan originator, with the two ways to start. */}
       <header className="border-b border-line bg-[#eef2f7]">
         <Container className="py-10 sm:py-14">
-          <HeaderTopBar agent before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Mortgage", path: "/mortgage" }]} />} />
+          <HeaderTopBar before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Mortgage", path: "/mortgage" }]} />} />
           <div className="overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
             <div className="bg-navy px-6 py-8 text-center text-white sm:px-10 sm:py-10">
               <p className={`text-sm font-semibold uppercase tracking-[0.16em] ${copperOnNavy}`}>Central Florida Home Financing</p>
