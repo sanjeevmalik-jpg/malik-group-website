@@ -130,7 +130,7 @@ export function ReviewCarousel({
   mark: ReactNode;
   profileUrl: string;
   linkText: string;
-  footnote: string;
+  footnote?: string;
   summary?: ReactNode;
   starColor?: string;
   autoAdvance?: boolean;
@@ -267,7 +267,7 @@ export function ReviewCarousel({
           ))}
         </div>
       </div>
-      <p className="mt-4 text-sm text-slate">{footnote}</p>
+      {footnote ? <p className="mt-4 text-sm text-slate">{footnote}</p> : null}
       {showProfileLink ? (
         <a
           href={profileUrl}

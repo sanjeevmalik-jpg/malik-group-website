@@ -8,7 +8,6 @@ import { Container, CtaLinks, JsonLd, PageHero, PhoneWithText } from "@/componen
 import { buyerReviews } from "@/lib/reviews";
 import { buyFaqs, pageMeta } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
-import { CAREER_START_YEAR } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Buy a Home in Central Florida | Sanjeev Malik",
@@ -61,7 +60,7 @@ export default function BuyPage() {
         }
       >
         <p>
-          Sanjeev Malik has lived here since 1999 and has been a Realtor since {CAREER_START_YEAR}. Start with the listings, then tell him what the house needs to do.
+          Sanjeev Malik has lived here since 1999. Start with the listings, then tell him what the house needs to do.
         </p>
       </PageHero>
       <Container className="py-12 sm:py-16">

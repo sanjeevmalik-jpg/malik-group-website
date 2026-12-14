@@ -5,7 +5,7 @@ export function AudienceReviews({ title, reviews }: { title: string; reviews: Re
   return (
     <section className="mt-12">
       <h2 className="text-3xl text-navy">{title}</h2>
-      <p className="mt-3 max-w-2xl text-slate">Copied from public Google and Zillow reviews, without edits.</p>
+      <p className="mt-3 max-w-2xl text-slate">What clients have said on Google and Zillow, in their own words.</p>
       <div className="mt-6">
         <ReviewList reviews={reviews} />
       </div>

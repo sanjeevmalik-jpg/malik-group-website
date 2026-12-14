@@ -40,7 +40,7 @@ export function GoogleReviewCarousel() {
         />
       }
       linkText="Read all 160+ reviews on Google"
-      footnote={`160+ Google reviews. These quotes are copied from the public Google reviews on Trustindex, checked ${reviewsFile.fetched}, without edits.`}
+      footnote="From clients who reviewed me on Google, in their own words."
     />
   );
 }

@@ -23,7 +23,7 @@ export function HomeFinancing({
   showQr?: boolean;
   /** The small "Smart Financing. Confident Homeownership." line above the heading. */
   showEyebrow?: boolean;
-  /** The "The right home, and a loan that fits it." heading. */
+  /** The "Smart Financing. Confident Homeownership." heading. */
   showHeading?: boolean;
 }) {
   const Heading = headingLevel;
@@ -34,12 +34,11 @@ export function HomeFinancing({
         {showEyebrow && <p className="mb-2 text-sm font-semibold uppercase tracking-[0.14em] text-[#a35f2a]">Smart Financing. Confident Homeownership.</p>}
         {showHeading && (
           <Heading id="home-financing" className="mb-3 text-3xl leading-tight text-navy sm:text-4xl">
-            The right home, and a loan that fits it.
+            Smart Financing. Confident Homeownership.
           </Heading>
         )}
         <p className="text-lg leading-relaxed text-slate">
-          Use the calculator to see what a home would cost you each month. When you&apos;re ready, you can apply online, and I&apos;ll go over the loan
-          options with you.
+          See how much home you can afford, compare your mortgage options and find a loan that fits your financial goals.
         </p>
         {/* Side by side; they stack only when the column is too narrow for both. */}
         <div className="mt-6 flex flex-wrap gap-3">

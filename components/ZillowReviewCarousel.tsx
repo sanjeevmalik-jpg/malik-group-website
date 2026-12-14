@@ -36,7 +36,7 @@ export function ZillowReviewCarousel() {
         />
       }
       linkText="Read all reviews on Zillow"
-      footnote={`${reviewsFile.rating} stars from ${reviewsFile.reviewCount} reviews on Zillow, checked ${reviewsFile.fetched}. Quotes are copied without edits.`}
+      footnote="From clients who reviewed our team on Zillow, in their own words."
     />
   );
 }

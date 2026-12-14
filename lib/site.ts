@@ -1,6 +1,3 @@
-/** First year Sanjeev worked as a Realtor. */
-export const CAREER_START_YEAR = 2014;
-
 export const socialLinks = [
   { name: "Facebook", href: "https://www.facebook.com/SanjeevMalikTeam" },
   { name: "Instagram", href: "https://www.instagram.com/sanjeev_malik10/" },

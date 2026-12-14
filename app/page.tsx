@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
 import { HomeFinancing } from "@/components/HomeFinancing";
-import { StarRating } from "@/components/StarRating";
 import { HeroBackground } from "@/components/HeroBackground";
 import { RelatedPages } from "@/components/RelatedPages";
 import { AgentCard } from "@/components/AgentCard";
@@ -13,7 +12,7 @@ import { ConsultationCta, Container, EmailAddress, PhoneWithText, WhyWorkWithMe 
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
-import { zillowRating, zillowReviewCount } from "@/lib/reviews";
+import { zillowRating } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -24,24 +23,6 @@ export const metadata = pageMeta({
   path: "/",
   absolute: true,
 });
-
-const heroHighlights = [
-  {
-    label: "languages",
-    lines: ["English", "Hindi", "Punjabi", "Urdu"],
-    icon: "M4 5h9v7H8l-3 2.5V12H4zM13 9h7v7h-1v2.5L16 16h-3a1 1 0 0 1-1-1M6.5 8.5h4",
-  },
-  {
-    label: "icon",
-    lines: ["5x Consecutive", "eXp ICON Agent"],
-    icon: "M12 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.8 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3ZM8.5 12.5 7 21l5-2.5 5 2.5-1.5-8.5",
-  },
-  {
-    label: "education",
-    lines: ["MBA,", "Master’s in Engineering,", "GRI (2016)"],
-    icon: "M2.5 9 12 4.5 21.5 9 12 13.5ZM6.5 11v4.5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3V11M21.5 9v5",
-  },
-];
 
 export default function HomePage() {
   return (
@@ -60,59 +41,38 @@ export default function HomePage() {
             </h1>
             <p className="mt-5 text-xl font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">Calling Central Florida Home Since 1999</p>
             <p className="mt-3 max-w-xl text-lg leading-relaxed text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.55)]">
-              Whether you’re buying, selling, investing, or relocating, I bring experience, market knowledge, and a personal commitment to helping
-              you make the right real estate decisions.
+              I help you buy, sell, invest and relocate with confidence, drawing on local know-how, firm negotiating and advice that fits your
+              plans.
             </p>
-            <ul className="mt-6 grid max-w-xl grid-cols-1 gap-4 text-sm font-semibold leading-snug text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] sm:grid-cols-3">
-              {heroHighlights.map((item) => (
-                <li key={item.label} className="flex items-center gap-3">
-                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center text-[#ffb070]" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" className="h-8 w-8" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <path d={item.icon} />
-                    </svg>
-                  </span>
-                  <span>
-                    {item.lines.map((line) => (
-                      <span key={line} className="block">
-                        {line}
-                      </span>
-                    ))}
-                  </span>
-                </li>
-              ))}
-            </ul>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
                 href={site.searchUrl}
                 rel="noopener"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-orange px-6 text-base font-semibold text-white shadow-lg transition hover:bg-orange-deep"
+                className="inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-6 text-base font-semibold text-navy shadow-lg transition hover:bg-cream"
               >
-                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5" />
-                </svg>
                 Search Homes
               </a>
               <a
                 href={site.valuationUrl}
                 rel="noopener"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/80 bg-white/10 px-6 text-base font-semibold text-white transition hover:bg-white/20"
+                className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/80 bg-white/5 px-6 text-base font-semibold text-white transition hover:bg-white/15"
               >
-                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M6 3.5h12a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1ZM8 7h8v3H8zM8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01" />
-                </svg>
                 What’s My Home Worth?
               </a>
             </div>
+            <p className="mt-5 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]">
+              English <span aria-hidden="true">•</span> Hindi <span aria-hidden="true">•</span> Punjabi <span aria-hidden="true">•</span> Urdu
+            </p>
             <a
               href="#reviews"
-              className="mt-6 inline-flex max-w-xl flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)]"
+              className="mt-3 inline-flex min-h-11 flex-wrap items-center gap-x-2 text-sm font-semibold text-white [text-shadow:0_2px_18px_rgba(16,36,63,0.6)] hover:underline"
             >
-              <StarRating rating={zillowRating} color="#ffd56a" sizeClass="h-4 w-4" label={`${zillowRating} out of 5 stars on Zillow`} />
+              <svg viewBox="0 0 24 24" className="h-5 w-5 text-[#ffd56a]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true">
+                <path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8L12 3Z" />
+              </svg>
               <span>
-                {zillowRating}/5 on Zillow ({zillowReviewCount} Reviews)
+                {zillowRating}/5 Zillow <span aria-hidden="true">·</span> 160+ Google Reviews
               </span>
-              <span aria-hidden="true">|</span>
-              <span>160+ Google Reviews</span>
             </a>
           </div>
           {/* On phones the portrait sits under the text. On laptops it fills the hero's full height: the top of the head
@@ -163,40 +123,38 @@ export default function HomePage() {
 
       <Testimonials />
 
-      {/* Home financing: points to the mortgage calculator and the online application. */}
-      <section aria-labelledby="home-financing" className="border-y border-navy/15 bg-[#eef2f7] py-14 sm:py-16">
-        <Container>
-          <div data-reveal>
-            <HomeFinancing location="home_financing" showQr={false} />
-          </div>
-        </Container>
-      </section>
-
       <section className="bg-white py-14 sm:py-16">
         <Container>
-          <h2 data-reveal className="text-3xl text-navy sm:text-4xl">Buy, sell, or move here</h2>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <h2 data-reveal className="text-3xl text-navy sm:text-4xl">How Can I Help You?</h2>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
                 href: "/buy",
-                title: "Buy",
-                text: "Search current homes and work through showings, the offer, and closing with someone who has been in Central Florida since 1999.",
-                link: "How buying a home works",
-                icon: "M3 10.5 12 3l9 7.5M5.5 8.5V21h13V8.5M9.5 21v-6h5v6",
+                title: "Buy a Home",
+                text: "Find a home that fits your lifestyle, your budget and your long-term plans.",
+                link: "Explore Buying",
+                image: "/buy-family-welcome.jpg",
               },
               {
                 href: "/sell",
-                title: "Sell",
-                text: "Start with a home value, then a clear pricing conversation and a plan through closing. No promised sale price.",
-                link: "How selling a home works",
-                icon: "M4 21V4M4 5h14l-3 4 3 4H4",
+                title: "Sell a Home",
+                text: "Smart pricing, strong marketing and firm negotiating to get your home sold.",
+                link: "Explore Selling",
+                image: "/sell-family-welcome.jpg",
               },
               {
                 href: "/relocation",
                 title: "Relocate",
-                text: "Compare Lake Mary, Sanford, Oviedo, Deltona, and the other communities Sanjeev serves before you spend a weekend driving.",
-                link: "Relocation help in Orlando",
-                icon: "M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z",
+                text: "Get to know Central Florida's cities and neighborhoods before you make the move.",
+                link: "Explore Relocation",
+                image: "/relocation-family-welcome.jpg",
+              },
+              {
+                href: "/investing",
+                title: "Investment Properties",
+                text: "Rental and investment property, looked at with an engineer's eye and a lender's view of the numbers.",
+                link: "Explore Investing",
+                image: null,
               },
             ].map((card, i) => (
               <Link
@@ -204,18 +162,36 @@ export default function HomePage() {
                 href={card.href}
                 data-reveal
                 style={{ "--reveal-delay": `${i * 0.08}s` } as React.CSSProperties}
-                className="group flex flex-col rounded-3xl border border-line bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-orange/40 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:border-orange/40 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
               >
-                <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#fcefe3] text-orange-deep" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                    <path d={card.icon} />
-                  </svg>
+                <span className="relative block aspect-[3/2] overflow-hidden bg-navy">
+                  {card.image ? (
+                    <Image
+                      src={card.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 270px, (min-width: 640px) 45vw, 90vw"
+                      className="object-cover transition duration-300 group-hover:scale-[1.03] motion-reduce:transition-none"
+                    />
+                  ) : (
+                    <span className="absolute inset-0 flex items-center justify-center bg-[radial-gradient(circle_at_30%_20%,#2a4f80_0%,#1a365d_55%,#10243f_100%)]" aria-hidden="true">
+                      <svg viewBox="0 0 64 48" className="h-24 w-32 text-[#f0b27a]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M6 42h52" opacity="0.5" />
+                        <path d="M10 42V30l8-6 8 6v12M15 42v-6h6v6" />
+                        <path d="M30 42V24l9-7 9 7v18M35 42v-7h8v7" />
+                        <path d="M10 20l12-8 9 5 17-11" stroke="#fff" />
+                        <path d="M41 6h7v7" stroke="#fff" />
+                      </svg>
+                    </span>
+                  )}
                 </span>
-                <h3 className="mt-4 text-2xl text-navy">{card.title}</h3>
-                <p className="mt-3 flex-1 leading-relaxed text-slate">{card.text}</p>
-                <span className="mt-5 text-sm font-semibold text-orange-deep">
-                  {card.link}
-                  <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
+                <span className="flex flex-1 flex-col p-5">
+                  <h3 className="font-sans text-xl font-semibold text-navy">{card.title}</h3>
+                  <span className="mt-2 flex-1 leading-relaxed text-slate">{card.text}</span>
+                  <span className="mt-4 font-semibold text-[#a35f2a]">
+                    {card.link}
+                    <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none">→</span>
+                  </span>
                 </span>
               </Link>
             ))}
@@ -229,6 +205,15 @@ export default function HomePage() {
               Read the market notes
             </Link>
           </p>
+        </Container>
+      </section>
+
+      {/* Home financing: points to the mortgage calculator and the online application. */}
+      <section aria-labelledby="home-financing" className="border-y border-navy/15 bg-[#eef2f7] py-14 sm:py-16">
+        <Container>
+          <div data-reveal>
+            <HomeFinancing location="home_financing" showQr={false} showEyebrow={false} />
+          </div>
         </Container>
       </section>
 

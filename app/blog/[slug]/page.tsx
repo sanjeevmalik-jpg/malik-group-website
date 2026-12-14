@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container, EmailAddress, JsonLd, PhoneWithText } from "@/components/ui";
 import { blogPosts, formatBlogDate, getBlogPost, readingMinutes, type Inline } from "@/data/blog-posts";
 import { pageMeta } from "@/lib/seo";
-import { CAREER_START_YEAR, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -75,7 +75,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           author: {
             "@type": "Person",
             name: site.agent,
-            honorificSuffix: "MBA, GRI",
+            honorificSuffix: "MBA, MS, GRI",
             jobTitle: "Broker Associate",
             worksFor: { "@type": "Organization", name: "eXp Realty LLC" },
             url: `${site.url}/about`,
@@ -138,9 +138,9 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         </article>
         <aside className="h-fit rounded-3xl border border-line bg-white p-6 lg:sticky lg:top-24">
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">About the author</p>
-          <h2 className="mt-3 text-2xl text-navy">Sanjeev Malik, MBA, GRI</h2>
+          <h2 className="mt-3 text-2xl text-navy">Sanjeev Malik, MBA, MS, GRI</h2>
           <p className="mt-3 leading-relaxed text-slate">
-            Broker Associate with eXp Realty LLC. Realtor since {CAREER_START_YEAR}. Five consecutive eXp Realty ICON Agent awards. MBA and a master’s degree in engineering. GRI earned in 2016.
+            Broker Associate with eXp Realty LLC. Five consecutive eXp Realty ICON Agent awards. MBA and a master’s degree in engineering. GRI earned in 2016.
           </p>
           <div className="mt-4 grid gap-1">
             <PhoneWithText />

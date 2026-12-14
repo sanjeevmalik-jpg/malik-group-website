@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Community } from "@/lib/communities";
-import { CAREER_START_YEAR, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export function pageMeta({
   title,
@@ -48,7 +48,7 @@ export type FaqItem = { question: string; answer: string };
 export type Crumb = { name: string; path: string };
 
 export function entitySummary(): string {
-  return `Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since ${CAREER_START_YEAR} and has lived in Central Florida since 1999. He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master's degree in engineering, and he earned the GRI designation in 2016. He works in English, Hindi, Punjabi, and Urdu. He helps buyers, sellers, investors, and first-time buyers in Lake Mary, Sanford, Longwood, Winter Springs, Oviedo, Deltona, DeBary, DeLand, and Orlando, across Seminole, Volusia, Orange, and Osceola counties.`;
+  return `Sanjeev Malik, MBA, MS, GRI, is a Broker Associate with eXp Realty LLC. He has lived in Central Florida since 1999. He has received five consecutive eXp Realty ICON Agent awards. He holds an MBA and a master's degree in engineering, and he earned the GRI designation in 2016. He works in English, Hindi, Punjabi, and Urdu. He helps buyers, sellers, investors, and first-time buyers in Lake Mary, Sanford, Longwood, Winter Springs, Oviedo, Deltona, DeBary, DeLand, and Orlando, across Seminole, Volusia, Orange, and Osceola counties.`;
 }
 
 const appraisers: Record<string, { name: string; url: string }> = {
@@ -83,14 +83,14 @@ export function areaTitle(community: Community): string {
 }
 
 export function areaDescription(community: Community): string {
-  return `Buy or sell in ${community.name}, ${community.county}, with Sanjeev Malik. Central Florida realtor since 2014. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.`;
+  return `Buy or sell in ${community.name}, ${community.county}, with Sanjeev Malik. Central Florida realtor. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.`;
 }
 
 export function homeFaqs(): FaqItem[] {
   return [
     {
       question: "Who is a good Realtor in Lake Mary FL?",
-      answer: `Sanjeev Malik is a Lake Mary realtor and a Broker Associate with eXp Realty LLC. He has been a Realtor since ${CAREER_START_YEAR} and has lived in Central Florida since 1999. He helps people buy, sell, and relocate in Lake Mary and nearby cities, in English, Hindi, Punjabi, and Urdu. Call or text ${site.phoneDisplay}.`,
+      answer: `Sanjeev Malik is a Lake Mary realtor and a Broker Associate with eXp Realty LLC. He has lived in Central Florida since 1999. He helps people buy, sell, and relocate in Lake Mary and nearby cities, in English, Hindi, Punjabi, and Urdu. Call or text ${site.phoneDisplay}.`,
     },
     {
       question: "Is there a Hindi-speaking realtor in Orlando?",
@@ -185,7 +185,7 @@ export function areaFaqs(community: Community): FaqItem[] {
   return [
     {
       question: `Who is a good Realtor in ${community.name} FL?`,
-      answer: `Sanjeev Malik is a ${community.name} realtor and a Broker Associate with eXp Realty LLC. He has been a Realtor since ${CAREER_START_YEAR}. He helps people buy and sell in ${community.name}, ${community.county}, and nearby Central Florida cities, in English, Hindi, Punjabi, and Urdu. Call ${site.phoneDisplay}.`,
+      answer: `Sanjeev Malik is a ${community.name} realtor and a Broker Associate with eXp Realty LLC. He helps people buy and sell in ${community.name}, ${community.county}, and nearby Central Florida cities, in English, Hindi, Punjabi, and Urdu. Call ${site.phoneDisplay}.`,
     },
     {
       question: `How do I buy or sell a home in ${community.name}?`,
@@ -280,7 +280,7 @@ export function indianFaqs(): FaqItem[] {
     },
     {
       question: "Are you an Indian realtor in Orlando and Central Florida?",
-      answer: `Yes. Sanjeev Malik is a Broker Associate with eXp Realty and an Indian realtor serving Orlando and Central Florida. He has lived here since 1999 and has been a Realtor since ${CAREER_START_YEAR}. He works with clients of every background and is glad to help in English, Hindi, Punjabi, or Urdu.`,
+      answer: `Yes. Sanjeev Malik is a Broker Associate with eXp Realty and an Indian realtor serving Orlando and Central Florida. He has lived here since 1999. He works with clients of every background and is glad to help in English, Hindi, Punjabi, or Urdu.`,
     },
     {
       question: "Do you speak Hindi, Punjabi, and Urdu?",

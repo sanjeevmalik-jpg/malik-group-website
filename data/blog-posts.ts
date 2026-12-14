@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         parts: [
-          "Sanjeev Malik has been a Realtor since 2014 and works with buyers and sellers across Seminole, Volusia, Orange, and Osceola counties, including Orlando, Sanford, Lake Mary, Longwood, Winter Springs, Oviedo, Deltona, DeBary, and DeLand. A regional median is a starting point. The house, the street, and the competing listings still decide the offer.",
+          "Sanjeev Malik works with buyers and sellers across Seminole, Volusia, Orange, and Osceola counties, including Orlando, Sanford, Lake Mary, Longwood, Winter Springs, Oviedo, Deltona, DeBary, and DeLand. A regional median is a starting point. The house, the street, and the competing listings still decide the offer.",
         ],
       },
     ],
@@ -225,7 +225,7 @@ export const blogPosts: BlogPost[] = [
         parts: [
           "Current listings are on the ",
           { text: "eXp property search", href: "https://sanjeevmalik.exprealty.com/" },
-          ". Sanjeev Malik, a Broker Associate with eXp Realty LLC, has been a Realtor since 2014. He works in English, Hindi, Punjabi, and Urdu with buyers and sellers in Orlando, Sanford, Lake Mary, Longwood, Winter Springs, Oviedo, Deltona, DeBary, and DeLand, and across Seminole, Volusia, Orange, and Osceola counties.",
+          ". Sanjeev Malik is a Broker Associate with eXp Realty LLC. He works in English, Hindi, Punjabi, and Urdu with buyers and sellers in Orlando, Sanford, Lake Mary, Longwood, Winter Springs, Oviedo, Deltona, DeBary, and DeLand, and across Seminole, Volusia, Orange, and Osceola counties.",
         ],
       },
     ],

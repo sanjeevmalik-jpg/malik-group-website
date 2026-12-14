@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ReviewCarousel } from "@/components/ReviewCarousel";
 import { ReviewSummaries } from "@/components/ReviewSummaries";
 import { btnPrimary } from "@/components/ui";
-import { homepageReviews, reviewsChecked, zillowRating, zillowReviewCount } from "@/lib/reviews";
+import { homepageReviews } from "@/lib/reviews";
 
 export function Testimonials() {
   return (
@@ -24,7 +24,7 @@ export function Testimonials() {
           mark={null}
           profileUrl="/reviews"
           linkText="View all reviews"
-          footnote={`8 Google quotes and 5 Zillow quotes, copied without edits. Google count is 160+. Zillow is ${zillowRating} from ${zillowReviewCount} team reviews. Checked ${reviewsChecked}.`}
+          footnote="From clients who left reviews on Google and Zillow."
           starColor="#e0a106"
           autoAdvance={false}
           singleUntilLg

@@ -4,7 +4,7 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { Container, CtaLinks, JsonLd, PageHero } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 import { serviceSchema } from "@/lib/schema";
-import { CAREER_START_YEAR, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Central Florida Real Estate Investing | Sanjeev Malik",
@@ -31,7 +31,7 @@ export default function InvestingPage() {
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Investing", path: "/investing" }]} />}
       >
         <p>
-          Sanjeev Malik has lived in Central Florida since 1999 and has been a Realtor since {CAREER_START_YEAR}. He helps people buy and sell rental and investment property in {site.areas.join(", ")}. He will not promise a return, a rent, or a sale price.
+          Sanjeev Malik has lived in Central Florida since 1999. He helps people buy and sell rental and investment property in {site.areas.join(", ")}. He will not promise a return, a rent, or a sale price.
         </p>
       </PageHero>
       <Container className="py-12 sm:py-16">

@@ -1,4 +1,4 @@
-import { areaServed, CAREER_START_YEAR, site, socialLinks } from "@/lib/site";
+import { areaServed, site, socialLinks } from "@/lib/site";
 import type { Crumb, FaqItem } from "@/lib/seo";
 import { indianFaqs } from "@/lib/seo";
 
@@ -28,9 +28,9 @@ export const siteGraphSchema = {
       "@type": "Person",
       "@id": personId,
       name: site.agent,
-      honorificSuffix: "MBA, GRI",
+      honorificSuffix: "MBA, MS, GRI",
       jobTitle: "Broker Associate",
-      description: `Sanjeev Malik, MBA, GRI, has been a Realtor since ${CAREER_START_YEAR}. He is a Broker Associate with eXp Realty LLC and has received five consecutive eXp Realty ICON Agent awards.`,
+      description: `Sanjeev Malik, MBA, MS, GRI, is a Broker Associate with eXp Realty LLC and has received five consecutive eXp Realty ICON Agent awards.`,
       telephone: "+1-321-297-3009",
       email: site.email,
       url: `${site.url}/`,
@@ -53,13 +53,13 @@ export const siteGraphSchema = {
       "@type": "RealEstateAgent",
       "@id": `${site.url}/#agent`,
       name: site.agent,
-      honorificSuffix: "MBA, GRI",
+      honorificSuffix: "MBA, MS, GRI",
       telephone: "+1-321-297-3009",
       email: site.email,
       url: `${site.url}/`,
       image: `${site.url}${site.portrait.src}`,
       award: "Five consecutive eXp Realty ICON Agent awards",
-      description: `Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since ${CAREER_START_YEAR} and has lived in Central Florida since 1999. He has received five consecutive eXp Realty ICON Agent awards, holds an MBA and a master's degree in engineering, and earned the GRI in 2016. He works in English, Hindi, Punjabi, and Urdu.`,
+      description: `Sanjeev Malik, MBA, MS, GRI, is a Broker Associate with eXp Realty LLC. He has lived in Central Florida since 1999. He has received five consecutive eXp Realty ICON Agent awards, holds an MBA and a master's degree in engineering, and earned the GRI in 2016. He works in English, Hindi, Punjabi, and Urdu.`,
       knowsLanguage: languages,
       areaServed: [...areaServed],
       worksFor: { "@id": expId },
@@ -146,7 +146,7 @@ export const indianAgentSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
   name: "Sanjeev Malik",
-  honorificSuffix: "MBA, GRI",
+  honorificSuffix: "MBA, MS, GRI",
   url: `${site.url}/indian-realtor-orlando/`,
   image: `${site.url}${site.portrait.src}`,
   award: "Five consecutive eXp Realty ICON Agent awards",

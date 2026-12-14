@@ -5,12 +5,12 @@ import { RelatedPages } from "@/components/RelatedPages";
 import { CommitmentBanner } from "@/components/IconAgentBanner";
 import { btnPrimary, Container, CtaLinks } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
-import { CAREER_START_YEAR, mortgage, site } from "@/lib/site";
+import { mortgage, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Sanjeev Malik, MBA, GRI | eXp Realty",
+  title: "About Sanjeev Malik, MBA, MS, GRI | eXp Realty",
   description:
-    "About Sanjeev Malik, MBA, GRI, a Central Florida Realtor since 2014 and a five-time eXp ICON Agent. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
+    "About Sanjeev Malik, MBA, MS, GRI, a Central Florida Realtor and a five-time eXp ICON Agent. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.",
   path: "/about",
   absolute: true,
 });
@@ -62,30 +62,14 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <ul className="mt-10 grid gap-y-2 overflow-hidden rounded-2xl bg-navy py-3 text-white sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:py-0">
-            <li className="flex items-center gap-3 px-6 py-3 lg:py-6">
-              <span className="text-[#f0b27a]" aria-hidden="true">
-                <svg viewBox="0 0 24 24" className="h-10 w-10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
-                  <path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
-                </svg>
-              </span>
-              <p className="font-display text-lg leading-snug">
-                Five-Time Consecutive
-                <br />
-                eXp Realty ICON Agent
-              </p>
-            </li>
+          <ul className="mt-10 grid grid-cols-2 gap-y-8 rounded-2xl bg-navy px-4 py-8 text-center text-white lg:grid-cols-4 lg:py-7">
             {stats.map((stat) => (
-              <li key={stat.label} className="flex items-center gap-3 px-6 py-3 lg:border-l lg:border-white/15 lg:py-6">
-                <span className="text-[#f0b27a]" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" className="h-9 w-9" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                    <path d={stat.icon} />
-                  </svg>
-                </span>
-                <p>
-                  <span className="block font-display text-3xl leading-none">{stat.value}</span>
-                  <span className="mt-1 block text-sm leading-snug text-white/85">{stat.label}</span>
-                </p>
+              <li key={stat.label} className="flex flex-col items-center px-2">
+                <svg viewBox="0 0 24 24" className="h-7 w-7 text-[#d9a66c]" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d={stat.icon} />
+                </svg>
+                <p className="mt-3 text-3xl font-bold leading-none text-[#d9a66c]">{stat.value}</p>
+                <p className="mt-2 text-sm leading-snug text-white">{stat.label}</p>
               </li>
             ))}
           </ul>
@@ -131,7 +115,6 @@ export default function AboutPage() {
               <li>Broker Associate, eXp Realty LLC. Florida license {site.license}</li>
               <li>MBA, and a master’s degree in engineering</li>
               <li>GRI designation, earned in 2016</li>
-              <li>Realtor since {CAREER_START_YEAR}</li>
               <li>With my team, 225+ families helped and over $100 million in real estate sales</li>
               <li>4.9 stars from 150 reviews on Zillow</li>
               <li>160+ Google reviews</li>
@@ -155,7 +138,19 @@ export default function AboutPage() {
           <section>
             <h2 className="text-3xl text-navy">The work so far</h2>
             <p className="mt-4">
-              Those sales and reviews are public. A few are quoted on the home page without edits. I do not rewrite them here.
+              You can read what clients say about working with me on{" "}
+              <a href={site.googleReviewsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy underline decoration-orange underline-offset-4">
+                Google
+              </a>{" "}
+              and{" "}
+              <a href={site.zillowUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy underline decoration-orange underline-offset-4">
+                Zillow
+              </a>
+              , or see a selection on my{" "}
+              <Link href="/reviews" className="font-semibold text-navy underline decoration-orange underline-offset-4">
+                reviews page
+              </Link>
+              .
             </p>
           </section>
           <section>
@@ -196,13 +191,18 @@ const highlights = [
 ];
 
 const stats = [
-  { value: "$100M+", label: "Team Sales", icon: "M12 2v20M17 5.5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" },
+  {
+    value: "$100M+",
+    label: "Team Sales",
+    icon: "M9 14.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11ZM14.6 9.6a5.5 5.5 0 1 1-5 5M8.3 7l1.2-.8v4.6",
+  },
   {
     value: "225+",
     label: "Families Served by Team",
     icon: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",
   },
-  { value: "15+", label: "Years Real Estate Experience", icon: "M3 5h18v16H3zM3 9h18M8 3v4M16 3v4M8 13h2M14 13h2M8 17h2" },
+  { value: "15+", label: "Years of Real Estate Experience", icon: "M4 5h16v15H4zM4 9.5h16M8.5 3v4M15.5 3v4" },
+  { value: "5×", label: "Consecutive ICON Agent", icon: "M12 14a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM9 13.2 8 21l4-2.2 4 2.2-1-7.8" },
 ];
 
 /** Rising bars with an upward trend arrow, for the results card. */
