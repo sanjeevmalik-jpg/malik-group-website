@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
+import { MortgageApplyButton } from "@/components/MortgageApply";
 import { StarRating } from "@/components/StarRating";
 import { HeroBackground } from "@/components/HeroBackground";
 import { RelatedPages } from "@/components/RelatedPages";
@@ -14,7 +15,7 @@ import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
 import { zillowRating, zillowReviewCount } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
-import { CAREER_START_YEAR, site } from "@/lib/site";
+import { CAREER_START_YEAR, mortgage, site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Orlando & Lake Mary Realtor | Sanjeev Malik",
@@ -159,6 +160,49 @@ export default function HomePage() {
       </section>
 
       <Testimonials />
+
+      {/* Home financing: points to the mortgage calculator and the online application. */}
+      <section aria-labelledby="home-financing" className="bg-white pt-14 sm:pt-16">
+        <Container>
+          <div data-reveal className="grid items-stretch gap-6 rounded-3xl border border-line bg-cream p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-8">
+            <div className="flex flex-col justify-center">
+              <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#a35f2a]">Home financing</p>
+              <h2 id="home-financing" className="mt-2 text-3xl leading-tight text-navy sm:text-4xl">The right home, and a loan that fits it.</h2>
+              <p className="mt-3 text-lg leading-relaxed text-slate">
+                Use the calculator to see what a home would cost you each month. When you&apos;re ready, you can apply online, and I&apos;ll go over the loan
+                options with you.
+              </p>
+              <div className="mt-6 grid gap-3">
+                <Link
+                  href="/mortgage#calculator"
+                  className="inline-flex min-h-12 w-full items-center justify-center rounded-full border border-line bg-white px-6 font-semibold text-navy transition hover:border-navy/40"
+                >
+                  Mortgage calculator
+                </Link>
+                <MortgageApplyButton location="home_financing">Apply for a mortgage</MortgageApplyButton>
+              </div>
+              <div className="mt-5 space-y-1.5 text-sm text-slate">
+                <p>{mortgage.originator} | Mortgage Loan Originator</p>
+                <p>
+                  NMLS #{mortgage.originatorNmls} | FL License #{mortgage.floridaLicense}
+                </p>
+                <p>
+                  {mortgage.company} | NMLS #{mortgage.companyNmls}
+                </p>
+              </div>
+            </div>
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl md:aspect-auto md:min-h-[300px]">
+              <Image
+                src="/home-financing-meeting.webp"
+                alt="Sanjeev Malik at his desk going over loan paperwork with a couple"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover object-[60%_center]"
+              />
+            </div>
+          </div>
+        </Container>
+      </section>
 
       <section className="bg-white py-14 sm:py-16">
         <Container>
