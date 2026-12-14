@@ -15,7 +15,7 @@ import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
 import { zillowRating, zillowReviewCount } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
-import { CAREER_START_YEAR, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Orlando & Lake Mary Realtor | Sanjeev Malik",
@@ -145,8 +145,10 @@ export default function HomePage() {
             </div>
             <div data-reveal style={{ "--reveal-delay": "0.08s" } as React.CSSProperties} className="min-w-0 text-slate">
               <h2 className="text-3xl text-navy sm:text-4xl">About Sanjeev Malik</h2>
+              <p className="mt-2 font-semibold text-[#a35f2a]">Real Estate Expertise. Mortgage Knowledge. Personalized Guidance.</p>
               <p className="mt-4 text-lg leading-[1.7]">
-                Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC. He has been a Realtor since {CAREER_START_YEAR} and has lived in Central Florida since 1999. He works in English, Hindi, Punjabi, and Urdu.
+                I have called Central Florida home since 1999. I&apos;m a Broker Associate with eXp Realty and a licensed Mortgage Loan Originator with
+                NEXA Mortgage, so I can help you with the property, what it&apos;s worth and how to pay for it.
               </p>
               <WhyWorkWithMe className="mt-10" />
             </div>

@@ -35,9 +35,10 @@ export default function AboutPage() {
         <AgentCard />
         <div className="min-w-0 space-y-10 text-lg leading-[1.7] text-slate">
           <section>
-            <h2 className="text-3xl text-navy">A Broker Associate since 2014</h2>
+            <h2 className="text-3xl text-navy">Real Estate Expertise. Mortgage Knowledge. Personalized Guidance.</h2>
             <p className="mt-4">
-              I have been a Realtor since {CAREER_START_YEAR}. I am a Broker Associate with eXp Realty LLC, and I have lived in Central Florida since 1999. I work in English, Hindi, Punjabi, and Urdu.
+              I&apos;m a Broker Associate with eXp Realty and a licensed Mortgage Loan Originator with NEXA Mortgage, so I can help you with the
+              property, what it&apos;s worth and how to pay for it.
             </p>
             <WhyWorkWithMe className="mt-8" />
             <CommitmentBanner className="mt-8" />

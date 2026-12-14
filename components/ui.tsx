@@ -372,17 +372,27 @@ const whyWorkWithMe = [
   {
     title: "Proven Experience & Recognition",
     icon: "M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM8.2 13.3 7 21l5-3 5 3-1.2-7.7",
-    text: "With over 15 years of real estate experience, I bring extensive local market knowledge, strong negotiation skills, and personalized service to every transaction. As a five-time consecutive eXp Realty ICON Agent, I hold an MBA, a master’s degree in engineering, and a GRI designation earned in 2016.",
+    text: "I've worked in real estate for more than 15 years and have earned eXp Realty's ICON Agent award five years in a row. I know the local market, I negotiate firmly on your behalf, and you get my personal attention from start to finish.",
   },
   {
     title: "A Record of Results",
     icon: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",
-    text: "Together with my team, I have helped over 225 families buy or sell properties, achieving over $100 million in real estate sales. Our reputation is reflected in a 4.9-star Zillow rating from 150 reviews and over 160 Google reviews. Clients consistently describe me as knowledgeable, patient, responsive, punctual, and resourceful.",
+    text: "With my team, I've helped more than 225 families buy or sell, for over $100 million in sales. We have a 4.9-star rating on Zillow from 150 team reviews, plus more than 160 reviews on Google.",
   },
   {
-    title: "A Unique Advantage",
-    icon: "M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z",
-    text: "My engineering and business background provides a unique advantage in evaluating properties, analyzing financial opportunities, and navigating complex contracts. Whether you are buying, selling, investing, or relocating within Central Florida, I am committed to protecting your interests, maximizing your opportunities, and helping you make informed decisions with confidence.",
+    title: "Real Estate & Mortgage Expertise",
+    icon: "M3.5 10.5 12 4l8.5 6.5M5.5 9v11h13V9M12 11v6M14 12.2c-.4-.5-1-.8-1.8-.8-1 0-1.7.5-1.7 1.2 0 1.6 3.6.9 3.6 2.6 0 .7-.8 1.2-1.9 1.2-.8 0-1.5-.3-1.9-.8",
+    text: "Because I'm licensed in both real estate and mortgage lending, I can look at the house and the money together. Whether you're buying, selling, investing, relocating or comparing loans, I'll walk you through the options, the costs and the decisions in front of you.",
+  },
+  {
+    title: "Education That Makes a Difference",
+    icon: "M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9ZM6.5 11v5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-5M21.5 9v6",
+    text: "My MBA, engineering degrees and GRI designation come in handy when I'm judging a property, running the numbers on an investment, negotiating a contract or working through a complicated sale.",
+  },
+  {
+    title: "Personalized Service",
+    icon: "M4 5.5h16v10H9l-5 4v-14ZM8 9.5h8M8 12.5h5",
+    text: "You should get clear answers, sound advice and my attention when you need it. I work with clients across Central Florida in English, Hindi, Punjabi and Urdu.",
   },
 ];
 
