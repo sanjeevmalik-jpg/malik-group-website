@@ -103,12 +103,18 @@ const aboutMenu = [
   { href: "/about#credentials", label: "Awards & Credentials", icon: "award" },
 ] as const;
 
+const reviewsMenu = [
+  { href: "/reviews", label: "Client Reviews", icon: "star" },
+  { href: "/reviews#video-testimonials", label: "Video Testimonials", icon: "play" },
+] as const;
+
 // Dropdowns in the header, shown first and in this order.
 export const navGroups = [
   { id: "services", label: "Real Estate", items: services },
   { id: "mortgage", label: "Mortgage", items: mortgageMenu },
   { id: "local-living", label: "Local Living", items: localLiving },
   { id: "about", label: "About", items: aboutMenu },
+  { id: "reviews", label: "Reviews", items: reviewsMenu },
 ] as const;
 
 // Every page link, in order (the footer lists them all).

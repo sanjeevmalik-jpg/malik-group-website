@@ -2,6 +2,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedPages } from "@/components/RelatedPages";
 import { ReviewList } from "@/components/ReviewCarousel";
 import { ReviewSummaries } from "@/components/ReviewSummaries";
+import { VideoTestimonials } from "@/components/VideoTestimonials";
 import { Container, PageHero } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -28,6 +29,13 @@ export default function ReviewsPage() {
       </PageHero>
       <Container className="py-12 sm:py-16">
         <ReviewSummaries />
+        <section id="video-testimonials" className="mt-14 scroll-mt-36" aria-labelledby="video-testimonials-heading">
+          <h2 id="video-testimonials-heading" className="text-3xl text-navy">
+            Real Clients. Real Experiences.
+          </h2>
+          <p className="mt-3 max-w-2xl text-slate">Hear directly from clients who trusted me with their real estate journey.</p>
+          <VideoTestimonials className="mt-6" anchor={false} />
+        </section>
         <section className="mt-14">
           <h2 className="text-3xl text-navy">Google Reviews</h2>
           <p className="mt-3 max-w-2xl text-slate">More than 160 clients have reviewed me on Google. Here are a few of them.</p>

@@ -157,6 +157,21 @@ function ServiceIcon({ name }: { name: string }) {
       </svg>
     );
   }
+  if (name === "star") {
+    return (
+      <svg {...common}>
+        <path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" />
+      </svg>
+    );
+  }
+  if (name === "play") {
+    return (
+      <svg {...common}>
+        <rect x="3.5" y="5.5" width="17" height="13" rx="3" />
+        <path d="M10.5 9.5v5l4-2.5-4-2.5Z" />
+      </svg>
+    );
+  }
   return (
     <svg {...common}>
       <rect x="5" y="3" width="14" height="18" rx="2" />
