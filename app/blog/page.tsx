@@ -16,7 +16,6 @@ export default function BlogPage() {
   return (
     <>
       <PageHero
-        agent
         eyebrow="Blog"
         title="Central Florida market notes, with the sources attached."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }]} />}

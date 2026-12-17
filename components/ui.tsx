@@ -217,17 +217,14 @@ export function PageHero({
   children,
   before,
   media,
-  agent = false,
 }: {
   eyebrow?: string;
   title: string;
   children?: React.ReactNode;
   before?: React.ReactNode;
   media?: React.ReactNode;
-  /** Show Sanjeev's small headshot chip in the top-right corner. */
-  agent?: boolean;
 }) {
-  const topBar = <HeaderTopBar before={before} agent={agent} />;
+  const topBar = <HeaderTopBar before={before} />;
   const eyebrowNode = eyebrow ? (
     <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-deep">{eyebrow}</p>
   ) : null;
@@ -282,45 +279,9 @@ export function NameWithCredentials({
   );
 }
 
-/**
- * Breadcrumbs on the left, Sanjeev's headshot chip on the right. When both
- * don't fit on one line (phones), the chip goes on its own line above, still right-aligned.
- */
-export function HeaderTopBar({ before, agent = false }: { before?: React.ReactNode; agent?: boolean }) {
-  if (!agent) return <>{before}</>;
-  return (
-    <div className="mb-4 flex flex-wrap-reverse items-center justify-between gap-x-4 gap-y-3 [&_nav]:mb-0">
-      {before ? <div>{before}</div> : null}
-      <AgentBadge className="ml-auto" />
-    </div>
-  );
-}
-
-/** Small headshot chip shown in the top-right corner of page headers. */
-export function AgentBadge({ className = "" }: { className?: string }) {
-  return (
-    <div className={`inline-flex items-center gap-3 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-4 shadow-sm sm:gap-4 sm:py-2 sm:pl-2 sm:pr-6 ${className}`}>
-      <span className="relative h-11 w-11 shrink-0 sm:h-16 sm:w-16 overflow-hidden rounded-full bg-[radial-gradient(ellipse_at_50%_35%,#f4f5f7_0%,#e3e6ea_55%,#c9ced5_100%)] ring-2 ring-[#fcefe3]">
-        <Image
-          src="/sanjeev-malik-hero.webp"
-          alt=""
-          fill
-          sizes="128px"
-          className="origin-[38%_22%] scale-[1.6] object-cover object-top"
-        />
-      </span>
-      <span className="text-left leading-tight">
-        <span className="block text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-orange-deep sm:text-xs">Your local guide</span>
-        <span className="mt-0.5 block font-display text-base text-navy sm:mt-1 sm:text-lg">
-          <span className="sm:hidden">{site.agent}</span>
-          <NameWithCredentials className="hidden sm:inline" />
-        </span>
-        <a href={site.phoneTel} className="mt-0.5 hidden text-sm sm:inline-block font-semibold text-slate underline decoration-slate/30 underline-offset-4 hover:decoration-slate">
-          {site.phoneDisplay}
-        </a>
-      </span>
-    </div>
-  );
+/** Breadcrumbs row at the top of a page header. */
+export function HeaderTopBar({ before }: { before?: React.ReactNode }) {
+  return <>{before}</>;
 }
 
 export function Portrait({

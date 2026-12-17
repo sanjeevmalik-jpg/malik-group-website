@@ -25,7 +25,6 @@ export default function InvestingPage() {
         })}
       />
       <PageHero
-        agent
         eyebrow="Investing"
         title="Real estate investing, with the numbers on the table."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Investing", path: "/investing" }]} />}

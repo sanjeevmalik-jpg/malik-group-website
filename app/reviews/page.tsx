@@ -20,7 +20,6 @@ export default function ReviewsPage() {
   return (
     <>
       <PageHero
-        agent
         eyebrow="Reviews"
         title="What My Clients Say"
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Reviews", path: "/reviews" }]} />}

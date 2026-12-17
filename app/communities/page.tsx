@@ -18,7 +18,6 @@ export default function CommunitiesPage() {
   return (
     <>
       <PageHero
-        agent
         eyebrow="Communities"
         title="Nine places Sanjeev works, described the same way."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Communities", path: "/communities" }]} />}

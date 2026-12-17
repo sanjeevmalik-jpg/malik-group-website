@@ -18,7 +18,6 @@ export default function AreaGuidesPage() {
   return (
     <>
       <PageHero
-        agent
         eyebrow="Local Living"
         title="Area guides for living in Central Florida."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Area Guides", path: "/area-guides" }]} />}

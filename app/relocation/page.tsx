@@ -28,7 +28,6 @@ export default function RelocationPage() {
         })}
       />
       <PageHero
-        agent
         eyebrow="Relocation"
         title="Moving to Central Florida, without guessing from a map."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Relocation", path: "/relocation" }]} />}

@@ -43,7 +43,6 @@ export default async function CommunityPage({ params }: { params: Promise<{ slug
       <header className="border-b border-line bg-white">
         <Container className="py-12 sm:py-16">
           <HeaderTopBar
-            agent
             before={
               <Breadcrumbs
                 items={[
