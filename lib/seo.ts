@@ -68,7 +68,7 @@ const appraisers: Record<string, { name: string; url: string }> = {
 
 const areaTitles: Record<string, string> = {
   "lake-mary": "Lake Mary FL Realtor | Sanjeev Malik",
-  sanford: "Sanford FL Realtor | Sanjeev Malik",
+  sanford: "Sanford FL Realtor, Hindi & Urdu Speaking | Sanjeev Malik",
   longwood: "Longwood FL Realtor | Sanjeev Malik",
   "winter-springs": "Winter Springs Realtor | Sanjeev Malik",
   oviedo: "Oviedo FL Realtor | Sanjeev Malik",
@@ -78,10 +78,12 @@ const areaTitles: Record<string, string> = {
   orlando: "Orlando FL Realtor, Hindi & Urdu Speaking | Sanjeev Malik",
 };
 
-// Only Orlando has its own description; every other city keeps the shared one below.
+// Only Orlando and Sanford have their own descriptions; every other city keeps the shared one below.
 const areaDescriptions: Record<string, string> = {
   orlando:
     "Orlando realtor Sanjeev Malik, eXp Realty Broker Associate. Buy or sell in Orlando and Orange County in English, Hindi, Urdu, or Punjabi. Call (321) 297-3009.",
+  sanford:
+    "Sanford realtor Sanjeev Malik, eXp Realty Broker Associate. Buy or sell in Sanford and Seminole County in English, Hindi, Urdu, or Punjabi. Call (321) 297-3009.",
 };
 
 export function areaTitle(community: Community): string {

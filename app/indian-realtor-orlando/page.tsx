@@ -4,14 +4,14 @@ import { Container, CtaLinks, EmailAddress, JsonLd, NameWithCredentials, PhoneWi
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { RelatedPages } from "@/components/RelatedPages";
-import { indianAgentSchema } from "@/lib/schema";
+import { indianAgentSchema, indianServiceSchema } from "@/lib/schema";
 import { indianFaqs, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Indian Realtor in Orlando, Hindi & Urdu | Sanjeev Malik",
   description:
-    "Indian realtor in Orlando who speaks Hindi, Urdu, and Punjabi. Sanjeev Malik, eXp Realty Broker Associate, also works in English. Call (321) 297-3009.",
+    "Indian realtor in Orlando, Sanford, and Central Florida who speaks Hindi, Urdu, and Punjabi. Sanjeev Malik, eXp Realty. Call (321) 297-3009.",
   path: "/indian-realtor-orlando",
   absolute: true,
 });
@@ -20,6 +20,7 @@ export default function IndianRealtorPage() {
   return (
     <>
       <JsonLd data={indianAgentSchema} />
+      <JsonLd data={indianServiceSchema} />
       <header className="border-b border-line bg-white">
         <Container className="grid items-center gap-10 py-12 lg:grid-cols-[1.15fr_0.85fr] lg:py-16">
           <div>

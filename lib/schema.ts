@@ -161,7 +161,7 @@ export const indianAgentSchema = {
   email: site.email,
   jobTitle: "Broker Associate",
   description:
-    "Indian realtor in Orlando and Central Florida who speaks Hindi, Urdu, and Punjabi. Broker Associate with eXp Realty LLC. Helps clients buy and sell in English, Hindi, Punjabi, and Urdu.",
+    "Indian realtor in Orlando, Sanford, Lake Mary, and Central Florida who speaks Hindi, Urdu, and Punjabi. Broker Associate with eXp Realty LLC. Helps clients buy and sell in English, Hindi, Punjabi, and Urdu.",
   worksFor: { "@id": expId },
   address: {
     "@type": "PostalAddress",
@@ -169,7 +169,7 @@ export const indianAgentSchema = {
     addressRegion: "FL",
     addressCountry: "US",
   },
-  areaServed: [...areaServed],
+  areaServed: [...areaServed, "Florida"],
   knowsLanguage: languages,
   hasCredential: ["MBA", "MS, Engineering", "GRI (Graduate, REALTOR Institute), earned 2016"],
   alumniOf: {
@@ -177,6 +177,26 @@ export const indianAgentSchema = {
     name: "University of Central Florida",
   },
   sameAs,
+};
+
+// The language service the Indian realtor page describes, for searches like
+// "Indian realtor Orlando", "Indian realtor Sanford" and "Hindi / Urdu realtor".
+export const indianServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Indian realtor in Orlando, Sanford, and Central Florida",
+  description:
+    "Home buying and selling help in Hindi, Urdu, Punjabi, and English from Sanjeev Malik, a Broker Associate with eXp Realty LLC, in Orlando, Sanford, Lake Mary, and across Central Florida.",
+  url: `${site.url}/indian-realtor-orlando`,
+  serviceType: [
+    "Indian realtor",
+    "Hindi speaking realtor",
+    "Urdu speaking realtor",
+    "Punjabi speaking realtor",
+  ],
+  provider: { "@id": `${site.url}/#agent` },
+  areaServed: [...areaServed, "Florida"],
+  availableLanguage: [...site.languages],
 };
 
 export const indianFaqSchema = faqPageSchema(indianFaqs());

@@ -26,11 +26,18 @@ const paths = [
   ...communities.map((community) => `/communities/${community.slug}`),
 ];
 
+// Pages whose search tags changed after the shared date below, so crawlers re-read them.
+const updated: Record<string, string> = {
+  "/indian-realtor-orlando": "2026-12-20",
+  "/communities/orlando": "2026-12-20",
+  "/communities/sanford": "2026-12-20",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-11-20");
   return paths.map((path) => ({
     url: path === "/" ? site.url : `${site.url}${path}`,
-    lastModified,
+    lastModified: updated[path] ? new Date(updated[path]) : lastModified,
     changeFrequency: path === "/" ? "weekly" : "monthly",
     priority: path === "/" ? 1 : 0.7,
   }));
