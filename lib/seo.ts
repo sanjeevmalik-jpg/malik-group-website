@@ -75,7 +75,13 @@ const areaTitles: Record<string, string> = {
   deltona: "Deltona FL Realtor | Sanjeev Malik",
   debary: "DeBary FL Realtor | Sanjeev Malik",
   deland: "DeLand FL Realtor | Sanjeev Malik",
-  orlando: "Orlando FL Realtor | Sanjeev Malik",
+  orlando: "Orlando FL Realtor, Hindi & Urdu Speaking | Sanjeev Malik",
+};
+
+// Only Orlando has its own description; every other city keeps the shared one below.
+const areaDescriptions: Record<string, string> = {
+  orlando:
+    "Orlando realtor Sanjeev Malik, eXp Realty Broker Associate. Buy or sell in Orlando and Orange County in English, Hindi, Urdu, or Punjabi. Call (321) 297-3009.",
 };
 
 export function areaTitle(community: Community): string {
@@ -83,6 +89,7 @@ export function areaTitle(community: Community): string {
 }
 
 export function areaDescription(community: Community): string {
+  if (areaDescriptions[community.slug]) return areaDescriptions[community.slug];
   return `Buy or sell in ${community.name}, ${community.county}, with Sanjeev Malik. Central Florida realtor. English, Hindi, Punjabi, and Urdu. Call (321) 297-3009.`;
 }
 

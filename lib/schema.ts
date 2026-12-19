@@ -9,6 +9,9 @@ const languages = site.languages.map((name) => ({
   name,
 }));
 
+// His name in Hindi (Devanagari) and Urdu script, for people who search in those languages.
+const nativeNames = ["संजीव मलिक", "سنجیو ملک"];
+
 const personId = `${site.url}/#sanjeev-malik`;
 const expId = `${site.url}/#exp-realty`;
 const orgId = `${site.url}/#malik-group`;
@@ -28,6 +31,7 @@ export const siteGraphSchema = {
       "@type": "Person",
       "@id": personId,
       name: site.agent,
+      alternateName: nativeNames,
       honorificSuffix: "MBA, GRI",
       jobTitle: "Broker Associate",
       description: `Sanjeev Malik, MBA, GRI, is a Broker Associate with eXp Realty LLC and has received five consecutive eXp Realty ICON Agent awards.`,
@@ -145,16 +149,19 @@ export function serviceSchema({
 export const indianAgentSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
+  // Same @id as the site-wide agent, so search engines read one Sanjeev Malik, not two.
+  "@id": `${site.url}/#agent`,
   name: "Sanjeev Malik",
+  alternateName: nativeNames,
   honorificSuffix: "MBA, GRI",
-  url: `${site.url}/indian-realtor-orlando/`,
+  url: `${site.url}/indian-realtor-orlando`,
   image: `${site.url}${site.portrait.src}`,
   award: "Five consecutive eXp Realty ICON Agent awards",
   telephone: "+1-321-297-3009",
   email: site.email,
   jobTitle: "Broker Associate",
   description:
-    "Indian realtor in Orlando and Central Florida. Broker Associate with eXp Realty LLC. Helps clients buy and sell in English, Hindi, Punjabi, and Urdu.",
+    "Indian realtor in Orlando and Central Florida who speaks Hindi, Urdu, and Punjabi. Broker Associate with eXp Realty LLC. Helps clients buy and sell in English, Hindi, Punjabi, and Urdu.",
   worksFor: { "@id": expId },
   address: {
     "@type": "PostalAddress",
