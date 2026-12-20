@@ -1,117 +1,19 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "events": [
     {
-      "title": "Sunday Love Feast",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
+      "title": "Bollywood Christmas Karaoke",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "startTime": "4:00 PM",
-      "endTime": "8:00 PM",
-      "venue": "Bhakti House ISKCON Orlando",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
-      "price": null,
-      "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Sunday Raagi Kirtan",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "startTime": "8:30 AM",
-      "endTime": "12:45 PM",
-      "venue": "Sikh Society of Central Florida Gurdwara",
-      "city": "Oviedo",
-      "category": "Gurdwara",
-      "description": "The Sikh Society of Central Florida lists Sukhmani Sahib Paath from 8:30 AM to 10:00 AM on the second Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
-      "price": null,
-      "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Dhanurmasa Begins",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Hindu Society of Central Florida",
-      "city": "Casselberry",
-      "category": "Temple",
-      "description": "The Hindu Society of Central Florida religious calendar marks the start of Dhanurmasa on this date. It does not list a separate start time.",
-      "price": null,
-      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Bollywood Boiler Room Orlando at Debonair",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "startTime": "10:00 PM",
-      "endTime": null,
-      "venue": "Debonair Supper Club",
-      "city": "Orlando",
-      "category": "Music",
-      "description": "ROUX lists an 18+ Bollywood and Punjabi dance party at Debonair Supper Club. Eventbrite says it starts at 10:00 PM and that ticket prices may rise as tiers sell out. The listing does not show an end time.",
-      "price": null,
-      "sourceUrl": "https://www.eventbrite.com/e/bollywood-boiler-room-orlando-debonair-fri-dec-18-18-tickets-2005739798731",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "title": "Friday Rahraas and Raagi Kirtan",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "startTime": "7:00 PM",
-      "endTime": "8:30 PM",
-      "venue": "Sikh Society of Central Florida Gurdwara",
-      "city": "Oviedo",
-      "category": "Gurdwara",
-      "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
-      "price": null,
-      "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Orlando Satsang",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "startTime": "4:30 PM",
-      "endTime": "6:30 PM",
-      "venue": "Orlando Satsang",
-      "city": "Orlando",
-      "category": "Satsang",
-      "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
-      "price": null,
-      "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-12-06"
-    },
-    {
-      "title": "Sanyukta Sabha",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "startTime": "5:00 PM",
       "endTime": "7:00 PM",
-      "venue": "BAPS Shri Swaminarayan Mandir",
-      "city": "Orlando",
-      "category": "Temple",
-      "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
+      "venue": "Zen @ Blu Café",
+      "city": "Ocoee",
+      "category": "Music",
+      "description": "A public listing for Zen Orlando describes a family Bollywood Christmas karaoke afternoon from 4:00 PM to 7:00 PM at Zen @ Blu Café, 9401 W Colonial Drive, Ocoee, with DJs and food and drinks for sale. The listing does not show an admission price.",
       "price": null,
-      "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Vaikunta Ekadashi and Radha Krishna Bhajan",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "startTime": "6:00 PM",
-      "endTime": "8:00 PM",
-      "venue": "Hindu Society of Central Florida",
-      "city": "Casselberry",
-      "category": "Temple",
-      "description": "The Hindu Society calendar lists Vaikunta Ekadesi with a Radha Krishna bhajan from 6:00 PM to 8:00 PM.",
-      "price": null,
-      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "sourceUrl": "https://happeningnext.com/event/bollywood-christmas-karaoke-%E2%80%93-a-family-celebration-eid3a0efg3rew",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Gita Jayanti and Swami Tapovan Maharaj Jayanti",
@@ -125,7 +27,7 @@
       "description": "Chinmaya Mission Orlando's 2026–2027 calendar lists Gita Jayanti and Swami Tapovan Maharaj Jayanti on this Sunday. It does not publish a start time. The mission's address is 1221 Chinmaya Way, Casselberry.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Gita Jayanti at Shri Shiv Dham",
@@ -139,7 +41,7 @@
       "description": "Shri Shiv Dham lists Gita Jayanti with Gita reading and a talk from 3:00 to 7:00 PM, and dinner after aarti, at 460 Oberry Hoover Road.",
       "price": null,
       "sourceUrl": "https://shivatempleorlando.org/",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Radha Krishna Bhajan",
@@ -153,7 +55,7 @@
       "description": "The Hindu Society calendar lists a Radha Krishna bhajan from 4:00 PM to 5:00 PM.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -167,7 +69,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -181,7 +83,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Som Pradosh",
@@ -195,7 +97,7 @@
       "description": "Shri Shiv Dham lists Som Pradosh from 7:00 to 8:30 PM, with Shiv and Nandi abhishekam at 7:00 PM, at 460 Oberry Hoover Road.",
       "price": null,
       "sourceUrl": "https://shivatempleorlando.org/",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Dattatreya Jayanti",
@@ -209,7 +111,7 @@
       "description": "Shri Shiv Dham lists Dattatreya Jayanti from 6:30 to 8:30 PM at 460 Oberry Hoover Road. The temple's festival list also names Satyanarayan Pooja on this date.",
       "price": null,
       "sourceUrl": "https://shivatempleorlando.org/",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Purnima Satyanarayana Pooja",
@@ -223,21 +125,7 @@
       "description": "The Hindu Society calendar lists Purnima and a Satyanarayana pooja from 7:00 PM to 9:00 PM.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "title": "Visit of Swami Ishwarananda",
-      "date": "2026-12-24",
-      "endDate": "2026-12-27",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Chinmaya Mission Orlando",
-      "city": "Casselberry",
-      "category": "Temple",
-      "description": "Chinmaya Mission Orlando lists a visit by Swami Ishwarananda from Thursday, December 24 through Sunday, December 27. The calendar does not publish daily start times.",
-      "price": null,
-      "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Durga Ma Puja (Chowki)",
@@ -251,7 +139,7 @@
       "description": "The Hindu Society calendar lists a monthly Durga Ma puja (chowki) from 6:00 PM to 9:00 PM.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -265,7 +153,21 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Visit of Swami Ishwarananda",
+      "date": "2026-12-25",
+      "endDate": "2026-12-28",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Chinmaya Mission Orlando",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "Chinmaya Mission Orlando lists a visit by Swami Ishwarananda from Friday, December 25 through Monday, December 28. The calendar does not publish daily start times.",
+      "price": null,
+      "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Mandalam Pooja ends and Sankatahara Chaturthi",
@@ -279,7 +181,7 @@
       "description": "The Hindu Society calendar marks the end of Mandalam pooja and Sankatahara Chaturthi, with Ayyappa Abhishekam from 10:00 AM to 11:00 AM, Ganesh Abhishekam from 5:00 PM to 7:00 PM, and Murugan / Subramanya Abhishekam from 6:00 PM to 9:00 PM.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=11&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -293,7 +195,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -307,7 +209,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -321,7 +223,7 @@
       "description": "The Sikh Society of Central Florida lists Asa Di Vaar kirtan from 8:30 AM to 10:00 AM on the last Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -335,7 +237,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Gita Parayanam",
@@ -349,7 +251,21 @@
       "description": "Chinmaya Mission Orlando lists Gita Parayanam on Friday, January 1. The calendar does not publish a start time.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "New Year Ganapathi Abhishekam and Satyanarayana Vratham",
+      "date": "2027-01-01",
+      "endDate": "2027-01-01",
+      "startTime": "9:00 AM",
+      "endTime": null,
+      "venue": "Hindu Society of Central Florida",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "The Hindu Society calendar lists Ganapathi Abhishekam at 9:00 AM and Sathyanarayana Vratham at 5:00 PM on New Year's Day. It does not list end times.",
+      "price": null,
+      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -363,7 +279,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -377,7 +293,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -391,7 +307,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -405,7 +321,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -419,7 +335,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Seva Saturday",
@@ -433,7 +349,7 @@
       "description": "ISKCON Orlando holds Seva Saturday on the second Saturday of each month, with the morning program, group reading, and prasadam.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -447,7 +363,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -461,7 +377,21 @@
       "description": "The Sikh Society of Central Florida lists Sukhmani Sahib Paath from 8:30 AM to 10:00 AM on the second Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Bhogi Lohri",
+      "date": "2027-01-13",
+      "endDate": "2027-01-13",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Hindu Society of Central Florida",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "The Hindu Society calendar marks this date as Bhogi Lohri. It does not list a start time. The Lohri bonfire is listed the next evening.",
+      "price": null,
+      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Makar Sankranti",
@@ -475,7 +405,21 @@
       "description": "Hindu Center Florida lists a Makar Sankranti program at 10:00 AM at 500 E Carroll Street in Kissimmee. The page does not list a fee.",
       "price": null,
       "sourceUrl": "https://hinducenterflorida.org/",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Makara Sankranthi, Pongal, and Makaravilakku",
+      "date": "2027-01-14",
+      "endDate": "2027-01-14",
+      "startTime": "7:00 PM",
+      "endTime": null,
+      "venue": "Hindu Society of Central Florida",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "The Hindu Society calendar marks Makara Sankranthi, Pongal, and Makaravilakku on this date, with Makaravilakku at 7:00 PM. It does not list an end time.",
+      "price": null,
+      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -489,7 +433,21 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Lohri Bonfire",
+      "date": "2027-01-15",
+      "endDate": "2027-01-15",
+      "startTime": "6:00 PM",
+      "endTime": null,
+      "venue": "Hindu Society of Central Florida",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "The Hindu Society calendar marks Kanuma and Mattu Pongal on this date and lists the 22nd annual Lohri Bonfire at 6:00 PM. It does not list an end time.",
+      "price": null,
+      "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Orlando Satsang",
@@ -503,7 +461,7 @@
       "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
       "price": null,
       "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -517,7 +475,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -531,7 +489,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -545,7 +503,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Satyanarayan Katha",
@@ -559,7 +517,7 @@
       "description": "Hindu Center Florida lists a Satyanarayan Katha at 7:00 PM at its Kissimmee temple and says all are welcome. The page does not list a fee.",
       "price": null,
       "sourceUrl": "https://hinducenterflorida.org/",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -573,7 +531,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Thaipoosam",
@@ -587,7 +545,7 @@
       "description": "The Hindu Society calendar marks this date as Thaipoosam. The timed celebration is listed the next morning.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -601,7 +559,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Thaipoosam Celebrations",
@@ -615,7 +573,7 @@
       "description": "The Hindu Society calendar lists Thaipoosam celebrations from 9:00 AM to 3:00 PM. It marks Thaipoosam itself on January 22.",
       "price": null,
       "sourceUrl": "https://orlandohindutemple.mhsoftware.com/ViewNonBannerMonth.html?calendar_id=3&dropdown=1&integral=0&month=12&offset=1&show_resources=0&show_stop=0&year=2026",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "IABA India Fair and Republic Day Celebration",
@@ -629,7 +587,7 @@
       "description": "The Indian American Business Association lists India's 78th Republic Day celebration and its 6th annual India Fair, with a noon flag raising, cultural performances, food, and a DJ. The page says entry is free with an RSVP.",
       "price": "Free with RSVP",
       "sourceUrl": "https://www.iabausa.com/upcoming-events",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -643,7 +601,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -657,7 +615,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -671,7 +629,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -685,7 +643,21 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "IACC 14th Annual India Day",
+      "date": "2027-01-31",
+      "endDate": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Kia Center",
+      "city": "Orlando",
+      "category": "Community",
+      "description": "The Indian American Chamber of Commerce lists its 14th Annual India Day at Kia Center, with pregame Fan Fest and on-court music and dance, followed by the Orlando Magic game against the Brooklyn Nets. IACC asks guests to secure tickets and does not publish a start time or ticket price on the event page.",
+      "price": null,
+      "sourceUrl": "https://business.iaccorlando.com/ap/Events/Register/g4FBKjqIzCyCo",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -699,7 +671,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -713,7 +685,7 @@
       "description": "The Sikh Society of Central Florida lists Asa Di Vaar kirtan from 8:30 AM to 10:00 AM on the last Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -727,7 +699,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -741,7 +713,21 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "India's Republic Day Celebration at UCF",
+      "date": "2027-02-07",
+      "endDate": "2027-02-07",
+      "startTime": "3:00 PM",
+      "endTime": "5:00 PM",
+      "venue": "UCF Student Union, Key West Ballroom",
+      "city": "Orlando",
+      "category": "Community",
+      "description": "The India Center at UCF lists a Republic Day program from 3:00 PM to 5:00 PM in the Student Union Key West Ballroom, with a keynote, India Center Awards, and a reception. The UCF listing asks guests to register and does not show a ticket price.",
+      "price": null,
+      "sourceUrl": "https://events.ucf.edu/event/4246895/indias-republic-day-celebration",
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -755,7 +741,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -769,7 +755,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Saraswati Puja and Holika Planting",
@@ -783,7 +769,7 @@
       "description": "Hindu Center Florida lists a Saraswati puja and Holika planting at 7:00 PM at its Kissimmee temple. The page does not list a fee.",
       "price": null,
       "sourceUrl": "https://hinducenterflorida.org/",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Devi Retreat",
@@ -797,7 +783,7 @@
       "description": "Chinmaya Mission Orlando lists a Devi Retreat from Friday, February 12 through Monday, February 15. The calendar does not publish daily start times.",
       "price": null,
       "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -811,7 +797,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Goddess Rising 2027: A Shakti Kirtan Celebration",
@@ -825,7 +811,7 @@
       "description": "Yoga You Smile lists a kirtan gathering from 1:00 to 10:00 PM at a private home in Longwood, with doors at 12:30 PM and the address sent after registration. The same listing mentions a Sunday, February 14 workshop from 10:00 AM to noon. Eventbrite does not show a ticket price.",
       "price": null,
       "sourceUrl": "https://www.eventbrite.com/e/goddess-rising-2027-a-shakti-kirtan-celebration-tickets-1999784357847",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -839,7 +825,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Seva Saturday",
@@ -853,7 +839,7 @@
       "description": "ISKCON Orlando holds Seva Saturday on the second Saturday of each month, with the morning program, group reading, and prasadam.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -867,7 +853,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -881,7 +867,7 @@
       "description": "The Sikh Society of Central Florida lists Sukhmani Sahib Paath from 8:30 AM to 10:00 AM on the second Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -895,7 +881,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Orlando Satsang",
@@ -909,7 +895,7 @@
       "description": "Amma's Orlando group meets on the third Saturday of each month from 4:30 PM to 6:30 PM for chanting, meditation, a reading, bhajans, and a light vegetarian potluck. The listing does not publish a street address.",
       "price": null,
       "sourceUrl": "https://na.amma.org/centers-groups/north-america/orlando-fl/events/orlando-satsang",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -923,7 +909,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -937,7 +923,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -951,7 +937,7 @@
       "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Friday Rahraas and Raagi Kirtan",
@@ -965,7 +951,7 @@
       "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sanyukta Sabha",
@@ -979,7 +965,7 @@
       "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
       "price": null,
       "sourceUrl": "https://www.baps.org/orlando/events",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Love Feast",
@@ -993,7 +979,7 @@
       "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
       "price": null,
       "sourceUrl": "https://www.iskconorlando.com/association",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
     },
     {
       "title": "Sunday Raagi Kirtan",
@@ -1007,7 +993,77 @@
       "description": "The Sikh Society of Central Florida lists Asa Di Vaar kirtan from 8:30 AM to 10:00 AM on the last Sunday, then Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service. The gurdwara is at 2527 W State Road 426, Oviedo.",
       "price": null,
       "sourceUrl": "https://orlandogurudwara.com/about-us/",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Friday Rahraas and Raagi Kirtan",
+      "date": "2027-03-05",
+      "endDate": "2027-03-05",
+      "startTime": "7:00 PM",
+      "endTime": "8:30 PM",
+      "venue": "Sikh Society of Central Florida Gurdwara",
+      "city": "Oviedo",
+      "category": "Gurdwara",
+      "description": "The Sikh Society of Central Florida lists Friday Rahraas Paath and raagi kirtan from 7:00 PM to 8:30 PM at the gurdwara, 2527 W State Road 426, Oviedo.",
+      "price": null,
+      "sourceUrl": "https://orlandogurudwara.com/about-us/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Mahashivratri",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Chinmaya Mission Orlando",
+      "city": "Casselberry",
+      "category": "Temple",
+      "description": "Chinmaya Mission Orlando's 2026–2027 calendar lists Mahashivratri on Saturday, March 6. It does not publish a start time. The mission's address is 1221 Chinmaya Way, Casselberry.",
+      "price": null,
+      "sourceUrl": "https://www.chinmayaorlando.org/index.php/activities-events/bv-calendar-of-events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Sanyukta Sabha",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "startTime": "5:00 PM",
+      "endTime": "7:00 PM",
+      "venue": "BAPS Shri Swaminarayan Mandir",
+      "city": "Orlando",
+      "category": "Temple",
+      "description": "BAPS Orlando lists a weekly family Sanyukta Sabha on Saturday from 5:00 PM to 7:00 PM, with kirtan and a discourse, at 1325 West Oakridge Road.",
+      "price": null,
+      "sourceUrl": "https://www.baps.org/orlando/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Sunday Love Feast",
+      "date": "2027-03-07",
+      "endDate": "2027-03-07",
+      "startTime": "4:00 PM",
+      "endTime": "8:00 PM",
+      "venue": "Bhakti House ISKCON Orlando",
+      "city": "Orlando",
+      "category": "Temple",
+      "description": "ISKCON Orlando lists a Sunday Love Feast every Sunday, with kirtan, talks, and a vegetarian meal at the temple on Rouse Road.",
+      "price": null,
+      "sourceUrl": "https://www.iskconorlando.com/association",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "title": "Sunday Raagi Kirtan",
+      "date": "2027-03-07",
+      "endDate": "2027-03-07",
+      "startTime": "11:00 AM",
+      "endTime": "12:45 PM",
+      "venue": "Sikh Society of Central Florida Gurdwara",
+      "city": "Oviedo",
+      "category": "Gurdwara",
+      "description": "The Sikh Society of Central Florida lists Sunday raagi kirtan from 11:00 AM to 12:45 PM, with langar after the service, at 2527 W State Road 426, Oviedo.",
+      "price": null,
+      "sourceUrl": "https://orlandogurudwara.com/about-us/",
+      "lastVerified": "2026-12-20"
     }
   ]
 }
