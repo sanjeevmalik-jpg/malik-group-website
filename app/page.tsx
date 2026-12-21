@@ -252,7 +252,7 @@ export default function HomePage() {
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 id="market-insights" data-reveal className="text-3xl text-navy sm:text-4xl">
-              Latest Market Insights
+              Latest articles
             </h2>
             <Link href="/blog" className="font-semibold text-[#a35f2a] underline-offset-4 hover:underline">
               View all articles <span aria-hidden="true">→</span>

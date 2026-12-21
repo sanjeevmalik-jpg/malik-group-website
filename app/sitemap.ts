@@ -31,6 +31,8 @@ const updated: Record<string, string> = {
   "/indian-realtor-orlando": "2026-12-20",
   "/communities/orlando": "2026-12-20",
   "/communities/sanford": "2026-12-20",
+  "/blog": "2026-12-20",
+  "/blog/vastu-101": "2026-12-20",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

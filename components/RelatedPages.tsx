@@ -11,7 +11,7 @@ const pages = [
   { href: "/communities", label: "Central Florida communities" },
   { href: "/things-to-do", label: "Things to do nearby" },
   { href: "/area-guides", label: "Central Florida area guides" },
-  { href: "/blog", label: "Central Florida market notes" },
+  { href: "/blog", label: "Central Florida articles" },
   { href: "/indian-realtor-orlando", label: "Hindi, Punjabi, and Urdu speaking realtor" },
   { href: "/contact", label: "Contact Sanjeev Malik" },
 ];
