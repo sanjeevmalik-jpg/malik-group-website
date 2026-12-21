@@ -3,9 +3,12 @@ export type Inline = string | { text: string; href: string };
 export type BlogBlock =
   | { type: "p"; parts: Inline[] }
   | { type: "h2"; text: string }
-  | { type: "ul"; items: string[] };
+  | { type: "ul"; items: string[] }
+  | { type: "table"; caption: string; headers: string[]; rows: string[][] };
 
 export type BlogSource = { name: string; href: string };
+
+export type BlogFaq = { question: string; answer: string };
 
 export type BlogPost = {
   slug: string;
@@ -17,9 +20,194 @@ export type BlogPost = {
   summary: string;
   blocks: BlogBlock[];
   sources: BlogSource[];
+  faqs?: BlogFaq[];
+  faqHeading?: string;
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "vastu-101",
+    title: "Vastu 101: A Practical Guide for Real Estate Clients",
+    seoTitle: "Vastu 101 for Homebuyers and Sellers",
+    description:
+      "A plain-English Vastu 101 guide for Central Florida buyers and sellers: entrances, kitchens, bedrooms, light, lot shape, and what can wait on a resale home.",
+    date: "2026-12-20",
+    category: "Buyers and sellers",
+    summary:
+      "Vastu is a traditional Indian approach to orientation, light, airflow, and room balance. Families weigh it differently. This guide covers the checks that come up on home tours, and how to separate a must-have from a simple adjustment.",
+    blocks: [
+      {
+        type: "p",
+        parts: [
+          "Vastu comes up on Central Florida home tours more often than a listing sheet suggests. One buyer walks in with a compass. Another asks which way the front door faces, then moves on to the roof and the insurance quote. A seller hears the question and wonders whether the house is “wrong.” This guide is a practical Vastu 101 for both sides of the transaction. It is educational, not a ruling, and it is not a substitute for a qualified Vastu specialist if you want personalized advice.",
+        ],
+      },
+      { type: "h2", text: "What Vastu Shastra is, in plain English" },
+      {
+        type: "p",
+        parts: [
+          "Vastu Shastra is a traditional Indian architectural philosophy. In everyday real estate terms, it is a way of thinking about how a home sits on the lot: which way the entrance faces, where the kitchen and bedrooms sit, how light and air move through the rooms, and whether the center of the house feels open. Classical texts treat orientation, site, and layout as part of making a dwelling fit for daily life. Modern homebuyers usually meet a shorter, practical version of those ideas.",
+        ],
+      },
+      {
+        type: "p",
+        parts: [
+          "Every family weighs Vastu differently. Some treat it as a strict checklist and will pass on a house that misses a key direction. Others treat it as a preference, alongside commute, budget, and condition. Some buyers never raise it. If Vastu matters in your household, say so early, and consult a qualified Vastu specialist for guidance that fits your family. Sanjeev can help you read a floor plan, check orientation, and compare homes. He does not certify a house as Vastu-compliant.",
+        ],
+      },
+      { type: "h2", text: "Six things real estate clients commonly check" },
+      {
+        type: "p",
+        parts: [
+          "These six checks are the ones that come up most often when Vastu is part of a search or a showing. They are traditional associations, not building-code rules, and texts and practitioners do not always agree on every detail.",
+        ],
+      },
+      { type: "h2", text: "1. Main entrance and front-door direction" },
+      {
+        type: "p",
+        parts: [
+          "The front door is usually the first Vastu question. East-facing and north-facing entrances are often requested. East is associated with morning light. North is also widely treated as a favorable approach. Buyers who care about this will stand at the street, check a compass, and note which way the door faces before they spend time on finishes.",
+        ],
+      },
+      {
+        type: "p",
+        parts: [
+          "Other orientations are not automatically out. A south-facing or west-facing door is one some families prefer to avoid, and others accept if the rest of the house works. On a resale home the entrance is structural. You can change the door, the foyer, and how you use the entry. You usually cannot rotate the house. If entrance direction is a must-have, filter for it before you tour. If it is a preference, look at light, shade, and how the entry actually lives day to day.",
+        ],
+      },
+      { type: "h2", text: "2. Kitchen placement, stove, and sink" },
+      {
+        type: "p",
+        parts: [
+          "The kitchen is traditionally placed in the southeast, the direction associated with fire. Northwest is a common alternative when the southeast is not available. Buyers also look at the stove and sink: many prefer that the cook faces east, and that the stove and sink are not treated as the same station. Exact rules vary by family and by the specialist they consult.",
+        ],
+      },
+      {
+        type: "p",
+        parts: [
+          "On a resale home, moving a kitchen is expensive and often impractical. A southeast or northwest kitchen is easier to keep. If the kitchen sits elsewhere, some families still buy the house and adjust storage, lighting, or how they use the room. Ask which kitchen rules are firm for you before you fall in love with a floor plan.",
+        ],
+      },
+      { type: "h2", text: "3. Primary bedroom and pooja or meditation space" },
+      {
+        type: "p",
+        parts: [
+          "The primary bedroom is traditionally placed in the southwest, associated with stability and rest. A pooja room or meditation space is traditionally placed in the northeast, a quieter corner that many families keep uncluttered. In a typical Central Florida plan those rooms may already sit near those corners, or they may not. Bedroom location is usually structural. A pooja or meditation space is often easier to adapt: a quiet corner, a cabinet, or a small room can serve if the family does not need a dedicated room on the original plan.",
+        ],
+      },
+      { type: "h2", text: "4. Natural light, ventilation, and the center of the home" },
+      {
+        type: "p",
+        parts: [
+          "Vastu conversations often come back to light and air. Rooms that feel closed, dark, or hard to ventilate are less comfortable regardless of tradition. The center of the home, called the Brahmasthan, is traditionally kept open and uncluttered. That idea lines up naturally with many modern open-concept Central Florida floor plans, where the kitchen, dining, and living areas share one central space. An open center is not a guarantee of anything. It is simply a layout many buyers already prefer, and one that is easy to show in listing photos.",
+        ],
+      },
+      { type: "h2", text: "5. Lot shape, slope, and street position" },
+      {
+        type: "p",
+        parts: [
+          "Traditional site guidance often favors a regular square or rectangular lot. Some clients also prefer to avoid a house that sits at a harsh T-junction, where the street runs straight at the front of the home. Slope and drainage still matter for practical reasons: standing water, grading, and how the yard sheds rain. Lot shape is not something a resale buyer can redraw. If a regular lot is important to you, check the survey or the plat before you tour. If it is not, judge the yard, the drainage, and the street on their own merits.",
+        ],
+      },
+      { type: "h2", text: "6. Practical balance versus perfection" },
+      {
+        type: "p",
+        parts: [
+          "In resale homes, almost no house checks every traditional rule. A useful approach is to write two lists before you tour. The first is the short list of must-haves, such as entrance direction or kitchen placement. The second is the list of items you can live with or adjust, such as furniture, storage, or a meditation corner. Perfection is rare on an existing house. A clear priority list keeps a showing focused, and it keeps a seller from guessing which details a buyer actually cares about.",
+        ],
+      },
+      { type: "h2", text: "Quick-reference direction table" },
+      {
+        type: "p",
+        parts: [
+          "Use this table as a scanning aid, not as a pass-fail score. Traditional focus and common room associations vary by text, region, and practitioner.",
+        ],
+      },
+      {
+        type: "table",
+        caption: "Traditional Vastu directions and common home areas",
+        headers: ["Direction", "Traditional focus", "Common home areas"],
+        rows: [
+          ["North", "Often associated with opportunity and calm", "Living areas, work spaces, sometimes the entrance"],
+          ["Northeast", "Often kept light, open, and quiet", "Pooja or meditation space, water"],
+          ["East", "Morning light and a common entrance preference", "Entrance, windows, daily start of the day"],
+          ["Southeast", "Traditionally associated with fire", "Kitchen, stove"],
+          ["South", "A direction some families treat more cautiously", "Secondary rooms; some buyers avoid a south entrance"],
+          ["Southwest", "Traditionally associated with stability and rest", "Primary bedroom"],
+          ["West", "Afternoon light; another orientation buyers evaluate", "Dining, children’s rooms, or secondary spaces"],
+          ["Northwest", "Air and movement; a common kitchen alternative", "Guest space, storage, sometimes the kitchen"],
+        ],
+      },
+      { type: "h2", text: "How Vastu comes up in Central Florida real estate" },
+      { type: "h2", text: "New construction: choose orientation before you sign" },
+      {
+        type: "p",
+        parts: [
+          "On a new home, lot orientation is easiest to choose before you sign with a builder. Early in a release, more homesites are still available, including some that face east or north if that is what you want. Ask for the site plan, confirm which way the front door will face, and review the floor plan against a compass before you finalize. Once the house is permitted and framed, the entrance and room locations are largely set. Builder options can still change finishes and some interior details. They rarely rotate the house on the lot.",
+        ],
+      },
+      { type: "h2", text: "Resale homes: check the compass before you tour" },
+      {
+        type: "p",
+        parts: [
+          "On a resale home, a compass reading from the street or the front door can save a wasted showing. If entrance direction is a must-have, check it before you drive over. Then separate structural items from easy adaptations. Entrance, kitchen location, primary bedroom, and lot shape are usually structural. Furniture, a pooja corner, lighting, and how you keep the center of the home open are usually easier to adapt. A listing’s floor plan helps, but confirm orientation in person. North on a drawing is not always the way the house sits on the street.",
+        ],
+      },
+      { type: "h2", text: "For sellers: why a buyer may bring a compass" },
+      {
+        type: "p",
+        parts: [
+          "Some buyers bring a compass to showings. That is a preference check, not a comment on the neighborhood. You do not need to remodel the house to answer it. Know which way the front door faces, have a clear floor plan ready, and let the rooms show their natural light. An open center, uncluttered counters, and windows that actually light the main living space are useful for any buyer, including one who never mentions Vastu. If a buyer asks a Vastu question you cannot answer, it is fine to say you will confirm the orientation rather than guess.",
+        ],
+      },
+      { type: "h2", text: "Talk through a home with Sanjeev" },
+      {
+        type: "p",
+        parts: [
+          "If Vastu is part of your search or your sale, say so at the start. Sanjeev Malik can help you compare orientation, floor plans, and the practical tradeoffs on a specific house. He works with buyers and sellers of every background and does not recommend a neighborhood based on who lives there. Call or text ",
+          { text: "(321) 297-3009", href: "tel:+13212973009" },
+          ", send a note on the ",
+          { text: "contact page", href: "/contact" },
+          ", or ",
+          { text: "Search Homes", href: "https://sanjeevmalik.exprealty.com/" },
+          ".",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "UCLA MANAS, Vastushastra, by Muktirajsinhji Chauhan",
+        href: "https://southasia.ucla.edu/culture/architecture/vastushastra/",
+      },
+      {
+        name: "Pustakālaya, Vāstuśāstra: The Principles of the Texts, directions and site",
+        href: "https://pustakalaya-org.github.io/vol16_vastu/chapter02_vastu_principles.html",
+      },
+    ],
+    faqHeading: "Vastu questions clients ask",
+    faqs: [
+      {
+        question: "What is Vastu in simple terms?",
+        answer:
+          "Vastu Shastra is a traditional Indian architectural philosophy focused on orientation, natural light, airflow, and room balance. Families use it in different ways. Some treat it as a checklist. Others treat it as a preference. A qualified Vastu specialist can give personalized guidance.",
+      },
+      {
+        question: "Do I have to follow Vastu to buy or sell a home?",
+        answer:
+          "No. Vastu is optional. Some clients make it a priority. Others never raise it. Sanjeev Malik can help you evaluate a floor plan and orientation if it matters to you, and he can keep the search focused on budget, condition, and location either way.",
+      },
+      {
+        question: "Can a resale home be adapted if it is not a perfect Vastu match?",
+        answer:
+          "Often, yes, depending on which items matter to you. Entrance direction, kitchen location, the primary bedroom, and lot shape are usually structural. Lighting, furniture, a meditation corner, and keeping the center of the home open are usually easier to adjust. Almost no resale home checks every traditional rule.",
+      },
+      {
+        question: "When should I check Vastu on a new-construction home?",
+        answer:
+          "Before you sign with the builder. Early in a release it is easier to choose a homesite, including an east-facing or north-facing lot if that is your preference, and to review the floor plan against a compass. After the house is framed, the orientation is largely set.",
+      },
+    ],
+  },
   {
     slug: "orlando-housing-market-outlook-2027",
     title: "Central Florida’s housing market heading into 2027",
@@ -262,12 +450,20 @@ export function readingMinutes(post: BlogPost) {
   const words = post.blocks.reduce((count, block) => {
     if (block.type === "ul") return count + block.items.join(" ").split(/\s+/).filter(Boolean).length;
     if (block.type === "h2") return count + block.text.split(/\s+/).filter(Boolean).length;
+    if (block.type === "table") {
+      return count + [block.caption, ...block.headers, ...block.rows.flat()].join(" ").split(/\s+/).filter(Boolean).length;
+    }
     return (
       count +
       block.parts.reduce((sum, part) => sum + (typeof part === "string" ? part : part.text).split(/\s+/).filter(Boolean).length, 0)
     );
   }, 0);
-  return Math.max(1, Math.round(words / 220));
+  const faqWords = (post.faqs ?? [])
+    .flatMap((item) => [item.question, item.answer])
+    .join(" ")
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return Math.max(1, Math.round((words + faqWords) / 220));
 }
 
 export function formatBlogDate(iso: string) {

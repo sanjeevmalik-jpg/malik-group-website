@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Orlando Housing Market Blog | Sanjeev Malik",
   description:
-    "Orlando and Central Florida housing market notes for 2026 and 2027, with cited ORRA, Freddie Mac, and insurance sources. No invented statistics.",
+    "Orlando and Central Florida notes for buyers and sellers, including cited market reports and a practical Vastu 101 guide. No invented statistics.",
   path: "/blog",
   absolute: true,
 });
@@ -17,16 +17,16 @@ export default function BlogPage() {
     <>
       <PageHero
         eyebrow="Blog"
-        title="Central Florida market notes, with the sources attached."
+        title="Central Florida notes for buyers and sellers."
         before={<Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }]} />}
       >
         <p>
-          Short articles on what the latest public reports actually say. Figures are cited. They are not a forecast or a promise about a particular house.
+          Short articles on market reports, buying and selling, and practical questions that come up on a home tour. Figures are cited. They are not a forecast or a promise about a particular house.
         </p>
       </PageHero>
       <Container className="py-12 sm:py-16">
         <ul className="grid gap-6">
-          {blogPosts.map((post) => (
+          {[...blogPosts].sort((a, b) => b.date.localeCompare(a.date)).map((post) => (
             <li key={post.slug}>
               <article className="overflow-hidden rounded-3xl border border-line bg-white">
                 <div className="border-b border-line bg-navy px-6 py-8 text-white sm:px-8">
