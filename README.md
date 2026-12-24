@@ -28,7 +28,7 @@ Copy `.env.example` to `.env.local` for local runs, and set `BOLDTRAIL_API_KEY` 
 
 ## Events
 
-`/events` reads `data/events.json`. To refresh it, search organizer sites (temple, gurdwara, ISKCON Orlando, Gujarati Society of Central Florida, Eventbrite, Sulekha, Desh-Videsh) for the next 8–10 weeks. Add only events you can open on a real page. Each item needs a `sourceUrl`. Set `lastVerified` to the day you checked it, and set `lastUpdated` at the top of the file. Do not invent dates, venues, or prices. The page hides events whose date is before today in US Eastern time, and it revalidates about once a day, so a stale file will not keep showing yesterday’s listing.
+`/events` reads `data/events.json`. To refresh it, search organizer sites (temple, gurdwara, ISKCON Orlando, Gujarati Society of Central Florida, Eventbrite, Sulekha, Desh-Videsh) for the next 8–10 weeks. Add only events you can open on a real page. Each item needs a `sourceUrl`. Set `lastVerified` to the day you checked it, and set `lastUpdated` at the top of the file. Do not invent dates, venues, or prices. The page hides events whose date is before today in US Eastern time, and it revalidates about once a day, so a stale file will not keep showing yesterday’s listing. Events are shown as tiles (3 columns on desktop, 2 on tablet, 1 on mobile), grouped by month. The tile layout comes from `components/EventsBrowser.tsx`, so new or changed events in `data/events.json` appear as tiles automatically. Each tile's banner uses a designed background and motif based on its `category`; a category that is not listed there still gets a banner, so no images are needed.
 
 ## Redirects
 
