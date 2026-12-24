@@ -113,14 +113,9 @@ export default function MortgagePage() {
       {/* Calculator: runs entirely in the browser, no sign-up. */}
       <section id="calculator" aria-labelledby="calculator-heading" className="scroll-mt-24 lg:scroll-mt-32">
         <Container className="py-12 sm:py-16">
-          <p className={`text-sm font-semibold uppercase tracking-[0.16em] ${copper}`}>Mortgage Calculator</p>
-          <h2 id="calculator-heading" className="mt-2 text-3xl text-navy sm:text-4xl">Estimate your monthly payment</h2>
-          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-slate">
-            No registration required. Change any number and the payment updates. Nothing you enter here is sent or saved.
-          </p>
-          <div className="mt-8">
-            <MortgageCalculator />
-          </div>
+          {/* Visible heading lives on the calculator tile, so this section heading is kept for assistive tech only. */}
+          <h2 id="calculator-heading" className="sr-only">Estimate your monthly payment</h2>
+          <MortgageCalculator />
         </Container>
       </section>
 
