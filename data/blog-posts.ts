@@ -26,6 +26,163 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "costly-mistakes-to-avoid-when-buying-a-home",
+    title: "Costly mistakes to avoid when buying a home",
+    seoTitle: "Costly Mistakes to Avoid When Buying a Home",
+    description:
+      "Practical mistakes Central Florida homebuyers can avoid: shopping before pre-approval, underestimating taxes and insurance, skipping inspections, and changing finances before closing.",
+    date: "2026-12-25",
+    category: "Buyers",
+    summary:
+      "The expensive mistakes in a home purchase are often the quiet ones: a budget that ignores insurance and HOA fees, an inspection that gets skipped, or a credit change before closing. This guide walks through the ones buyers can plan around.",
+    blocks: [
+      {
+        type: "p",
+        parts: [
+          "Buying a home is a large decision, and the costly mistakes are not always dramatic. More often they are ordinary steps that get rushed: touring before you know what you can comfortably afford, judging a house only by the list price, or treating the inspection as optional. This guide covers the mistakes that come up most often for buyers in Central Florida, and what to do instead. It is general education, not legal, tax, insurance, or lending advice.",
+        ],
+      },
+      { type: "h2", text: "1. Shopping before you are pre-approved" },
+      {
+        type: "p",
+        parts: [
+          "Falling for a house before you know your budget can waste time and put pressure on a decision you are not ready to make. A pre-approval from a lender, based on your income, debts, and credit, gives you a realistic range before you tour. It is not a guarantee of a loan, and the final approval still depends on the property and updated documents. It does keep the search grounded.",
+        ],
+      },
+      {
+        type: "p",
+        parts: [
+          "Ask the lender what the payment looks like at the price you are considering, including taxes, insurance, and any association fees. The ",
+          { text: "mortgage calculator", href: "/mortgage#calculator" },
+          " on this site can help you compare those pieces before you talk with a lender.",
+        ],
+      },
+      { type: "h2", text: "2. Judging a home only by the list price" },
+      {
+        type: "p",
+        parts: [
+          "The list price is only part of what you will pay each month. In Florida, property taxes, homeowners insurance, flood insurance where it applies, private mortgage insurance, and HOA or CDD fees can change the monthly cost in a meaningful way. Two homes with the same price can have very different carrying costs.",
+        ],
+      },
+      {
+        type: "ul",
+        items: [
+          "Ask for the current property tax bill, and remember that a sale can change the assessed value and any homestead exemption.",
+          "Get an insurance quote early, especially if the roof is older or the home is in a flood zone.",
+          "Confirm HOA dues, special assessments, and any CDD fees on the tax bill or in the association documents.",
+          "Include maintenance you will own after closing, such as the roof, HVAC, and appliances.",
+        ],
+      },
+      { type: "h2", text: "3. Skipping or waiving the home inspection" },
+      {
+        type: "p",
+        parts: [
+          "An inspection is how you learn about the condition of the roof, plumbing, electrical system, HVAC, and structure before you are committed. Waiving it to make an offer more attractive can leave you with repairs you did not budget for. If the market is competitive, talk through the risk before you give up the inspection. A seller disclosure is useful, but it is not a substitute for an independent inspection.",
+        ],
+      },
+      {
+        type: "p",
+        parts: [
+          "In Central Florida, ask the inspector about roof age and condition, past water intrusion, and anything that could affect insurability. Those items often matter as much as cosmetic updates.",
+        ],
+      },
+      { type: "h2", text: "4. Waiting too long to check insurance" },
+      {
+        type: "p",
+        parts: [
+          "Insurance is part of whether a purchase works, not a detail to leave until the week of closing. Roof age, the age of the home, claims history, and flood exposure can affect whether coverage is available and what it costs. Get a quote while you still have time to renegotiate or walk away under the contract. If flood insurance may be required by the lender, find that out early.",
+        ],
+      },
+      { type: "h2", text: "5. Not reading the HOA documents" },
+      {
+        type: "p",
+        parts: [
+          "If the home is in a community association, the rules and the fees are part of the purchase. Buyers sometimes focus on the monthly dues and miss a pending special assessment, rental limits, pet rules, or restrictions on exterior changes. Ask for the budget, recent meeting notes if they are available, and any notice of assessments before your contingency deadlines pass.",
+        ],
+      },
+      { type: "h2", text: "6. Changing your finances before closing" },
+      {
+        type: "p",
+        parts: [
+          "Lenders often recheck credit and employment before closing. A new car loan, furniture financed on a store card, a job change, or large unexplained deposits can delay or derail the loan. From contract to closing, keep your finances steady unless your lender says a change is fine. Do not open new credit, and keep records of any large deposits.",
+        ],
+      },
+      { type: "h2", text: "7. Forgetting closing costs and cash to close" },
+      {
+        type: "p",
+        parts: [
+          "The down payment is not the only cash you need. Closing costs can include lender fees, title charges, prepaid taxes and insurance, and other settlement costs. Ask for a loan estimate early, and ask again as closing approaches so you know the cash to close. Leaving this until the last week can force a scramble, or a change in how much you put down.",
+        ],
+      },
+      { type: "h2", text: "8. Letting emotion set the offer" },
+      {
+        type: "p",
+        parts: [
+          "It is easy to stretch past a comfortable number when a house feels right. Set a ceiling before you write the offer, based on the full monthly cost and the cash you want to keep after closing. Compare recent sales of similar homes, and decide in advance which repairs or credits you would ask for if the inspection finds problems.",
+        ],
+      },
+      { type: "h2", text: "9. Overlooking the practical fit of the home" },
+      {
+        type: "p",
+        parts: [
+          "A house can look right in photos and still be a poor fit for daily life. Check the commute at the time you would actually drive it, parking, storage, noise, and whether the layout works for how you live. Look at the condition of big-ticket items, not only finishes. Choose a location based on your own needs, such as commute, amenities, and budget. Do not rely on anyone’s description of who lives nearby.",
+        ],
+      },
+      { type: "h2", text: "A short checklist before you make an offer" },
+      {
+        type: "table",
+        caption: "Checks that help you avoid expensive surprises",
+        headers: ["Check", "Why it matters"],
+        rows: [
+          ["Pre-approval in hand", "Keeps the search inside a realistic budget"],
+          ["Full monthly cost", "Taxes, insurance, HOA or CDD fees, and mortgage insurance can change affordability"],
+          ["Inspection plan", "Reveals condition issues before you are committed"],
+          ["Insurance quote", "Roof age and flood exposure can affect coverage and cost"],
+          ["HOA documents", "Dues, assessments, and rules are part of ownership"],
+          ["Cash to close", "Closing costs come on top of the down payment"],
+          ["Stable finances", "New debt or job changes before closing can affect the loan"],
+        ],
+      },
+      { type: "h2", text: "Talk through your purchase with Sanjeev" },
+      {
+        type: "p",
+        parts: [
+          "If you are planning to buy in Central Florida, Sanjeev Malik can help you compare homes, understand the costs beyond the list price, and keep the contract deadlines in view. Call or text ",
+          { text: "(321) 297-3009", href: "tel:+13212973009" },
+          ", send a note on the ",
+          { text: "contact page", href: "/contact" },
+          ", or ",
+          { text: "Search Homes", href: "https://sanjeevmalik.exprealty.com/" },
+          ".",
+        ],
+      },
+    ],
+    sources: [],
+    faqHeading: "Questions buyers ask",
+    faqs: [
+      {
+        question: "Should I get pre-approved before I start touring homes?",
+        answer:
+          "Yes, if you can. A pre-approval helps you shop within a realistic range and shows sellers that you are prepared. It is not a final loan approval. The lender still reviews the property and your updated documents before closing.",
+      },
+      {
+        question: "Is the list price the full cost of owning the home?",
+        answer:
+          "No. The monthly cost can also include property taxes, homeowners insurance, flood insurance where it applies, mortgage insurance, and HOA or CDD fees. Ask for those figures before you decide a home fits your budget.",
+      },
+      {
+        question: "Can I skip the home inspection?",
+        answer:
+          "You can, but it is a risk. An inspection is how you learn about the roof, systems, and structure before you are committed. If you are considering waiving it, understand what you would be accepting before you sign.",
+      },
+      {
+        question: "What should I avoid doing between contract and closing?",
+        answer:
+          "Avoid new loans, large credit purchases, job changes, and large unexplained deposits unless your lender has cleared them. Lenders often recheck credit and employment before closing.",
+      },
+    ],
+  },
+  {
     slug: "vastu-101",
     title: "Vastu 101: A Practical Guide for Real Estate Clients",
     seoTitle: "Vastu 101 for Homebuyers and Sellers",
