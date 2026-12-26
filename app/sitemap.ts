@@ -31,7 +31,8 @@ const updated: Record<string, string> = {
   "/indian-realtor-orlando": "2026-12-20",
   "/communities/orlando": "2026-12-20",
   "/communities/sanford": "2026-12-20",
-  "/blog": "2026-12-20",
+  "/blog": "2026-12-25",
+  "/blog/florida-homestead-exemption-2027-seminole-county": "2026-12-25",
   "/blog/vastu-101": "2026-12-20",
 };
 
