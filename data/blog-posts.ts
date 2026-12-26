@@ -1,4 +1,11 @@
 import { floridaHomesteadExemption2027 } from "./posts/florida-homestead-exemption-2027-seminole-county";
+import { costOf400kHome } from "./posts/cost-of-400000-home-lake-mary-longwood-sanford";
+import { indianFamilyGuide } from "./posts/indian-family-guide-buying-home-orlando";
+import { longwoodLakeMaryOviedo } from "./posts/longwood-vs-lake-mary-vs-oviedo";
+import { movingToLakeMary } from "./posts/moving-to-lake-mary-relocation-guide";
+import { nriGuide } from "./posts/nri-guide-buying-florida-property-india-canada";
+import { orlandoBuyersMarket } from "./posts/orlando-buyers-market-what-to-offer";
+import { propertyTaxJump } from "./posts/why-property-tax-jumps-after-buying-florida";
 
 export type Inline = string | { text: string; href: string };
 
@@ -17,7 +24,10 @@ export type BlogPost = {
   title: string;
   seoTitle: string;
   description: string;
+  /** YYYY-MM-DD. The post appears on the site at 7:00 AM Eastern on this date. */
   date: string;
+  /** Keeps a post off the site, whatever its date, until this is removed. */
+  hold?: boolean;
   category: string;
   summary: string;
   blocks: BlogBlock[];
@@ -26,7 +36,15 @@ export type BlogPost = {
   faqHeading?: string;
 };
 
-export const blogPosts: BlogPost[] = [
+// Includes posts that are scheduled or on hold. Pages must use publishedPosts() instead.
+const allPosts: BlogPost[] = [
+  nriGuide,
+  indianFamilyGuide,
+  movingToLakeMary,
+  longwoodLakeMaryOviedo,
+  propertyTaxJump,
+  orlandoBuyersMarket,
+  costOf400kHome,
   floridaHomesteadExemption2027,
   {
     slug: "costly-mistakes-to-avoid-when-buying-a-home",
@@ -602,8 +620,35 @@ export const blogPosts: BlogPost[] = [
   },
 ];
 
+const RELEASE_HOUR = 7;
+
+/** Date (YYYY-MM-DD) and hour in Orlando, so releases follow daylight saving time. */
+function easternTime(now: Date) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(now);
+  const get = (type: string) => parts.find((part) => part.type === type)?.value ?? "";
+  return { date: `${get("year")}-${get("month")}-${get("day")}`, hour: Number(get("hour")) };
+}
+
+/**
+ * Posts that are live now, newest first. A post goes live at 7:00 AM Eastern on its date.
+ * Pages that call this need `export const revalidate` so a new post appears without a deploy.
+ */
+export function publishedPosts(now: Date = new Date()): BlogPost[] {
+  const today = easternTime(now);
+  return allPosts
+    .filter((post) => !post.hold && (post.date < today.date || (post.date === today.date && today.hour >= RELEASE_HOUR)))
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
 export function getBlogPost(slug: string) {
-  return blogPosts.find((post) => post.slug === slug);
+  return publishedPosts().find((post) => post.slug === slug);
 }
 
 export function readingMinutes(post: BlogPost) {

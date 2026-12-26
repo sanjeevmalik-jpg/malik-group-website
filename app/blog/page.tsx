@@ -1,8 +1,11 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container, PageHero } from "@/components/ui";
-import { blogPosts, formatBlogDate, readingMinutes } from "@/data/blog-posts";
+import { formatBlogDate, publishedPosts, readingMinutes } from "@/data/blog-posts";
 import { pageMeta } from "@/lib/seo";
+
+// Rebuild every five minutes at most, so a scheduled post appears soon after 7:00 AM Eastern.
+export const revalidate = 300;
 
 export const metadata = pageMeta({
   title: "Orlando Housing Market Blog | Sanjeev Malik",
@@ -26,7 +29,7 @@ export default function BlogPage() {
       </PageHero>
       <Container className="py-12 sm:py-16">
         <ul className="grid gap-6">
-          {[...blogPosts].sort((a, b) => b.date.localeCompare(a.date)).map((post) => (
+          {publishedPosts().map((post) => (
             <li key={post.slug}>
               <article className="overflow-hidden rounded-3xl border border-line bg-white">
                 <div className="border-b border-line bg-navy px-6 py-8 text-white sm:px-8">

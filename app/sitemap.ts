@@ -1,8 +1,11 @@
 import type { MetadataRoute } from "next";
-import { blogPosts } from "@/data/blog-posts";
+import { publishedPosts } from "@/data/blog-posts";
 import { communities } from "@/lib/communities";
 import { areaGuides } from "@/lib/local-living";
 import { site } from "@/lib/site";
+
+// Rebuild every five minutes at most, so a scheduled post appears soon after 7:00 AM Eastern.
+export const revalidate = 300;
 
 const paths = [
   "/",
@@ -18,7 +21,6 @@ const paths = [
   "/area-guides",
   ...areaGuides.map((guide) => `/area-guides/${guide.slug}`),
   "/blog",
-  ...blogPosts.map((post) => `/blog/${post.slug}`),
   "/indian-realtor-orlando",
   "/reviews",
   "/contact",
@@ -31,16 +33,16 @@ const updated: Record<string, string> = {
   "/indian-realtor-orlando": "2026-12-20",
   "/communities/orlando": "2026-12-20",
   "/communities/sanford": "2026-12-20",
-  "/blog": "2026-12-25",
-  "/blog/florida-homestead-exemption-2027-seminole-county": "2026-12-25",
-  "/blog/vastu-101": "2026-12-20",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-11-20");
-  return paths.map((path) => ({
+  const posts = publishedPosts();
+  const dates: Record<string, string> = { ...updated, "/blog": posts[0].date };
+  for (const post of posts) dates[`/blog/${post.slug}`] = post.date;
+  return [...paths, ...posts.map((post) => `/blog/${post.slug}`)].map((path) => ({
     url: path === "/" ? site.url : `${site.url}${path}`,
-    lastModified: updated[path] ? new Date(updated[path]) : lastModified,
+    lastModified: dates[path] ? new Date(dates[path]) : lastModified,
     changeFrequency: path === "/" ? "weekly" : "monthly",
     priority: path === "/" ? 1 : 0.7,
   }));

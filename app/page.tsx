@@ -12,10 +12,13 @@ import { ConsultationCta, Container, EmailAddress, PhoneWithText, WhyWorkWithMe 
 import { CommunityImage } from "@/components/CommunityImage";
 import { ScrollReveal } from "@/components/Motion";
 import { communities } from "@/lib/communities";
-import { blogPosts, formatBlogDate, readingMinutes } from "@/data/blog-posts";
+import { formatBlogDate, publishedPosts, readingMinutes } from "@/data/blog-posts";
 import { zillowRating } from "@/lib/reviews";
 import { homeFaqs, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+
+// Rebuild every five minutes at most, so a scheduled post appears soon after 7:00 AM Eastern.
+export const revalidate = 300;
 
 export const metadata = pageMeta({
   title: "Central Florida Realtor | Orlando & Lake Mary | Sanjeev Malik",
@@ -29,10 +32,10 @@ export const metadata = pageMeta({
 const featuredSlugs = ["lake-mary", "sanford", "longwood", "oviedo", "winter-springs", "orlando"];
 const featuredCommunities = featuredSlugs.flatMap((slug) => communities.filter((c) => c.slug === slug));
 
-// Newest three blog articles for the Latest Market Insights section.
-const latestPosts = [...blogPosts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
-
 export default function HomePage() {
+  // Newest three blog articles for the Latest Market Insights section.
+  const latestPosts = publishedPosts().slice(0, 3);
+
   return (
     <>
       <section className="relative isolate overflow-hidden bg-navy text-white">

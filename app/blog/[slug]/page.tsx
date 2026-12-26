@@ -3,15 +3,16 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 import { Container, EmailAddress, JsonLd, PhoneWithText } from "@/components/ui";
-import { blogPosts, formatBlogDate, getBlogPost, readingMinutes, type Inline } from "@/data/blog-posts";
+import { formatBlogDate, getBlogPost, publishedPosts, readingMinutes, type Inline } from "@/data/blog-posts";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
-  return blogPosts.map((post) => ({ slug: post.slug }));
+  return publishedPosts().map((post) => ({ slug: post.slug }));
 }
 
-export const dynamicParams = false;
+// Rebuild every five minutes at most, so a scheduled post appears soon after 7:00 AM Eastern.
+export const revalidate = 300;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -63,7 +64,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const { slug } = await params;
   const post = getBlogPost(slug);
   if (!post) notFound();
-  const related = blogPosts.filter((item) => item.slug !== post.slug);
+  const related = publishedPosts().filter((item) => item.slug !== post.slug);
   const url = `${site.url}/blog/${post.slug}`;
 
   return (
