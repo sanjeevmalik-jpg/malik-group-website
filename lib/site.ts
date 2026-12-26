@@ -124,8 +124,8 @@ export const nav = [
   ...localLiving,
   ...aboutMenu,
   { href: "/reviews", label: "Reviews" },
-  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
+  { href: "/blog", label: "Blog" },
 ] as const;
 
 export const areaServed = [
