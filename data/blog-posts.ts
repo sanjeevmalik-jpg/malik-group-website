@@ -1,3 +1,5 @@
+import { floridaHomesteadExemption2027 } from "./posts/florida-homestead-exemption-2027-seminole-county";
+
 export type Inline = string | { text: string; href: string };
 
 export type BlogBlock =
@@ -25,6 +27,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  floridaHomesteadExemption2027,
   {
     slug: "costly-mistakes-to-avoid-when-buying-a-home",
     title: "Costly mistakes to avoid when buying a home",
